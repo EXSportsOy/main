@@ -67,6 +67,8 @@
 .fb-field > label { font-weight: 600; font-size: 0.94rem; }
 .fb-opt { font-weight: 400; color: var(--sub); }
 .fb-hint { font-size: 0.82rem; color: var(--sub); margin: 0; }
+.fb-privacy a { color: inherit; text-decoration: underline; }
+.fb-privacy a:hover { color: var(--signature); }
 
 .fb-input, .fb-textarea, .fb-select {
   font: inherit; color: var(--ink); background: var(--bg);
