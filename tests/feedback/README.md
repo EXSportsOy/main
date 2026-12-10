@@ -1,6 +1,6 @@
 # Feedback regression tests
 
-Tests exercise the feedback feature maintained in this repository: the browser form, the Firestore security rules and the published production setup. The notification function has its own unit tests in `firebase/functions` (`npm test`).
+Tests exercise the feedback feature maintained in this repository: the browser form, the Firestore security rules and the published production setup. The notification and retention functions have their own unit tests in `firebase/functions` (`npm test`).
 
 ## Run locally
 
@@ -19,6 +19,10 @@ The browser suite also checks that language changes preserve the selected app an
 ## Security rules
 
 `npm run test:rules` starts the Firestore emulator (Java 21 or newer, downloaded once by the Firebase CLI) with `firebase/firestore.rules` and checks that valid feedback is accepted, that every required field, allowed value, length limit, the `new` status and the server timestamp are enforced, that unknown fields are rejected, and that reading, listing, updating and deleting are denied. Nothing leaves the machine.
+
+## Retention
+
+`npm run test:retention` runs the automatic deletion (`firebase/functions/retention.js`) against the Firestore emulator through the real Admin SDK. Run `npm ci` in `firebase/functions` first. The test checks that feedback past the retention limit is deleted whatever its status or origin, that newer feedback and other collections are left alone, and that a document without `created_at` expires by its own creation time. The date arithmetic and batching are covered by the unit tests in `firebase/functions`.
 
 ## Check the published site and production API
 
@@ -50,7 +54,7 @@ Coverage limits: these tests do not verify successful production writes or email
 
 ## GitHub Actions and failures
 
-`Feedback tests` runs the browser tests, the security rule tests and the function unit tests for relevant pushes to main and pull requests. Once daily at 06:17 UTC and on a manual main-branch run, it checks both the checkout and production. After a successful `pages-build-deployment` on main from this repository, it checks the published site and API. Production checks do not run on pull requests or manual runs from other branches. Concurrent production runs are serialized.
+`Feedback tests` runs the browser tests, the security rule tests, the retention emulator test and the function unit tests for relevant pushes to main and pull requests. Once daily at 06:17 UTC and on a manual main-branch run, it checks both the checkout and production. After a successful `pages-build-deployment` on main from this repository, it checks the published site and API. Production checks do not run on pull requests or manual runs from other branches. Concurrent production runs are serialized.
 
 A failed assertion makes the Actions job fail with a named test and diagnostic output. Enable **Settings → Notifications → System → Actions** notifications in your GitHub account (including email for failed workflows); delivery depends on each user's GitHub settings. Investigate failures rather than accepting a green HTTP status alone. No separate email integration is configured by this repository.
 
