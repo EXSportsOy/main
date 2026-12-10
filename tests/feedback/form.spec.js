@@ -25,12 +25,13 @@ function decodeFields(fields) {
 
 const test = base.extend({
   backend: async ({ context }, use) => {
-    const backend = { requests: [], status: 200, unexpected: [] };
+    const backend = { requests: [], status: 200, unexpected: [], sdkFiles: [] };
     await context.route('**/*', async (route) => {
       const request = route.request();
       const url = new URL(request.url());
       const sdkFile = url.pathname.match(/^\/firebasejs\/([^/]+)\/(firebase-[\w-]+\.js)$/);
       if (url.hostname === 'www.gstatic.com' && sdkFile && sdkFile[1] === sdkVersion) {
+        backend.sdkFiles.push(sdkFile[2]);
         await route.fulfill({ contentType: 'text/javascript', body: readFileSync(path.join(sdkDir, sdkFile[2])) });
       } else if (url.pathname === '/feedback/feedback-config.js') {
         // App Check talks to Google services; it is disabled for browser tests.
@@ -46,7 +47,8 @@ const test = base.extend({
             ? { writeResults: [{ updateTime: new Date().toISOString() }], commitTime: new Date().toISOString() }
             : { error: { code: backend.status, message: 'Test service unavailable', status: 'UNAVAILABLE' } }),
         });
-      } else if (!['GET', 'HEAD'].includes(request.method()) || /^(firestore|firebase[\w-]*)\.googleapis\.com$/.test(url.hostname) || url.hostname === 'www.gstatic.com') {
+      } else if (!['GET', 'HEAD'].includes(request.method()) || /^(firestore|firebase[\w-]*)\.googleapis\.com$/.test(url.hostname) || url.hostname === 'www.gstatic.com' || /^fonts\.(googleapis|gstatic)\.com$/.test(url.hostname)) {
+        // Fonts are served from the site itself; a request to Google Fonts is a regression.
         backend.unexpected.push(`${request.method()} ${url.origin}${url.pathname}`);
         await route.abort();
       } else {
@@ -83,7 +85,7 @@ test.afterEach(async ({ page }) => {
 async function open(page, language = 'en', suffix = '') {
   const response = await page.goto(`/feedback/${language}/${suffix}`);
   expect(response.status()).toBe(200);
-  // Stars are created by feedback.js only after the external SDK has loaded.
+  // Stars are created by feedback.js, so their presence shows that the script ran.
   await expect(page.locator('#view-website [data-rating] button')).toHaveCount(5);
 }
 
@@ -121,6 +123,49 @@ test('feedback configuration is filled in', async ({ page, backend }) => {
     expect(config[key], key).toBeTruthy();
     expect(config[key], key).not.toMatch(/^YOUR-/);
   }
+  expect(backend.requests).toHaveLength(0);
+});
+
+test('opening and filling the form contacts no third party and stores nothing', async ({ page, backend, baseURL }) => {
+  const external = new Set();
+  page.on('request', (request) => {
+    const url = new URL(request.url());
+    if (/^https?:$/.test(url.protocol) && url.origin !== new URL(baseURL).origin) external.add(url.origin);
+  });
+  await open(page, 'en', '?app=website');
+  const form = page.locator('form[data-category="website"]');
+  await form.locator('[name="message"]').fill('CI browser test: nothing is loaded before sending.');
+  await expect.poll(() => page.evaluate(() => document.fonts.ready.then(() => document.fonts.check('16px Geist')))).toBe(true);
+  expect([...external]).toEqual([]);
+  expect(backend.sdkFiles).toEqual([]);
+  const stored = () => page.evaluate(async () => ({
+    cookies: document.cookie,
+    local: Object.keys(localStorage),
+    session: Object.keys(sessionStorage),
+    databases: (await indexedDB.databases()).map((database) => database.name),
+  }));
+  expect(await stored()).toEqual({ cookies: '', local: [], session: [], databases: [] });
+
+  // The SDK is fetched only when the form is sent.
+  await form.locator('[type="submit"]').click();
+  await expect(page.locator('#view-done')).toBeVisible();
+  expect(backend.sdkFiles.sort()).toEqual(['firebase-app.js', 'firebase-firestore-lite.js']);
+  expect((await stored()).cookies).toBe('');
+});
+
+test('every form shows the privacy notice in the page language', async ({ page, backend }) => {
+  for (const [language, anchor, text] of [['en', '#en', 'deleted within 3 months'], ['fi', '#fi', '3 kuukauden'], ['de', '#de', '3 Monaten'], ['sv', '#en', '3 månader']]) {
+    await open(page, language);
+    const notices = page.locator('form .fb-privacy');
+    await expect(notices).toHaveCount(3);
+    for (const notice of await notices.all()) {
+      await expect(notice).toContainText(text);
+      await expect(notice.locator('a')).toHaveAttribute('href', `/legal/site-privacy.html${anchor}`);
+    }
+  }
+  const response = await page.goto('/legal/site-privacy.html');
+  expect(response.status()).toBe(200);
+  for (const id of ['en', 'de', 'fi']) await expect(page.locator(`section#${id}`)).toContainText('firebase-heartbeat-database');
   expect(backend.requests).toHaveLength(0);
 });
 

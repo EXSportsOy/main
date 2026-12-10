@@ -58,7 +58,7 @@ export function buildSitemap() {
       entries.push(...groupEntries(section, `${doc}.html`, section === 'legal' ? null : 'en'));
     }
   }
-  for (const file of ['legal/imprint.html', 'legal/index.html', 'heda/legal/privacy_policy_index.html']) {
+  for (const file of ['legal/imprint.html', 'legal/site-privacy.html', 'legal/index.html', 'heda/legal/privacy_policy_index.html']) {
     if (indexable(file)) entries.push(buildUrlEntry(`${ORIGIN}/${file}`, {}, null));
   }
   return `<?xml version="1.0" encoding="UTF-8"?>\n` +

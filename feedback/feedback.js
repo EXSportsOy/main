@@ -1,8 +1,4 @@
 // EXS feedback section — i18n, view navigation, validation, Firestore submit.
-// Keep the SDK version in sync with tests/feedback/package.json (checked by the tests).
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";
-import { initializeAppCheck, ReCaptchaEnterpriseProvider } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-app-check.js";
-import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore-lite.js";
 
 const cfg = window.FEEDBACK_CONFIG || {};
 const root = document.getElementById("feedback");
@@ -14,11 +10,31 @@ const APP_NAMES = { surveytools: "SurveyTools", heda: "Heda", shodia: "Shodia", 
 
 const fb = cfg.FIREBASE || {};
 const configured = [fb.apiKey, fb.projectId, fb.appId].every((v) => v && !v.startsWith("YOUR-"));
-const firebaseApp = configured ? initializeApp(fb) : null;
-if (firebaseApp && cfg.APP_CHECK_SITE_KEY) {
-  initializeAppCheck(firebaseApp, { provider: new ReCaptchaEnterpriseProvider(cfg.APP_CHECK_SITE_KEY), isTokenAutoRefreshEnabled: true });
+
+// The Firebase SDK is loaded only when a form is sent. Opening the page then contacts
+// no third party and stores nothing in the browser (the SDK keeps a small IndexedDB
+// record once it starts). Keep the SDK version in sync with tests/feedback/package.json
+// (checked by the tests).
+let backendPromise = null;
+function loadBackend() {
+  if (!configured) return Promise.reject(new Error("not-configured"));
+  if (!backendPromise) {
+    backendPromise = Promise.all([
+      import("https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js"),
+      import("https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore-lite.js"),
+      cfg.APP_CHECK_SITE_KEY ? import("https://www.gstatic.com/firebasejs/12.19.0/firebase-app-check.js") : null,
+    ]).then(([app, firestore, appCheck]) => {
+      const firebaseApp = app.initializeApp(fb);
+      if (appCheck) {
+        appCheck.initializeAppCheck(firebaseApp, { provider: new appCheck.ReCaptchaEnterpriseProvider(cfg.APP_CHECK_SITE_KEY), isTokenAutoRefreshEnabled: true });
+      }
+      return { db: firestore.getFirestore(firebaseApp), collection: firestore.collection, addDoc: firestore.addDoc, serverTimestamp: firestore.serverTimestamp };
+    });
+    // A failed download must not block the next attempt.
+    backendPromise.catch(() => { backendPromise = null; });
+  }
+  return backendPromise;
 }
-const db = firebaseApp ? getFirestore(firebaseApp) : null;
 
 /* ---------- Apply translations ---------- */
 function applyI18n() {
@@ -157,7 +173,7 @@ if (cfg.ASK_EMAIL === false) root.querySelectorAll("[data-email-field]").forEach
 
 /* ---------- Build payload ---------- */
 // Empty optional fields are left out; the security rules accept only known fields.
-function buildPayload(form) {
+function buildPayload(form, serverTimestamp) {
   const category = form.dataset.category;
   const app = form.dataset.app || currentApp;
   const get = (n) => { const el = form.querySelector(`[name="${n}"]`); return el ? el.value.trim() : ""; };
@@ -211,8 +227,8 @@ root.querySelectorAll("form").forEach((form) => {
     btn.disabled = true; btn.textContent = "…";
 
     try {
-      if (!db) throw new Error("not-configured");
-      await addDoc(collection(db, "feedback"), buildPayload(form));
+      const { db, collection, addDoc, serverTimestamp } = await loadBackend();
+      await addDoc(collection(db, "feedback"), buildPayload(form, serverTimestamp));
       resetForm(form);
       showView("view-done");
     } catch (err) {

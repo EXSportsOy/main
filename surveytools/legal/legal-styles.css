@@ -1,6 +1,6 @@
 /* ── EXS / SurveyTools · legal-styles.css · Pine Mist palette ── */
 
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
+@import url('/assets/fonts/fonts.css');
 
 /* ── Pine Mist dark (default) ── */
 :root {
