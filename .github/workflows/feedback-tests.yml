@@ -75,6 +75,10 @@ jobs:
           java-version: '21'
       - run: npm ci
       - run: npm run test:rules
+      # The retention test drives the function code through the Admin SDK.
+      - run: npm ci
+        working-directory: firebase/functions
+      - run: npm run test:retention
 
   functions:
     if: github.event_name != 'workflow_run'

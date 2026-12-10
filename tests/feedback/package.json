@@ -4,7 +4,8 @@
   "scripts": {
     "test": "playwright test --project=browser",
     "test:production": "playwright test --project=browser --project=api",
-    "test:rules": "firebase emulators:exec --only firestore --project demo-exs-feedback --config ../../firebase/firebase.json \"node --test rules.test.mjs\""
+    "test:rules": "firebase emulators:exec --only firestore --project demo-exs-feedback --config ../../firebase/firebase.json \"node --test rules.test.mjs\"",
+    "test:retention": "firebase emulators:exec --only firestore --project demo-exs-feedback --config ../../firebase/firebase.json \"node --test ../../firebase/functions/retention.emulator.test.js\""
   },
   "devDependencies": {
     "@firebase/rules-unit-testing": "5.0.2",
