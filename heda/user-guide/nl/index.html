@@ -56,8 +56,8 @@
     <a class="backlink" href="/heda/nl/index.html"><span>←</span> Heda</a>
     <p class="eyebrow">Heda · Handleiding</p>
     <h1>Zo gebruik je Heda</h1>
-    <div class="meta"><span>Nederlands</span><span>Laatst herzien <b>augustus 2026</b></span></div>
-    <p class="lead" style="margin-top:20px;">Een rustig dagboek voor hoofdpijn en migraine. Leg je aanvallen, symptomen en notities vast — alles blijft privé op je apparaat.</p>
+    <div class="meta"><span>Nederlands</span><span>Laatst herzien <b>december 2026</b></span></div>
+    <p class="lead" style="margin-top:20px;">Een rustig dagboek voor hoofdpijn en migraine. Leg je aanvallen, symptomen en notities vast. Alles blijft privé op je apparaat.</p>
   </div>
 </section>
 
@@ -72,320 +72,379 @@
       <li><a href="#logging"><span class="counter">04</span>Een gebeurtenis vastleggen</a></li>
       <li><a href="#editing"><span class="counter">05</span>Bewerken &amp; verwijderen</a></li>
       <li><a href="#analysis"><span class="counter">06</span>Analyse</a></li>
-      <li><a href="#reports"><span class="counter">07</span>Rapporten</a></li>
-      <li><a href="#settings"><span class="counter">08</span>Instellingen</a></li>
-      <li><a href="#privacy"><span class="counter">09</span>Privacy &amp; gegevens</a></li>
-      <li><a href="#health-connect"><span class="counter">10</span>Health Connect</a></li>
+      <li><a href="#health-tab"><span class="counter">07</span>Gezondheid</a></li>
+      <li><a href="#exercise"><span class="counter">08</span>Sport</a></li>
+      <li><a href="#settings"><span class="counter">09</span>Instellingen</a></li>
+      <li><a href="#reports"><span class="counter">10</span>Export en rapporten</a></li>
+      <li><a href="#privacy"><span class="counter">11</span>Privacy en gegevens</a></li>
+      <li><a href="#health-connect"><span class="counter">12</span>Health Connect</a></li>
+      <li><a href="#premium"><span class="counter">13</span>Premium</a></li>
     </ol>
   </nav>
 
   <h2 id="overview">Overzicht</h2>
   <p>Heda is een offline-first dagboek voor hoofdpijn en migraine voor Android. Alle gezondheidsgegevens zijn versleuteld en worden alleen op je apparaat bewaard.</p>
-  <p>De app heeft vier hoofdgebieden die je bereikt via de navigatiebalk onderaan:</p>
+  <p>De app heeft vijf hoofdgebieden in de navigatiebalk onderaan. Gezondheid en Sport vereisen Heda Premium. Secties die je niet gebruikt, kun je verbergen bij <strong>Instellingen → Zichtbare secties</strong>.</p>
   <div class="areas">
     <div class="area"><h4>Kalender</h4><p>Blader door je hoofdpijngebeurtenissen op datum en beheer ze. Nieuwe gebeurtenissen voeg je hier toe.</p></div>
-    <div class="area"><h4>Analyse</h4><p>Statistieken en trendgrafieken voor alle gebruikers. Correlaties en Gezondheid (premium) vinden patronen en bevatten je gezondheidsgegevens.</p></div>
-    <div class="area"><h4>Rapporten</h4><p>Maand- en dagoverzichten met grafieken. Exporteer je gegevens als CSV of PDF.</p></div>
-    <div class="area"><h4>Instellingen</h4><p>Premiumstatus, synchronisatie en meldingen, beveiliging, back-up, thema, taal, privacy en geavanceerde opties.</p></div>
+    <div class="area"><h4>Analyse</h4><p>Statistieken voor alle gebruikers. Observaties (Premium) zet je metingen naast je vastgelegde aanvallen.</p></div>
+    <div class="area"><h4>Gezondheid (Premium)</h4><p>Afgelopen nacht, ochtend- en avondregistratie, trends en een lijst met je nachten.</p></div>
+    <div class="area"><h4>Sport (Premium)</h4><p>Een beweegtimer, vastgelegde sessies en een hartslag- en stappengrafiek voor de dag.</p></div>
+    <div class="area"><h4>Instellingen</h4><p>Back-up, export en rapporten, privacy, beveiliging, Health Connect, thema, taal en zichtbare secties.</p></div>
   </div>
 
   <h2 id="getting-started">Aan de slag</h2>
+  <h3>Voorwaarden en toestemming</h3>
+  <p>Bij de eerste start vraagt Heda je het privacybeleid en de medische disclaimer te lezen en te accepteren. Als je weigert, sluit de app. Verandert een van de documenten later, dan vraagt Heda je de bijgewerkte versie te accepteren.</p>
+  <p>Daarna vraagt Heda of je anonieme crashrapporten wilt delen. Hierbij worden geen gezondheidsgegevens verzonden. Je kunt je keuze later wijzigen bij <strong>Instellingen → Help en ondersteuning</strong>.</p>
+  <ul>
+    <li><strong>Anonieme crashrapporten</strong>: meldt crashes automatisch zodat fouten snel verholpen kunnen worden (GlitchTip). Er worden geen gebruiksstatistieken verzameld.</li>
+  </ul>
   <h3>Inloggen</h3>
-  <p>Heda vereist een Google-account om je gegevens te beschermen. Bij het inloggen wordt een versleutelde, aan het apparaat gebonden sleutel aangemaakt die aan je account is gekoppeld — er worden geen gezondheids- of dagboekgegevens in de cloud bewaard.</p>
+  <p>Heda vereist een Google-account om je gegevens te beschermen. Bij het inloggen wordt een versleutelde, aan het apparaat gebonden sleutel aangemaakt die aan je account is gekoppeld. Er worden geen gezondheids- of dagboekgegevens in de cloud bewaard.</p>
   <ul>
     <li>Open Heda nadat je de app uit Google Play hebt geïnstalleerd.</li>
-    <li>Tik op <strong>Inloggen met Google</strong> en kies je Google-account.</li>
-    <li>Je account is nu aan deze installatie gekoppeld. Bij een herinstallatie moet je hetzelfde Google-account gebruiken.</li>
+    <li>Tik op <strong>Log in met Google</strong> en kies je Google-account.</li>
+    <li>Je account is nu aan deze installatie gekoppeld. Log je later in met een ander Google-account, dan vraagt Heda je het oorspronkelijke account te gebruiken of alle lokale gegevens te verwijderen.</li>
   </ul>
   <div class="callout"><p><strong>Privacy voorop.</strong> Heda uploadt geen gezondheidsgegevens naar externe servers. Je Google-account koppelt de versleutelingssleutels aan jou op dit apparaat. Supabase verwerkt het e-mailadres van je Google-account voor het inloggen en om je eenmalige Premium-aankoop via Google Play te controleren, zoals beschreven in het privacybeleid.</p></div>
-  <h3>Toestemming bij eerste start</h3>
-  <p>Bij de eerste start vraagt Heda of je anonieme crashrapporten wilt delen. Hierbij worden geen gezondheidsgegevens verzonden. Je kunt je keuze later wijzigen bij <strong>Instellingen → Privacy en gegevens</strong>.</p>
-  <ul>
-    <li><strong>Anonieme crashrapporten</strong> — meldt crashes automatisch zodat fouten snel verholpen kunnen worden (GlitchTip). Er worden geen gebruiksstatistieken verzameld.</li>
-  </ul>
+  <h3>App-updates</h3>
+  <p>Wanneer Google Play op de achtergrond een nieuwe versie heeft gedownload, toont Heda de melding <strong>Update gereed</strong>. Tik op <strong>Nu opnieuw starten</strong> om de update af te ronden, of op <strong>Later</strong> om de vraag opnieuw te krijgen wanneer je de app de volgende keer start.</p>
 
   <h2 id="calendar">Kalender</h2>
-  <p>De kalender is je dagelijkse weergave. Hij toont de huidige maand in één oogopslag, met gekleurde stippen die de hoofdpijnintensiteit per dag aangeven.</p>
+  <p>De kalender is je dagelijkse weergave. Hij toont de huidige maand in één oogopslag, met stippen op de dagen waarop aanvallen zijn vastgelegd.</p>
   <h3>Maandweergave</h3>
-  <p>De maandstrook bovenaan toont de huidige maand in een ISO-weekraster (weken lopen van maandag t/m zondag). Elke dag met minstens één vastgelegde gebeurtenis krijgt een klein intensiteitsstipje:</p>
+  <p>De maandstrook bovenaan toont de huidige maand in een weekraster. Elke dag die door minstens één vastgelegde gebeurtenis wordt geraakt, krijgt een stip in de kleur van de hoogste intensiteit van die dag:</p>
   <ul>
-    <li><strong>Blauw</strong> — intensiteit 1–3 (licht)</li>
-    <li><strong>Rood</strong> — intensiteit 4–5 (ernstig)</li>
+    <li><strong>Accentkleur</strong>: intensiteit 1–3. De stip wordt krachtiger naarmate de intensiteit stijgt.</li>
+    <li><strong>Rood</strong>: intensiteit 4–5 (ernstig)</li>
   </ul>
-  <p>Gebruik de knoppen <strong>‹</strong> en <strong>›</strong> om tussen maanden te navigeren. Tik op een datum om die te selecteren en de gebeurtenissen van die dag eronder te zien. De huidige datum is gemarkeerd. Tik op het label <strong>Vandaag</strong> of op de datum van vandaag om terug te keren naar de huidige dag.</p>
+  <p>Een aanval die over middernacht heen loopt, wordt op beide dagen gemarkeerd en getoond. Gebruik de knoppen <strong>‹</strong> en <strong>›</strong> om tussen maanden te navigeren. Tik op een datum om die te selecteren en die dag eronder te zien. De huidige datum is gemarkeerd.</p>
   <h3>Gebeurteniskaarten</h3>
   <p>Gebeurtenissen voor de geselecteerde datum verschijnen als kaarten onder de maandstrook. Elke kaart toont:</p>
   <ul>
     <li>het <strong>hoofdpijntype</strong> (Hoofdpijn of Migraine)</li>
-    <li>het <strong>tijdvak</strong> — begin- en eindtijd en de duur</li>
-    <li>een <strong>intensiteitsbalk</strong> (schaal 1–5)</li>
-    <li>markeringen voor aura en noodmedicatie, indien vastgelegd</li>
+    <li>de <strong>begin- en eindtijd</strong></li>
+    <li>de <strong>intensiteit</strong> (1–5) als cijfer en als balk</li>
+    <li>markeringen voor aura en noodmedicatie, en je opmerkingen, indien vastgelegd</li>
   </ul>
   <p>Tik op een kaart om die te openen in <strong>bewerkmodus</strong>, waar alle velden gewijzigd kunnen worden.</p>
   <h3>Snel toevoegen</h3>
   <p>Voor snel vastleggen tik je onderaan de kalender op <strong>Snel toevoegen</strong>. Er schuift een blad omhoog met de belangrijkste velden:</p>
   <ul>
-    <li><strong>Type</strong> — Hoofdpijn of Migraine</li>
-    <li><strong>Intensiteit</strong> — schuifregelaar 1–5</li>
-    <li><strong>Aura</strong> — selectievakje</li>
-    <li><strong>Noodmedicatie</strong> — selectievakje</li>
+    <li><strong>Type</strong>: Hoofdpijn of Migraine</li>
+    <li><strong>Intensiteit</strong>: schuifregelaar 1–5</li>
+    <li><strong>Aura</strong>: aan of uit</li>
+    <li><strong>Noodmedicatie</strong>: aan of uit</li>
   </ul>
-  <p>Tik op <strong>Opslaan</strong> om direct met de huidige tijd vast te leggen, of op <strong>Details toevoegen…</strong> om het volledige formulier te openen, vooraf ingevuld met deze waarden.</p>
+  <p>Tik op <strong>Opslaan</strong> om de aanval op de geselecteerde dag vast te leggen met de huidige tijd, zonder eindtijd. Tik op <strong>Details toevoegen…</strong> om het volledige formulier te openen, vooraf ingevuld met deze waarden.</p>
+  <h3>Dagoverzicht (Premium)</h3>
+  <p>Met Premium en een zichtbare sectie Gezondheid toont de geselecteerde dag ook:</p>
+  <ul>
+    <li><strong>Afgelopen nacht</strong>: slaap, nachthartslag en HRV, met een niveau (Gebruikelijk, Afwijkend, Sterk afwijkend of Nog geen basislijn). Tik op de kaart om de details van de nacht te openen. Dagen waarvan de nacht afweek, zijn in de maandweergave ook licht getint.</li>
+    <li><strong>Check-in</strong>: of de ochtend- en avondregistratie zijn ingevuld. Op de dag van vandaag opent een tik op de rij de sectie Gezondheid.</li>
+    <li><strong>Sport</strong>: afgeronde sessies staan in dezelfde lijst als je aanvallen, met hun tijd, duur en inspanning, plus de totale beweegtijd van de dag. Tik op een kaart om de sessie te openen.</li>
+  </ul>
 
   <h2 id="logging">Een gebeurtenis vastleggen</h2>
-  <p>Om een nieuwe gebeurtenis met alle details vast te leggen tik je in de kalender op <strong>+ Gebeurtenis toevoegen</strong>. Als je eerst op een bepaalde datum tikte, is die al geselecteerd in het formulier.</p>
-  <h3>Type en intensiteit</h3>
-  <p>Kies bovenaan met de keuzeschakelaar tussen <strong>Hoofdpijn</strong> en <strong>Migraine</strong>. Stel daarna met de schuifregelaar de intensiteit in op een schaal van 1 (licht) tot 5 (invaliderend).</p>
+  <p>Om een nieuwe gebeurtenis met alle details vast te leggen tik je in de kalender op de knop <strong>+</strong> naast Snel toevoegen. Als je eerst op een bepaalde datum tikte, is die al geselecteerd in het formulier.</p>
   <h3>Datum en tijd</h3>
-  <p>Drie velden bepalen het tijdstip van de gebeurtenis:</p>
+  <p>Drie velden bovenaan bepalen het tijdstip van de gebeurtenis:</p>
   <ul>
-    <li><strong>Datum</strong> — tik om een datumkiezer te openen. Standaard is vandaag.</li>
-    <li><strong>Begintijd</strong> — wanneer de aanval begon. Tik om een 24-uurs tijdkiezer te openen.</li>
-    <li><strong>Eindtijd</strong> — wanneer de aanval eindigde. Standaard 2 uur na de begintijd. Schuif je de begintijd voorbij de eindtijd, dan schuift de eindtijd automatisch mee zodat het interval van 2 uur behouden blijft.</li>
+    <li><strong>Datum</strong>: tik om een datumkiezer te openen. Standaard is dit de geselecteerde dag.</li>
+    <li><strong>Begintijd</strong>: wanneer de aanval begon.</li>
+    <li><strong>Eindtijd</strong>: wanneer de aanval eindigde. Standaard 2 uur na de begintijd. Schuif je de begintijd naar of voorbij de eindtijd, dan verspringt de eindtijd naar 2 uur na de nieuwe begintijd.</li>
   </ul>
+  <p>Is de eindtijd gelijk aan of vroeger dan de begintijd, dan rekent Heda die tot de volgende dag en toont ernaast <strong>+1 dag</strong>. Een aanval die om 23:40 begon en om 06:00 eindigde, voer je precies zo in. De langste aanval die het formulier kan opslaan, duurt 24 uur.</p>
+  <h3>Nauwkeurige timing</h3>
+  <p>De optionele sectie <strong>Nauwkeurige timing</strong> bevat nog drie tijden: <strong>Eerste symptoom</strong>, <strong>Begin van de pijn</strong> en <strong>Medicatie vóór de aanval</strong>. Elke tijd staat op „Niet ingesteld” totdat je een tijd kiest, en kan weer worden gewist. Heda plaatst elke tijd op de dag die het dichtst bij het begin van de aanval ligt en toont ernaast <strong>-1 dag</strong> of <strong>+1 dag</strong> als die op een andere dag valt. Leg je het eerste symptoom vast, dan kan Observaties je metingen vergelijken met het werkelijke begin van de aanval.</p>
+  <h3>Type en intensiteit</h3>
+  <p>Kies met de keuzeschakelaar tussen <strong>Hoofdpijn</strong> en <strong>Migraine</strong>. Stel daarna met de schuifregelaar de intensiteit in op een schaal van 1 (licht) tot 5 (invaliderend).</p>
   <h3>Pijngebied</h3>
-  <p>Met het <strong>3D-hoofdmodel</strong> markeer je precies waar de pijn zit. Het ondersteunt twee gebaren:</p>
+  <p>Met het <strong>3D-hoofdmodel</strong> markeer je precies waar de pijn zit:</p>
   <ul>
-    <li><strong>Eén vinger</strong> — verf pijngebieden door over het oppervlak van het hoofd te slepen.</li>
-    <li><strong>Twee vingers</strong> — draai het hoofd om de achterkant, de zijkanten of de nek te bereiken.</li>
+    <li><strong>Eén vinger</strong>: tik op een gebied om het aan of uit te zetten, of sleep over het hoofd om meerdere gebieden te verven.</li>
+    <li><strong>Twee vingers</strong>: draai het hoofd om de achterkant, de zijkanten of de nek te bereiken.</li>
   </ul>
-  <p>Acht anatomische gebieden worden ondersteund: Voorhoofd, Rond het oog — links, Rond het oog — rechts, Slaap — links, Slaap — rechts, Achterhoofd — links, Achterhoofd — rechts en Nek.</p>
-  <p>Zet de schakelaar <strong>Kleurcodering op intensiteit</strong> aan om de geverfde gebieden te tinten met de intensiteitskleur (lichter rood voor licht, dieprood voor ernstig). Standaard staat dit uit.</p>
-  <div class="callout"><p><strong>Tip.</strong> Je verwijdert geverfde gebieden door er opnieuw overheen te slepen — het gebaar wisselt tussen toevoegen en wissen.</p></div>
+  <p>Acht anatomische gebieden worden ondersteund: Voorhoofd, Rond het oog (links), Rond het oog (rechts), Slaap (links), Slaap (rechts), Achterhoofd (links), Achterhoofd (rechts) en Nek.</p>
+  <p>Zet de schakelaar <strong>Kleurcode op intensiteit</strong> aan om de geverfde gebieden te tinten met de intensiteitskleur. Standaard staat dit uit.</p>
+  <div class="callout"><p><strong>Tip.</strong> Om te wissen begin je een sleepbeweging op een gebied dat al geverfd is. De streek verwijdert dan gebieden in plaats van ze toe te voegen.</p></div>
+  <h3>Aura en noodmedicatie</h3>
+  <ul>
+    <li><strong>Aura</strong>: zet aan als deze gebeurtenis werd voorafgegaan door een aura (visuele stoornissen, tintelingen, spraakveranderingen enz.).</li>
+    <li><strong>Noodmedicatie</strong>: zet aan als je tijdens deze aanval acute medicatie hebt genomen (bijv. een triptaan, NSAID of paracetamol).</li>
+  </ul>
   <h3>Mogelijke triggers</h3>
-  <p>Leg mogelijke triggers vast die aan deze aanval kunnen hebben bijgedragen. Ze zijn gegroepeerd in zeven categorieën:</p>
+  <p>Open <strong>Mogelijke triggers</strong> om vast te leggen wat aan deze aanval kan hebben bijgedragen. Ze zijn gegroepeerd in zeven categorieën:</p>
   <table class="grid">
     <thead><tr><th>Categorie</th><th>Triggers</th></tr></thead>
     <tbody>
-      <tr><td><strong>Stress en stemming</strong></td><td>Stress, Ontspanning na stress, Angst</td></tr>
+      <tr><td><strong>Stress &amp; humeur</strong></td><td>Spanning, Stress-in de steek gelaten, Spanning</td></tr>
       <tr><td><strong>Slaap</strong></td><td>Te weinig slaap, Te veel slaap, Onregelmatige slaap</td></tr>
-      <tr><td><strong>Eten en drinken</strong></td><td>Maaltijd overgeslagen, Lang vasten, Uitdroging, Alcohol, Cafeïne, Cafeïneontwenning, Chocolade, Gerijpte kaas, Voedingsadditieven, Bewerkt vlees</td></tr>
-      <tr><td><strong>Hormonaal</strong></td><td>Menstruatie, Eisprong, Hormonale anticonceptie</td></tr>
-      <tr><td><strong>Omgeving</strong></td><td>Weersomslag, Extreme temperatuur, Luchtvochtigheid</td></tr>
-      <tr><td><strong>Zintuiglijk</strong></td><td>Fel licht, Sterke geur, Hard geluid, Beeldschermflikkering</td></tr>
-      <tr><td><strong>Lichamelijk</strong></td><td>Intensieve inspanning, Nekspanning, Reizen, Overmatig medicijngebruik</td></tr>
+      <tr><td><strong>Eten &amp; drinken</strong></td><td>Maaltijd overgeslagen, Lang snel, Uitdroging, Alcohol, Cafeïne, Cafeïne terugtrekking, Chocolade, Oude kaas, Voedseladditieven, Verwerkt vlees</td></tr>
+      <tr><td><strong>Hormonaal</strong></td><td>Menstruatie, Ovulatie, Hormonaal anticonceptiemiddel</td></tr>
+      <tr><td><strong>Omgeving</strong></td><td>Weer-/drukverandering, Extreme temperatuur, Hoge luchtvochtigheid</td></tr>
+      <tr><td><strong>Zintuiglijk</strong></td><td>Helder / flikkerend licht, Sterke geur, Luid geluid, Scherm flikkert</td></tr>
+      <tr><td><strong>Fysiek</strong></td><td>Intensieve oefening, Nek-/schouderspanning, Reis, Overmatig gebruik van medicijnen</td></tr>
     </tbody>
   </table>
-  <h3>Aura en noodmedicatie</h3>
-  <ul>
-    <li><strong>Aura</strong> — vink aan als deze gebeurtenis werd voorafgegaan door een aura (visuele stoornissen, tintelingen, spraakveranderingen enz.).</li>
-    <li><strong>Noodmedicatie</strong> — vink aan als je tijdens deze aanval acute medicatie hebt genomen (bijv. een triptaan, NSAID of paracetamol).</li>
-  </ul>
-  <h3>Notities</h3>
-  <p>Het vrije tekstveld voor notities vangt alles op wat de gestructureerde velden niet dekken — context, observaties, wat hielp of andere details die je wilt onthouden. Tik op <strong>Opslaan</strong> als je klaar bent. De gebeurtenis verschijnt direct in de kalender.</p>
+  <h3>Opmerkingen</h3>
+  <p>Het vrije tekstveld voor opmerkingen vangt alles op wat de gestructureerde velden niet dekken: context, waarnemingen, wat hielp of andere details die je wilt onthouden. Tik op <strong>Opslaan</strong> als je klaar bent. De gebeurtenis verschijnt direct in de kalender.</p>
 
   <h2 id="editing">Gebeurtenissen bewerken en verwijderen</h2>
   <h3>Een gebeurtenis bewerken</h3>
   <ul>
     <li>Navigeer in de kalender naar de datum.</li>
     <li>Tik op de gebeurteniskaart die je wilt wijzigen.</li>
-    <li>Het formulier opent in bewerkmodus — alle velden zijn bewerkbaar.</li>
+    <li>Het formulier opent in bewerkmodus en alle velden zijn bewerkbaar.</li>
     <li>Breng je wijzigingen aan en tik op <strong>Bijwerken</strong> om op te slaan.</li>
   </ul>
   <h3>Een gebeurtenis verwijderen</h3>
   <ul>
     <li>Open de gebeurtenis in bewerkmodus (tik op de kaart in de kalender).</li>
-    <li>Scroll naar beneden en tik op <strong>Vermelding verwijderen</strong>.</li>
+    <li>Scroll naar beneden en tik op <strong>Invoer verwijderen</strong>.</li>
     <li>Er verschijnt een bevestigingsvenster. Tik op <strong>Verwijderen</strong> om de gebeurtenis definitief te wissen.</li>
   </ul>
   <div class="callout"><p><strong>Definitieve actie.</strong> Verwijderen kan niet ongedaan worden gemaakt. De gebeurtenis wordt direct uit de versleutelde database op je apparaat verwijderd.</p></div>
 
   <h2 id="analysis">Analyse</h2>
-  <p>Het analysescherm heeft bovenaan drie tabbladen: <strong>Statistieken</strong>, <strong>Correlaties</strong> en <strong>Gezondheid</strong>. Statistieken is beschikbaar voor alle gebruikers. Correlaties en Gezondheid vereisen Heda Premium.</p>
+  <p>Het analysescherm heeft bovenaan twee tabbladen: <strong>Statistieken</strong> en <strong>Observaties</strong>. Statistieken is beschikbaar voor alle gebruikers. Observaties vereist Heda Premium.</p>
 
   <h3 id="statistics">Statistieken</h3>
   <p>Het tabblad Statistieken geeft je een overzicht van hoe vaak en hoe hevig je hoofdpijn is in een gekozen periode.</p>
-  <p><strong>Periodekeuze.</strong> Kies uit vijf perioden: 7 dagen, 30 dagen, 90 dagen, 1 jaar of Alles.</p>
-  <p><strong>Overzichtskaart.</strong> De hoofdkaart toont de volgende cijfers voor de gekozen periode. Trendpijlen (↑ / ↓) vergelijken ze met de vorige vergelijkbare periode:</p>
-  <ul>
-    <li><strong>Totaal aantal gebeurtenissen</strong> — het aantal hoofdpijn- en migrainegebeurtenissen in de periode.</li>
-    <li><strong>Gemiddelde intensiteit</strong> — het gemiddelde van de intensiteit (1–5) van alle gebeurtenissen in de periode.</li>
-    <li><strong>Gebeurtenissen met aura</strong> — hoeveel aanvallen gepaard gingen met een aura.</li>
-    <li><strong>Gebeurtenissen met noodmedicatie</strong> — hoeveel aanvallen acute medicatie vereisten.</li>
-  </ul>
+  <p><strong>Periodekeuze.</strong> Kies uit vijf perioden: 7 dagen, 30 dagen, 90 dagen, 1 jaar en Alle tijd. Alle tijd begint bij de maand van je vroegste gebeurtenis.</p>
+  <p><strong>Jouw statistieken.</strong> Een overzichtskaart toont de volgende cijfers voor de gekozen periode. Trendpijlen (↑ / ↓) vergelijken elk cijfer met de vorige vergelijkbare periode:</p>
+  <div class="metric-grid">
+    <div class="metric"><b>Aanvallen</b><span>Het aantal hoofdpijn- en migrainegebeurtenissen in de periode.</span></div>
+    <div class="metric"><b>Gemiddelde intensiteit</b><span>Het gemiddelde van de intensiteit (1–5) van alle gebeurtenissen in de periode.</span></div>
+    <div class="metric"><b>Aura</b><span>Hoeveel gebeurtenissen gepaard gingen met een aura.</span></div>
+    <div class="metric"><b>Medicatie</b><span>Hoeveel gebeurtenissen noodmedicatie vereisten.</span></div>
+  </div>
   <p><strong>Grafieken.</strong></p>
   <ul>
-    <li><strong>Trendgrafiek</strong> — aantal gebeurtenissen per tijdvak (dagelijks bij 7/30/90 dagen, wekelijks bij 1 jaar, maandelijks bij Alles).</li>
-    <li><strong>Weekdag-heatmap</strong> — laat zien op welke dagen van de week je hoofdpijn het vaakst optreedt.</li>
+    <li><strong>Gebeurtenissen in de tijd</strong>: aantal gebeurtenissen per tijdvak (dagelijks bij 7/30/90 dagen, wekelijks bij 1 jaar, maandelijks bij Alle tijd).</li>
+    <li><strong>Dag van de week</strong>: laat zien op welke dagen van de week je hoofdpijn het vaakst optreedt.</li>
   </ul>
-  <p><strong>Typeverdeling en triggers.</strong> Een gestapelde staafgrafiek toont de verdeling over gebeurtenistypen (Hoofdpijn / Ernstige hoofdpijn / Migraine / Ernstige migraine) met aantallen en percentages. Daaronder toont een horizontale staafgrafiek je meest voorkomende triggers in de periode.</p>
+  <p><strong>Gebeurtenistypen en triggers.</strong> Een gestapelde balk toont de verdeling over gebeurtenistypen (Hoofdpijn / Ernstige hoofdpijn / Migraine / Ernstige migraine) met aantallen en percentages. Daaronder toont een staafgrafiek je meest voorkomende triggers in de gekozen periode. De rij <strong>Gezondheidsdata verbinden</strong> onderaan brengt je naar het tabblad Observaties.</p>
 
-  <h3 id="correlations">Correlaties</h3>
-  <p>Het tabblad Correlaties analyseert je gezondheidsgegevens — gelezen uit Health Connect, met de hand ingevoerd of geïmporteerd uit een bestand — en zoekt naar negen wetenschappelijk onderbouwde patronen die vaak aan hoofdpijn- en migraineaanvallen voorafgaan. Het kijkt terug over de laatste 90 dagen.</p>
-  <div class="callout"><p><strong>Premiumfunctie.</strong> Het tabblad Correlaties vereist Heda Premium. Het gebruikt dezelfde slaap-, hartslag-, HRV-, stappen- en sportgegevens die op het tabblad <a href="#health-tab">Gezondheid</a> staan, hoe die daar ook terecht zijn gekomen.</p></div>
-  <p><strong>Je basislijn.</strong> Een basislijnkaart bovenaan toont je mediaanwaarden over 14 dagen voor elke gezondheidsmaat. Bij maten zonder voldoende gegevens staat een „—”.</p>
+  <h3 id="correlations">Observaties</h3>
+  <div class="callout"><p><strong>Premiumfunctie.</strong> Het tabblad Observaties vereist Heda Premium. Het gebruikt de slaap-, hartslag-, HRV-, stappen- en bewegingsgegevens die Heda uit Health Connect heeft gelezen of die je met de hand hebt ingevoerd of uit een bestand hebt geïmporteerd.</p></div>
+  <p>Observaties zet je metingen van de afgelopen 90 dagen naast je vastgelegde aanvallen. Voor elk van negen controles telt het hoe vaak een grens vóór een aanval werd bereikt, en hoe vaak dezelfde meetwaarde op je andere dagen voorkwam.</p>
+  <table class="grid">
+    <thead><tr><th>Observatie</th><th>De grens is bereikt wanneer</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Slaapduur</strong></td><td>Je sliep de nacht ervoor minder dan 7 uur (aanpasbaar).</td></tr>
+      <tr><td><strong>Inslaaptijd</strong></td><td>Het tijdstip waarop je in slaap viel, varieerde in de week ervoor met meer dan 120 minuten (aanpasbaar). Vereist minstens 5 geldige nachten van de 7.</td></tr>
+      <tr><td><strong>Aantal stappen</strong></td><td>Je zette de dag ervoor minder dan 3.000 stappen (aanpasbaar).</td></tr>
+      <tr><td><strong>HRV-meting</strong></td><td>De nachtelijke HRV lag onder 80 % van je vergelijkingsniveau (aanpasbaar).</td></tr>
+      <tr><td><strong>Hartslagmeting</strong></td><td>De nachthartslag lag duidelijk boven je vergelijkingsniveau: ongeveer 8 bpm of 10 % hoger, afhankelijk van welke van de twee het kleinst is.</td></tr>
+      <tr><td><strong>Geregistreerde trainingsduur</strong></td><td>De beweging op de dag ervoor was meer dan het dubbele van je vergelijkingsniveau, en meer dan 60 minuten.</td></tr>
+      <tr><td><strong>Door apparaat geschatte diepe slaap</strong></td><td>De diepe slaap was minder dan 65 % van je vergelijkingsniveau.</td></tr>
+      <tr><td><strong>Door apparaat geschatte REM-slaap</strong></td><td>De REM-slaap was minder dan 65 % van je vergelijkingsniveau.</td></tr>
+      <tr><td><strong>Door apparaat geschatte wakkere tijd</strong></td><td>De wakkere tijd tijdens de nacht was meer dan het dubbele van je vergelijkingsniveau, meer dan 45 minuten en minstens 12 % van je slaap.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Je vergelijkingsniveau.</strong> Het vergelijkingsniveau is de mediaan van je eigen eerdere metingen uit de voorgaande 28 dagen. Het wordt pas getoond als minstens 10 van die dagen een geldige meting hebben. Elke aanval wordt, van het begin tot één dag na het einde, buiten beschouwing gelaten, zodat een aanval nooit als je „gebruikelijke” niveau meetelt. Je kunt de vergelijking opnieuw laten beginnen bij <strong>Instellingen → Gezondheidsgegevens → Vergelijkingsniveau opnieuw instellen</strong>, bijvoorbeeld na een medicatiewijziging.</p>
+  <p><strong>Het overzicht.</strong> De observaties zijn in drie groepen ingedeeld:</p>
   <ul>
-    <li><strong>Slaap</strong> — mediaan van de totale nachtslaap</li>
-    <li><strong>HRV</strong> — mediaan van de hartslagvariabiliteit (ms)</li>
-    <li><strong>Rusthartslag</strong> — mediaan van de rusthartslag (slagen/min)</li>
-    <li><strong>Stappen</strong> — mediaan van het dagelijkse aantal stappen</li>
-    <li><strong>Sport</strong> — mediaan van de dagelijkse actieve minuten</li>
-    <li><strong>Diepe slaap</strong> — mediaan van de diepe slaap per nacht</li>
-    <li><strong>REM-slaap</strong> — mediaan van de REM-slaap per nacht</li>
-    <li><strong>Wakker tijdens slaap</strong> — mediaan van de wakkere tijd binnen de slaapperiode</li>
+    <li><strong>Gezien vóór aanvallen</strong>: de grens werd vóór minstens één beoordeelde aanval bereikt. Twee balken vergelijken het aandeel <em>vóór de aanval</em> met het aandeel <em>op andere dagen</em>.</li>
+    <li><strong>Niet gezien vóór aanvallen</strong>: de grens kon worden beoordeeld maar werd nooit bereikt.</li>
+    <li><strong>Wachten op metingen</strong>: controles die verschijnen zodra er genoeg geldige metingen zijn.</li>
   </ul>
-  <p><strong>Gevonden patronen.</strong> Heda controleert bij elke hoofdpijnaanval negen wetenschappelijk onderbouwde patronen. Elke bevinding toont de gemeten waarde en de overschreden drempel — bijvoorbeeld: <em>„Je sliep 5 u 30 min vóór deze aanval (drempel: 7 u)”</em>.</p>
-  <ul>
-    <li><strong>Korte slaap</strong> — de totale slaap in de nacht ervoor was minder dan 7 uur (aanpasbaar bij Instellingen → Geavanceerd).</li>
-    <li><strong>Onregelmatige slaap</strong> — de slaaptijden varieerden in de voorgaande 7 dagen met meer dan 120 minuten (standaarddeviatie).</li>
-    <li><strong>Laag aantal stappen</strong> — minder dan 3 000 stappen op de dag vóór de aanval (aanpasbaar).</li>
-    <li><strong>HRV-daling</strong> — de HRV zakte onder 30 ms of onder 80 % van je persoonlijke basislijn over 14 dagen.</li>
-    <li><strong>Verhoogde rusthartslag</strong> — de rusthartslag lag op de dag vóór de aanval boven je mediaan over 14 dagen.</li>
-    <li><strong>Sportpiek</strong> — de actieve minuten waren op de dag vóór de aanval ongewoon hoog ten opzichte van je mediaan over 14 dagen.</li>
-    <li><strong>Weinig diepe slaap</strong> — de diepe slaap lag de nacht ervoor duidelijk onder je mediaan over 14 dagen.</li>
-    <li><strong>Weinig REM-slaap</strong> — de REM-slaap lag de nacht ervoor duidelijk onder je mediaan over 14 dagen.</li>
-    <li><strong>Gefragmenteerde slaap</strong> — de wakkere tijd binnen de slaapperiode was ongewoon hoog ten opzichte van de totale slaap en de basislijn.</li>
-  </ul>
-  <p><strong>Aanbevelingen.</strong> Op basis van de gevonden patronen stelt Heda persoonlijke aanbevelingen op, gerangschikt naar prioriteit (Hoog / Middel / Laag). Voorbeelden zijn de slaapduur of slaapregelmaat verbeteren, meer dagelijkse beweging, of stress en herstel beter sturen.</p>
-  <div class="callout"><p><strong>Geen medisch advies.</strong> Gevonden patronen zijn correlaties, geen diagnoses. Raadpleeg voor medische vragen over je hoofdpijn altijd een zorgverlener.</p></div>
+  <p><strong>Eén observatie.</strong> Tik op een observatie om elke beoordeelde aanval te zien, de nieuwste eerst, met de meetperiode, de bron, de vergelijkingsgegevens en de grens. Aanvallen die niet konden worden beoordeeld, staan erbij met de reden, zoals een ontbrekende meting of te weinig vergelijkingsgegevens. <strong>Metingen en bronnen</strong> opent alle details, inclusief alternatieve bronnen die niet zijn gebruikt.</p>
+  <p><strong>Beweging die je hebt vastgelegd.</strong> Heb je sessies vastgelegd, dan telt een aparte kaart de migraineaanvallen die tijdens een sessie begonnen of binnen 0–2, 2–12 en 12–24 uur erna, en groepeert je sessies naar duur, naar je eigen inspanning en per week over de laatste 12 weken.</p>
+  <p><strong>Meldingen.</strong> In Instellingen kun je <strong>Observaties om te bekijken</strong> aanzetten om een melding te krijgen wanneer er observaties zijn om te bekijken. Een tik erop opent het tabblad Observaties.</p>
+  <div class="callout"><p><strong>Geen medisch advies.</strong> De cijfers zijn beschrijvende tellingen van je eigen invoer en metingen. Ze kunnen geen oorzaak aantonen, en de grenzen zijn drempels van de app, geen klinische of persoonlijke risicogrenzen. Raadpleeg voor medische vragen over je hoofdpijn altijd een zorgverlener.</p></div>
 
-  <h3 id="health-tab">Gezondheid</h3>
-  <div class="callout"><p><strong>Premiumfunctie.</strong> Het tabblad Gezondheid vereist Heda Premium. Zolang Premium niet actief is, toont het tabblad in plaats daarvan het scherm <strong>Health Connect ontgrendelen</strong> — Heda vraagt tot die tijd geen Health Connect-machtigingen aan en leest geen gezondheidsgegevens.</p></div>
-  <p>Op het tabblad Gezondheid staan je gegevens voor slaap, hartslagvariabiliteit (HRV), rusthartslag, stappen en sport — dezelfde vijf maten die Correlaties analyseert. Gegevens kunnen er op drie manieren komen:</p>
+  <h2 id="health-tab">Gezondheid</h2>
+  <div class="callout"><p><strong>Premiumfunctie.</strong> De sectie Gezondheid vereist Heda Premium. Zolang Premium niet actief is, toont ze in plaats daarvan het scherm <strong>Health Connect ontgrendelen</strong>. Heda vraagt tot die tijd geen Health Connect-machtigingen aan en leest geen gezondheidsgegevens.</p></div>
+  <p>De sectie Gezondheid toont je nachten en dagelijkse metingen: slaap, nachthartslag, hartslagvariabiliteit (HRV), stappen en beweging. Van boven naar beneden bevat ze:</p>
   <ul>
-    <li><strong>Health Connect</strong> — automatisch gelezen uit een gekoppelde wearable of een andere app die naar Health Connect schrijft. Elke synchronisatie haalt de laatste 30 dagen op, en dagen die je al hebt gesynchroniseerd blijven op je apparaat, zodat je historie blijft groeien. Tik op <strong>Vernieuwen</strong> om meteen te synchroniseren. Zie <a href="#health-connect">Health Connect</a> voor de instelling.</li>
-    <li><strong>Handmatige waarden</strong> — tik onder <em>Handmatige waarden</em> op <strong>Waarde voor een dag toevoegen</strong> om rusthartslag, HRV, slaapduur, stappen of sport met de hand in te voeren voor een willekeurige dag. Een bronlabel (bijvoorbeeld „Polar Flow → Nightly Recharge”) houdt bij waar de cijfers vandaan komen. Een waarde buiten het gebruikelijke bereik krijgt een waarschuwing maar kan toch worden opgeslagen, en elke handmatige waarde kan later worden bewerkt of verwijderd.</li>
-    <li><strong>Importeren uit een bestand</strong> — tik op <strong>Importeren uit een bestand</strong> om een CSV-bestand in te lezen dat uit een ander apparaat of een andere app is geëxporteerd. Je kiest het bestand, koppelt de kolommen aan de datum- en waardevelden en bekijkt een voorbeeld — gelezen en overgeslagen rijen, nieuwe dagen, dagen die al een waarde hebben, en het volledige datumbereik — voordat er iets wordt opgeslagen. Heeft een dag al een waarde, dan kies je één keer of die van jou behouden blijft of wordt vervangen door de geïmporteerde.</li>
+    <li><strong>Afgelopen nacht</strong>: de waarden van afgelopen nacht en een regel die vertelt of alles binnen je gebruikelijke bereik ligt of welk signaal afwijkt van je vergelijkingsniveau. Een vergelijking verschijnt zodra er 10 nachten uit de afgelopen 28 dagen zijn verzameld.</li>
+    <li><strong>Ochtend- en avondregistratie</strong>: zie hieronder.</li>
+    <li><strong>Trend</strong>: een curve van het gekozen signaal over je recente nachten, met de band van je vergelijkingsniveau, een 7-daags gemiddelde en de dagen met een aanval. Tik op de curve om één nacht af te lezen.</li>
+    <li><strong>Alle signalen tonen</strong>: een tabel van elk signaal met de afwijking en het recente bereik. Ze toont ook de <strong>luchtdruk</strong> en de verandering in 6 uur, gemeten met de barometer van de telefoon zelf als die er een heeft.</li>
+    <li><strong>Nachten</strong>: een lijst met je nachten. Tik op een nacht om de details te openen: slaapvenster, slaapfasen, hartslag, HRV, overige waarden, de ruwe metingen en het gebruikte vergelijkingsniveau.</li>
+    <li><strong>Waarden toevoegen of importeren</strong>: <strong>Handmatige invoer</strong> en <strong>CSV-import</strong>.</li>
   </ul>
-  <p>Waarden die je invoert of importeert krijgen het label <strong>Handmatig</strong>, worden precies zoals Health Connect-gegevens bewaard — versleuteld, alleen op je apparaat — en worden door Correlaties gebruikt naast alles wat uit Health Connect is gelezen. Het intrekken van de Health Connect-toegang raakt ze niet.</p>
-  <p>De rest van het tabblad toont je laatst gesynchroniseerde nacht met het slaapvenster, een slaapgemiddelde over 30 dagen, een trend van de slaapduur en een lijst met <strong>Dagelijkse gezondheidsdetails</strong> per dag.</p>
+  <h3 id="check-in">Dagelijkse check-in</h3>
+  <p>De check-in duurt ongeveer 30 seconden. De kaart <strong>Ochtendregistratie</strong> verschijnt tussen 06:00 en 11:00 en vraagt hoe je je voelde bij het wakker worden en of je voorbodesymptomen hebt (bijvoorbeeld geeuwen, een stijve nek, trek in eten of lichtgevoeligheid). De <strong>Avondregistratie</strong> verschijnt tussen 18:00 en 23:00 en vraagt naar stress, stemming, een overgeslagen maaltijd, alcohol, cafeïne, ziekte, reizen en voorbodesymptomen. Tik op <strong>Invullen</strong> om te antwoorden of op <strong>Overslaan</strong> om de kaart te sluiten. Elke vraag mag onbeantwoord blijven.</p>
+  <p>Bij <strong>Instellingen → Gezondheidsgegevens</strong> kun je de check-inkaarten uitzetten, je geboortejaar en geslacht invullen, <strong>Cyclusregistratie</strong> aanzetten (voegt een vraag over menstruatie toe aan de ochtendregistratie) en het vergelijkingsniveau opnieuw instellen.</p>
+  <h3 id="manual-values">Handmatige invoer en CSV-import</h3>
+  <p>Heb je geen gekoppeld apparaat, of wil je een dag corrigeren, dan kun je zelf waarden toevoegen:</p>
+  <ul>
+    <li><strong>Handmatige invoer</strong>: tik op <strong>Waarde voor een dag toevoegen</strong> om rusthartslag, HRV, slaapduur, stappen of beweging met de hand in te voeren voor een willekeurige datum. Een bronlabel (bijvoorbeeld „Polar Flow → Nightly Recharge”) houdt bij waar de cijfers vandaan komen. Een waarde buiten het gebruikelijke bereik krijgt een waarschuwing maar kan toch worden opgeslagen, en elke handmatige waarde kan later worden bewerkt of verwijderd.</li>
+    <li><strong>CSV-import</strong>: lees een CSV-bestand in dat uit een ander apparaat of een andere app is geëxporteerd. Je kiest het bestand, koppelt de kolommen aan de datum- en waardevelden en bekijkt een voorbeeld (gelezen en overgeslagen rijen, nieuwe dagen, dagen die al een waarde hebben, en het volledige datumbereik) voordat er iets wordt opgeslagen. Heeft een dag al een waarde, dan kies je één keer of die van jou behouden blijft of wordt vervangen door de geïmporteerde.</li>
+  </ul>
+  <p>Waarden die je invoert of importeert, worden gemarkeerd als handmatig ingevoerd, worden precies zoals Health Connect-gegevens bewaard (versleuteld, alleen op je apparaat) en gaan voor op een gemeten waarde voor dezelfde dag. Het intrekken van de Health Connect-toegang of het wissen van Health Connect-gegevens raakt ze niet.</p>
+  <h3 id="baseline">Vergelijkingsniveau</h3>
+  <p>Afwijkingen worden gemeten ten opzichte van een vergelijkingsniveau dat is opgebouwd uit je eerdere nachten. Stel het opnieuw in bij <strong>Instellingen → Gezondheidsgegevens → Vergelijkingsniveau opnieuw instellen</strong> wanneer preventieve medicatie begint, stopt of van dosis verandert, wanneer je van horloge wisselt, of na een lange ziekte of reis. Stel het niet opnieuw in vanwege één slechte nacht: afwijkingen worden pas weer berekend zodra er 10 nieuwe nachten zijn verzameld. Opnieuw instellen verwijdert geen metingen.</p>
 
-  <h2 id="reports">Rapporten</h2>
-  <p>Op het tabblad Rapporten bekijk je gestructureerde overzichten van je gegevens en exporteer je ze om te delen met een zorgverlener.</p>
-  <h3>Maandrapport</h3>
-  <p>Het maandrapport toont per gekozen maand een kalenderweergave, waarin elke dag een kleurcode naar status krijgt:</p>
-  <ul>
-    <li><strong>Geen gebeurtenissen</strong> — geen aanval vastgelegd</li>
-    <li><strong>Hoofdpijn</strong> — ten minste één hoofdpijngebeurtenis</li>
-    <li><strong>Migraine</strong> — ten minste één migrainegebeurtenis</li>
-  </ul>
-  <p>Een cirkeldiagram toont het aandeel dagen per categorie. Selecteer met de maandchips een of meer maanden. Tik op <strong>Alles selecteren</strong> of <strong>Wissen</strong> om snel alle maanden te selecteren of te deselecteren.</p>
-  <h3>Dagrapport</h3>
-  <p>Het dagrapport richt zich op afzonderlijke gebeurtenissen binnen een gekozen periode. Kies uit 7 dagen, 30 dagen, 90 dagen of Alles. Een overzichtsrij bovenaan toont het totale aantal gebeurtenissen, de gemiddelde intensiteit en het datumbereik. Daaronder staat elke gebeurtenis met type, tijd en intensiteit.</p>
-  <h3>Gegevens exporteren</h3>
-  <ul>
-    <li><strong>Exporteren als CSV</strong> — slaat een door komma's gescheiden bestand op met alle gebeurtenissen in de huidige periode. Kolommen: Datum, Tijd, Type, Intensiteit, Aura, Noodmedicatie, Triggers, Notities. Met de systeembestandskiezer van Android bepaal je waar het bestand komt te staan.</li>
-    <li><strong>Exporteren als PDF</strong> — maakt een opgemaakt PDF-document met het overzicht en de gebeurtenistabel, geschikt om af te drukken of naar een arts te sturen. <strong>Vereist Premium</strong>; zonder Premium opent de knop het aankoopvenster.</li>
-    <li><strong>Gezondheidsgegevens exporteren als CSV</strong> — exporteer desgewenst je gezondheidsgegevens naast je hoofdpijngebeurtenissen. Dit bestand heeft vier kolommen — datum, slaap in uren, HRV in milliseconden en stappen — en omvat de dagen die uit Health Connect zijn gesynchroniseerd.</li>
-  </ul>
-  <div class="callout"><p><strong>Bestandslocatie.</strong> Heda gebruikt het Storage Access Framework van Android, dus jij bepaalt waar het geëxporteerde bestand wordt opgeslagen. Er worden geen bestanden naar een server geüpload.</p></div>
+  <h2 id="exercise">Sport</h2>
+  <div class="callout"><p><strong>Premiumfunctie.</strong> De sectie Sport vereist Heda Premium. Sessies die je al hebt vastgelegd, blijven bewaard als Premium niet actief is.</p></div>
+  <h3>Een sessie timen</h3>
+  <p>Tik op <strong>Sessie starten</strong> om de timer te starten. Gebruik <strong>Pauzeren</strong> en <strong>Hervatten</strong> voor pauzes en <strong>Beëindigen</strong> om te stoppen. Heda toont zowel de <strong>beweegtijd</strong> (zonder pauzes) als de <strong>totale tijd</strong>. Er kan maar één sessie tegelijk lopen.</p>
+  <h3>Een eerdere sessie vastleggen</h3>
+  <p>Tik op <strong>Eerdere sessie vastleggen</strong> om er achteraf een in te voeren: dag, begin- en eindtijd, een optionele ervaren inspanning (Licht, Matig of Zwaar) en een notitie. Liep de sessie door na middernacht, geef dan aan dat ze de volgende dag eindigt. Onder <strong>Pauzes bewerken</strong> kun je de sessie in stukken opdelen. De beweegtijd is de som van de stukken.</p>
+  <h3>Vandaag en de laatste 7 dagen</h3>
+  <p>De pagina toont de beweegtijd en stappen van vandaag, een daggrafiek en je sessies van de laatste 7 dagen. Tik op een sessie om de beweegtijd en totale tijd, inspanning, notities, hartslag (gemiddelde, max. en min.) en stappen te zien, en om de sessie te bewerken of te verwijderen.</p>
+  <h3>Daggrafiek</h3>
+  <p>De daggrafiek tekent je hartslag en stappen uit Health Connect en arceert elke sessie en pauze. Knijp om te zoomen, tik op de grafiek om een waarde af te lezen en open hem op volledig scherm om tussen dagen te bladeren. Met <strong>Grafieklagen</strong> kies je wat er wordt getekend: stappen per uur of een lopend stappentotaal, dagen met een aanval, ontbrekende gegevens, de piek, je rusthartslag, het gemiddelde, het hartslagherstel na elk stuk en een samenvattende chip bij elke sessie.</p>
+  <h3>Overlappende sessies</h3>
+  <p>Overlapt een sessie die je in Heda hebt vastgelegd met een sessie die een andere app naar Health Connect heeft geschreven, dan vraagt Heda welke moet meetellen. Tik op <strong>Deze meetellen</strong> bij de sessie die je kiest, of op <strong>Later beslissen</strong>. Beide records blijven op je apparaat. De andere wordt alleen buiten de analyse gelaten.</p>
 
   <h2 id="settings">Instellingen</h2>
-  <p>Open Instellingen via de navigatiebalk onderaan. Wijzigingen worden meteen van kracht. De onderstaande secties staan in dezelfde volgorde als in de app.</p>
+  <p>Open Instellingen via de navigatiebalk onderaan. Wijzigingen worden meteen van kracht. De onderstaande groepen staan in dezelfde volgorde als in de app.</p>
 
   <h3>Premiumstatus</h3>
-  <p>Zolang Premium niet actief is, staat bovenaan de instellingen een kaart <strong>Premiumstatus</strong>. <strong>Premium kopen</strong> opent het aankoopvenster; <strong>Status vernieuwen</strong> controleert een bestaande aankoop opnieuw, wat je nodig hebt na een herinstallatie of een nieuwe telefoon. Is een controle mislukt, dan vertelt de kaart waarom — geen verbinding met Google Play of de verificatieserver, een betaling die nog in behandeling is, een aankoop met een ander Google-account, enzovoort. Zodra Premium actief is, verdwijnt de kaart.</p>
-  <p>Premium is een <strong>eenmalige aankoop, geen abonnement</strong>. Het ontgrendelt de tabbladen Correlaties en Gezondheid op het analysescherm (inclusief handmatige invoer en bestandsimport van gezondheidsgegevens), de automatische Health Connect-synchronisatie, de dagelijkse gezondheidsaanbevelingen en de PDF-export op het rapportenscherm.</p>
+  <p>Zolang Premium niet actief is, staat bovenaan de instellingen een kaart <strong>Premiumstatus</strong>. <strong>Premium kopen</strong> opent het aankoopvenster. <strong>Status vernieuwen</strong> controleert een bestaande aankoop opnieuw, wat je nodig hebt na een herinstallatie of een nieuwe telefoon. Is een controle mislukt, dan vertelt de kaart waarom: geen verbinding met Google Play of de verificatieserver, een betaling die nog in behandeling is, een aankoop met een ander Google-account, enzovoort. Zodra Premium actief is, verdwijnt de kaart. Zie <a href="#premium">Premium</a> voor wat het ontgrendelt.</p>
 
-  <h3>Synchronisatie en meldingen</h3>
-  <p><strong>Automatische Health Connect-synchronisatie.</strong> Als deze aanstaat, haalt Heda je nieuwste gezondheidsgegevens eenmaal per dag op de achtergrond op uit Health Connect, ook als de app gesloten is. Ze staat <strong>standaard uit</strong> en <strong>vereist Premium</strong> — tik je erop zonder Premium, dan opent het aankoopvenster. Daarnaast moeten de Health Connect-machtigingen zijn verleend.</p>
-  <p><strong>Dagelijkse gezondheidsaanbevelingen.</strong> Als deze aanstaan, stuurt Heda een dagelijkse melding wanneer een correlatie met hoge prioriteit wordt gevonden. Tik je op de melding, dan opent het analysescherm op het tabblad Correlaties. Dit staat <strong>standaard uit</strong>, <strong>vereist Premium</strong> en vereist de meldingsmachtiging van het apparaat.</p>
+  <h3>Eigen gegevens</h3>
+  <p><strong>Back-up en herstel</strong> is gratis en vereist geen Premium. <strong>Back-up maken</strong> schrijft één versleuteld bestand dat je overal kunt bewaren. Jij kiest het wachtwoord dat het vergrendelt. Het moet minstens 10 tekens hebben met een hoofdletter, een kleine letter en een cijfer, en alleen tekens zonder accenten gebruiken (ä, ö en å kunnen niet). <strong>Raak je het wachtwoord kwijt, dan is het bestand niet meer te openen. Herstel is niet mogelijk.</strong></p>
+  <p><strong>Herstellen vanuit back-up</strong> voegt het bestand samen met wat al op de telefoon staat, in plaats van dat te wissen. Bestaan sommige records aan beide kanten met verschillende inhoud, dan vraagt Heda één keer of wat op de telefoon staat behouden blijft of wordt vervangen door de back-up, en meldt daarna hoeveel items, gezondheidsdagen en sessies zijn toegevoegd, vervangen en overgeslagen. App-instellingen zoals thema en taal zitten niet in een back-up. Stel die op het nieuwe apparaat opnieuw in.</p>
+  <p><strong>Export en rapporten</strong> opent de rapporten en de CSV- en PDF-export. Zie <a href="#reports">Export en rapporten</a>.</p>
+  <p><strong>Privacy en gegevens</strong> opent het scherm waar je je account beheert, bekijkt wat er is opgeslagen en je gegevens verwijdert. Zie <a href="#privacy">Privacy en gegevens</a>.</p>
 
-  <h3>Geavanceerd</h3>
-  <p>Vouw de sectie Geavanceerd uit om de drempelwaarden van de correlatiemotor bij te stellen. De standaardwaarden volgen gangbare klinische richtlijnen voor migrainepreventie:</p>
+  <h3>Beveiliging</h3>
+  <p><strong>Biometrisch slot</strong> vereist een vingerafdruk, gezichtsontgrendeling of de pincode van het apparaat om Heda te openen. De app vergrendelt opnieuw nadat hij langer dan 30 seconden op de achtergrond is geweest. Voor de schakelaar moet in de instellingen van je apparaat een schermvergrendeling zijn ingesteld.</p>
+  <p><strong>Screenshots toestaan</strong> staat standaard uit, zodat de schermen van Heda niet kunnen worden vastgelegd of opgenomen en de voorvertoning in het overzicht van recente apps verborgen is. Zet het aan als je screenshots moet maken. Bedenk dat ze je gezondheidsgegevens kunnen tonen.</p>
+
+  <h3>Meting en apparaten</h3>
+  <p><strong>Gezondheidsgegevens</strong> (Premium) opent de instellingen voor check-in, profiel en vergelijkingsniveau die bij <a href="#health-tab">Gezondheid</a> zijn beschreven.</p>
+  <p><strong>Health Connect</strong> (Premium) opent de pagina waar je Health Connect verbindt, de gegevens vernieuwt en ze wist. Zie <a href="#health-connect">Health Connect</a>.</p>
+  <p><strong>Automatische Health Connect-synchronisatie</strong> (Premium) haalt je nieuwste gezondheidsgegevens op de achtergrond op, op de lokale tijden die je kiest, ook als de app gesloten is. Ze staat standaard aan. Zet je haar uit, dan blijft ze uit. De tijden staan als chips onder de schakelaar, standaard 10:00, 14:00, 18:00 en 22:00. Tik op een chip om de tijd te wijzigen, tik op de X om hem te verwijderen, of tik op <strong>Tijd toevoegen</strong> om er een toe te voegen (maximaal 6 tijden). Verwijder je de laatste tijd, dan gaat de synchronisatie uit. Android kan een synchronisatie een paar minuten verschuiven. De synchronisatie heeft ook de Health Connect-machtigingen nodig.</p>
+
+  <h3>App</h3>
+  <p><strong>Thema.</strong> Kies hoe de app eruitziet:</p>
+  <ul>
+    <li><strong>Licht</strong>: warme, papierkleurige lichte modus.</li>
+    <li><strong>Donker</strong>: diepe bosgroene donkere modus.</li>
+    <li><strong>Systeem</strong>: volgt automatisch de donker/licht-instelling van je apparaat.</li>
+  </ul>
+  <p><strong>Taal.</strong> Kies <strong>Systeem</strong> om de taal van je apparaat te volgen, of een van de 12 talen: English, Suomi, Svenska, Norsk (bokmål), Dansk, Deutsch, Nederlands, Français, Español, Italiano, Português en Polski.</p>
+  <p><strong>Observaties om te bekijken</strong> (Premium) stuurt een optionele melding wanneer er beoordeelbare observaties zijn om te bekijken. Dit staat standaard uit en vereist de meldingsmachtiging van het apparaat.</p>
+  <p>Met <strong>Zichtbare secties</strong> verberg je Gezondheid, Sport, Statistieken en Observaties uit de navigatie. Een sectie verbergen verandert alleen wat er wordt getoond. Er wordt niets verwijderd, en de synchronisatie op de achtergrond en de meldingen blijven doorlopen.</p>
+
+  <h3>Ondersteuning</h3>
+  <p><strong>Help en ondersteuning</strong> bevat:</p>
+  <ul>
+    <li><strong>Gebruikershandleiding</strong>: opent deze handleiding online.</li>
+    <li><strong>Rapporteer een bug</strong>: opent het formulier voor foutmeldingen.</li>
+    <li><strong>Foutrapportage</strong>: deelt desgewenst anonieme crashrapporten (GlitchTip), zodat fouten verholpen kunnen worden. <strong>Er worden nooit gezondheidsgegevens meegestuurd</strong> en er worden geen gebruiksstatistieken verzameld. Je kunt dit op elk moment wijzigen.</li>
+    <li><strong>Auteursrechten</strong>: de credits voor de app, het 3D-model en de typografie.</li>
+  </ul>
+  <p><strong>Geavanceerd</strong> bevat de aanpasbare grenzen die <a href="#correlations">Observaties</a> gebruikt. Het zijn observatiegrenzen van de app, geen gezondheidsadviezen:</p>
   <table class="grid">
     <thead><tr><th>Instelling</th><th>Standaard</th><th>Beschrijving</th></tr></thead>
     <tbody>
-      <tr><td><strong>Minimale slaap</strong></td><td>7 u 0 min</td><td>Slaap onder deze duur wordt gemarkeerd als mogelijke trigger.</td></tr>
-      <tr><td><strong>Max. slaapvariatie</strong></td><td>60 min</td><td>Een standaarddeviatie van de slaaptijden boven deze waarde activeert het patroon onregelmatige slaap.</td></tr>
-      <tr><td><strong>Minimaal aantal stappen</strong></td><td>3 000</td><td>Een stappenaantal daaronder wordt gemarkeerd als lage activiteit.</td></tr>
-      <tr><td><strong>Minimale HRV</strong></td><td>30 ms</td><td>Een HRV onder deze absolute drempel wordt gemarkeerd.</td></tr>
-      <tr><td><strong>HRV-basislijnfractie</strong></td><td>0,80</td><td>Een HRV onder deze fractie van je basislijn over 14 dagen wordt eveneens gemarkeerd.</td></tr>
+      <tr><td><strong>Slaapduur</strong></td><td>7 u 0 min</td><td>Slaap onder deze duur bereikt de grens voor Slaapduur. Bereik 3–10 u.</td></tr>
+      <tr><td><strong>Inslaaptijd</strong></td><td>120 min</td><td>Variatie in het tijdstip waarop je in slaap viel boven deze waarde bereikt de grens voor Inslaaptijd. Bereik 30–240 min.</td></tr>
+      <tr><td><strong>Aantal stappen</strong></td><td>3.000</td><td>Een aantal stappen onder deze waarde bereikt de grens voor Aantal stappen. Bereik 500–10.000.</td></tr>
+      <tr><td><strong>HRV-meting</strong></td><td>30 ms</td><td>Een vaste referentiewaarde die naast de metingen wordt getoond. Ze bepaalt niet of de HRV-grens is bereikt. Bereik 10–60 ms.</td></tr>
+      <tr><td><strong>HRV-vergelijkingsfactor</strong></td><td>0,80</td><td>Een HRV onder deze fractie van je vergelijkingsniveau bereikt de HRV-grens. Bereik 0,50–1,00.</td></tr>
     </tbody>
   </table>
-  <p>Tik op <strong>Standaardwaarden herstellen</strong> om alle drempels terug te zetten naar hun oorspronkelijke waarden.</p>
+  <p>Tik op <strong>Resetten naar standaardwaarden</strong> om alle grenzen terug te zetten naar hun oorspronkelijke waarden.</p>
 
-  <h3>Beveiliging</h3>
-  <p>De sectie Beveiliging bevat de schakelaar <strong>Biometrisch slot</strong> — vereis een vingerafdruk, gezichtsontgrendeling of pincode om Heda te openen. De schakelaar blijft onbeschikbaar totdat je in de instellingen van je apparaat een schermvergrendeling hebt ingesteld.</p>
+  <h3>Versie en colofon</h3>
+  <p>Onderaan het scherm staan de geïnstalleerde appversie en een link naar het <strong>Colofon (Impressum)</strong> met de aanbiedergegevens van EXSports Oy.</p>
 
-  <h3>Back-up</h3>
-  <p>De sectie Back-up heeft één rij, <strong>Back-up en herstel</strong>, en die is gratis — Premium is niet nodig. <strong>Back-up maken</strong> schrijft één versleuteld bestand dat je overal kunt bewaren; jij kiest het wachtwoord dat het vergrendelt, en dat moet minstens 10 tekens hebben met een hoofdletter, een kleine letter en een cijfer, en alleen tekens zonder accenten gebruiken (tekens als ä, ö en å kunnen niet). <strong>Raak je het wachtwoord kwijt, dan is het bestand niet meer te openen — herstel is niet mogelijk.</strong></p>
-  <p><strong>Herstellen vanuit back-up</strong> voegt het bestand samen met wat al op de telefoon staat, in plaats van dat te wissen. Bestaan sommige records aan beide kanten met verschillende inhoud, dan vraagt Heda één keer of wat op de telefoon staat behouden blijft of wordt vervangen door de back-up, en meldt daarna hoeveel items en gezondheidsdagen zijn toegevoegd, vervangen en overgeslagen. App-instellingen zoals thema en taal zitten niet in een back-up — stel die op het nieuwe apparaat opnieuw in.</p>
-
-  <h3>Weergave</h3>
-  <p><strong>Thema.</strong> Kies hoe de app eruitziet:</p>
+  <h2 id="reports">Export en rapporten</h2>
+  <p>Open <strong>Instellingen → Export en rapporten</strong> om gestructureerde overzichten van je gegevens te bekijken en ze te exporteren om te delen met een zorgverlener.</p>
+  <h3>Maandelijks rapport</h3>
+  <p>Het maandelijkse rapport toont per gekozen maand een kalenderweergave, waarin elke dag een kleurcode naar status krijgt:</p>
   <ul>
-    <li><strong>Licht</strong> — warme, papierkleurige lichte modus.</li>
-    <li><strong>Donker</strong> — diepe bosgroene donkere modus (standaard).</li>
-    <li><strong>Systeem</strong> — volgt automatisch de donker/licht-instelling van je apparaat.</li>
+    <li><strong>Geen evenementen</strong>: geen aanval vastgelegd</li>
+    <li><strong>Hoofdpijn</strong>: ten minste één hoofdpijngebeurtenis</li>
+    <li><strong>Migraine</strong>: ten minste één migrainegebeurtenis</li>
   </ul>
-  <p><strong>Taal.</strong> Kies uit meer dan 30 talen, gegroepeerd per regio (Noords, Germaans, Romaans, Slavisch, Baltisch en Overig). De gekozen taal geldt voor alle tekst in de app. Kies <strong>Systeem</strong> om de taalinstelling van je apparaat te volgen.</p>
-
-  <h3>Diagnostiek</h3>
-  <p><strong>Foutrapportage</strong> deelt desgewenst anonieme crashrapporten (GlitchTip), zodat fouten verholpen kunnen worden. <strong>Er worden nooit gezondheidsgegevens meegestuurd</strong> en er worden geen gebruiksstatistieken verzameld. Je kunt dit op elk moment wijzigen; de app herstart de rapportagecomponent dan.</p>
-
-  <h3>Hulp en juridisch</h3>
+  <p>Een cirkeldiagram toont het aandeel dagen per categorie. Selecteer met de maandchips een of meer maanden. Tik op <strong>Selecteer alles</strong> of <strong>Duidelijk</strong> om snel alle maanden te selecteren of te deselecteren.</p>
+  <h3>Dagelijks rapport</h3>
+  <p>Het dagelijkse rapport richt zich op afzonderlijke gebeurtenissen binnen een gekozen periode. Kies uit 7 dagen, 30 dagen, 90 dagen of Altijd. Een overzichtsrij bovenaan toont het totale aantal gebeurtenissen, de gemiddelde intensiteit en het datumbereik. Daaronder staat elke gebeurtenis met type, tijd en intensiteit.</p>
+  <h3>Gegevens exporteren</h3>
   <ul>
-    <li><strong>Gebruikershandleiding</strong> — opent deze handleiding online.</li>
-    <li><strong>Vrijwaring</strong> — de medische en aansprakelijkheidsvrijwaring.</li>
-    <li><strong>Impressum</strong> — aanbiedergegevens van EXSports Oy.</li>
-    <li><strong>Privacy en gegevens</strong> — opent het scherm Privacy en gegevens, waar je je account beheert, ziet wat er is opgeslagen, je AVG-rechten uitoefent en je gegevens verwijdert. Zie <a href="#privacy">Privacy en gegevens</a>.</li>
-    <li><strong>Rapporteer een bug</strong> — opent het formulier voor foutmeldingen.</li>
+    <li><strong>Exporteren als PDF</strong>: maakt een opgemaakt PDF-document met het overzicht en de gebeurtenistabel, geschikt om af te drukken of naar een arts te sturen. <strong>Vereist Premium</strong>. Zonder Premium opent een tik op de knop het aankoopvenster.</li>
+    <li><strong>Exporteren als CSV</strong>: slaat een door komma's gescheiden bestand op met alle gebeurtenissen in de huidige periode. Kolommen: Datum, Tijd, Type, Intensiteit, Aura, Reddingsmedicatie, Triggers, Opmerkingen.</li>
+    <li><strong>Exporteer HC-gegevens als CSV</strong>: slaat de dagwaarden op die voor dezelfde periode uit Health Connect zijn gesynchroniseerd. Dit bestand heeft vier kolommen: datum, slaap in uren, HRV in milliseconden en stappen.</li>
   </ul>
-
-  <h3>Over</h3>
-  <p>Onderaan het scherm staan de geïnstalleerde appversie en een uitklapbaar blok <strong>Auteursrechten</strong> met de credits voor de app, het 3D-model en de typografie.</p>
+  <div class="callout"><p><strong>Bestandslocatie.</strong> Met de systeembestandskiezer van Android bepaal je waar het geëxporteerde bestand wordt opgeslagen. Er worden geen bestanden naar een server geüpload.</p></div>
 
   <h2 id="privacy">Privacy en gegevens</h2>
-  <p>Open <strong>Instellingen → Privacy en gegevens</strong> om alle gegevens- en accountinstellingen te beheren.</p>
+  <p>Open <strong>Instellingen → Privacy en gegevens</strong> om je account en je gegevens te beheren.</p>
   <h3>Je account</h3>
-  <p>Bovenaan het scherm staat het Google-account waarmee je bent ingelogd. Tik op <strong>Uitloggen</strong> om uit de app te loggen. Je gegevens blijven op het apparaat; je kunt op elk moment weer inloggen.</p>
-  <h3>Welke gegevens worden bewaard</h3>
-  <p>Alle gegevens worden lokaal op je apparaat bewaard in twee versleutelde databases:</p>
+  <p>Bovenaan het scherm staat het Google-account waarmee je bent ingelogd. Tik op <strong>Meld u af</strong> om uit de app te loggen. Je gegevens blijven op het apparaat en je kunt op elk moment weer inloggen.</p>
+  <h3>Welke gegevens worden opgeslagen</h3>
+  <p>Alle gezondheidsgegevens worden lokaal op je apparaat bewaard en versleuteld:</p>
   <table class="grid">
     <thead><tr><th>Gegevenstype</th><th>Inhoud</th><th>Versleuteling</th></tr></thead>
     <tbody>
-      <tr><td><strong>Hoofdpijngebeurtenissen</strong></td><td>Tijdstempels, pijngebieden, intensiteit, aura, noodmedicatie, triggers, notities</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Health Connect-cache</strong></td><td>Slaap, slaapfasen, HRV, hartslag, stappen en sport gesynchroniseerd uit Health Connect</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Handmatige gezondheidsinvoer</strong></td><td>Rusthartslag, HRV, slaapduur, stappen en sport die je met de hand hebt ingevoerd of uit een bestand hebt geïmporteerd</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Hoofdpijn gebeurtenissen</strong></td><td>Tijdstempels, pijngebieden, intensiteit, aura, noodmedicatie, triggers, opmerkingen</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Health Connect-gegevens</strong></td><td>Slaap, slaapfasen, HRV, hartslag, stappen en beweging gelezen uit Health Connect, en de daaruit berekende nachtelijke cijfers</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Handmatige gezondheidsinvoer</strong></td><td>Rusthartslag, HRV, slaapduur, stappen en beweging die je met de hand hebt ingevoerd of uit een bestand hebt geïmporteerd</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Check-ins en sessies</strong></td><td>Je antwoorden bij de ochtend- en avondregistratie, je gezondheidsprofiel, de sessies die je hebt vastgelegd en luchtdrukmetingen van de barometer van de telefoon</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Authenticatietoken</strong></td><td>Supabase-gebruikers-ID, e-mail, tijdstempel van inloggen, accountkoppeling</td><td>AES-256-GCM (Tink)</td></tr>
-      <tr><td><strong>App-instellingen</strong></td><td>Alleen thema- en taalvoorkeur — geen gezondheidsgegevens</td><td>Onversleuteld</td></tr>
+      <tr><td><strong>App-instellingen</strong></td><td>Thema, taal en andere voorkeuren. Geen gezondheidsgegevens.</td><td>Onversleuteld</td></tr>
     </tbody>
   </table>
   <p>De versleutelingssleutels staan in de Android Keystore, waar mogelijk hardwarematig beveiligd, en verlaten het apparaat nooit.</p>
+  <div class="callout"><p><strong>Als lokale gegevens niet kunnen worden geopend.</strong> Na het terugzetten van een apparaat kan de versleutelingssleutel zijn veranderd, en dan toont Heda het scherm <strong>Lokale gegevens kunnen niet worden geopend</strong>. <strong>Lokale gegevens resetten</strong> verwijdert de onleesbare gegevens. Je account en instellingen blijven behouden, en daarna kun je vanuit Instellingen een back-upbestand herstellen.</p></div>
   <h3>Je rechten onder de AVG</h3>
   <p>Heda voldoet aan artikel 9 van de EU-AVG (bijzondere categorieën persoonsgegevens). Je rechten:</p>
   <ul>
-    <li><strong>Recht op inzage (art. 15)</strong> — al je gegevens zijn zichtbaar in Kalender en Statistieken.</li>
-    <li><strong>Recht op rectificatie (art. 16)</strong> — bewerk elke gebeurtenis door erop te tikken in de kalender.</li>
-    <li><strong>Recht op wissing (art. 17)</strong> — verwijder alle gegevens via de gevarenzone (zie hieronder).</li>
-    <li><strong>Recht op beperking (art. 18)</strong> — log uit om alle verwerking te stoppen.</li>
-    <li><strong>Recht op dataportabiliteit (art. 20)</strong> — maak een versleutelde back-up bij <strong>Instellingen → Back-up</strong>, of exporteer alle gebeurtenissen als CSV vanuit het rapportenscherm.</li>
-    <li><strong>Recht van bezwaar (art. 21)</strong> — log uit; de verwerking stopt onmiddellijk.</li>
+    <li><strong>Recht van toegang (art. 15)</strong>: al je gegevens zijn zichtbaar in de app.</li>
+    <li><strong>Recht op rectificatie (Art. 16)</strong>: bewerk elke gebeurtenis door erop te tikken in de kalender.</li>
+    <li><strong>Recht op verwijdering (Art. 17)</strong>: verwijder alle gegevens via de Gevarenzone (zie hieronder).</li>
+    <li><strong>Recht op beperking (Art. 18)</strong>: log uit om de verwerking te stoppen, of verwijder de lokale gegevens en behoud je account.</li>
+    <li><strong>Recht op gegevensportabiliteit (art. 20)</strong>: maak een versleutelde back-up bij <strong>Instellingen → Back-up en herstel</strong>, of exporteer je gebeurtenissen als CSV vanuit <strong>Export en rapporten</strong>.</li>
+    <li><strong>Recht van bezwaar (art. 21)</strong>: log uit en de verwerking stopt onmiddellijk.</li>
   </ul>
   <h3>Gevarenzone</h3>
-  <p><strong>Deze acties zijn definitief en kunnen niet ongedaan worden gemaakt.</strong></p>
+  <p><strong>Deze acties zijn permanent en kunnen niet ongedaan worden gemaakt.</strong></p>
   <ul>
-    <li><strong>Lokale gegevens verwijderen (account behouden)</strong> — verwijdert definitief alle hoofdpijnrecords, gezondheidsgegevens, instellingen en versleutelingssleutels van dit apparaat. De koppeling met je Google-account blijft bestaan, zodat je op elk apparaat weer kunt inloggen.</li>
-    <li><strong>Account en alle gegevens verwijderen</strong> — verwijdert definitief al het bovenstaande plus je Supabase-account. Herstel is niet mogelijk. Een bevestiging in twee stappen is vereist.</li>
+    <li><strong>Lokale gegevens verwijderen (account behouden)</strong>: verwijdert definitief alle hoofdpijnrecords, gezondheidsgegevens, instellingen en versleutelingssleutels van dit apparaat. De koppeling met je Google-account blijft bestaan.</li>
+    <li><strong>Verwijder account en alle gegevens</strong>: verwijdert definitief al het bovenstaande plus je Heda-account. Herstel is niet mogelijk. Een bevestiging in twee stappen is vereist. Je Premium-aankoop blijft bij Google Play en kan later met hetzelfde Google-account worden hersteld.</li>
   </ul>
 
   <h2 id="health-connect">Health Connect</h2>
-  <p>Health Connect is Googles uniforme platform voor gezondheidsgegevens op Android. Heda leest er vijf soorten gezondheidsgegevens uit om de tabbladen Correlaties en Gezondheid op het analysescherm te voeden. Heb je geen gekoppeld apparaat of app, dan kun je dezelfde vijf maten met de hand invoeren of uit een bestand importeren — zie <a href="#health-tab">Gezondheid</a>.</p>
+  <p>Health Connect is Googles uniforme platform voor gezondheidsgegevens op Android. Heda leest er vijf soorten gezondheidsgegevens uit voor de weergaven Gezondheid, Sport en Observaties. Heb je geen gekoppeld apparaat of gekoppelde app, dan kun je waarden met de hand invoeren of uit een bestand importeren. Zie <a href="#manual-values">Handmatige invoer en CSV-import</a>.</p>
   <div class="metric-grid">
     <div class="metric"><b>Slaapsessies</b><span>Nachtelijke slaapduur en slaapfasen (REM, diep, licht en wakkere tijd) uit je wearable of slaap-app.</span></div>
-    <div class="metric"><b>Hartslagvariabiliteit (HRV)</b><span>Dagelijkse RMSSD-metingen die herstelstatus en de balans van het autonome zenuwstelsel aangeven.</span></div>
-    <div class="metric"><b>Hartslag</b><span>Doorlopende hartslagmetingen waaruit het daggemiddelde en de rusthartslag worden berekend.</span></div>
-    <div class="metric"><b>Stappen</b><span>Dagelijks aantal stappen van je telefoon of wearable.</span></div>
-    <div class="metric"><b>Sportsessies</b><span>De duur van sportsessies, gebruikt om het dagelijkse activiteitsniveau te berekenen.</span></div>
+    <div class="metric"><b>Hartslagvariabiliteit (HRV)</b><span>RMSSD-metingen die je wearable vastlegt.</span></div>
+    <div class="metric"><b>Hartslag</b><span>Hartslagmetingen, gebruikt voor je nachthartslag en de grafiek bij Sport.</span></div>
+    <div class="metric"><b>Aantal stappen</b><span>Stappen van je telefoon of wearable.</span></div>
+    <div class="metric"><b>Sportsessies</b><span>Sportsessies die door andere apps zijn vastgelegd.</span></div>
   </div>
-  <div class="callout"><p><strong>Alleen lezen.</strong> Heda leest uitsluitend gegevens uit Health Connect — het schrijft er nooit naartoe. Alleen de recordtypen die nodig zijn voor de correlatieanalyse worden aangevraagd.</p></div>
+  <div class="callout"><p><strong>Alleen lezen.</strong> Heda leest uitsluitend gegevens uit Health Connect en schrijft er nooit naartoe. Alleen de hierboven genoemde recordtypen worden aangevraagd.</p></div>
   <h3>Health Connect instellen</h3>
   <ul>
-    <li>Open in Heda het tabblad <strong>Gezondheid</strong> op het analysescherm. Zonder Premium toont het tabblad in plaats daarvan het scherm <strong>Health Connect ontgrendelen</strong> — Heda vraagt pas Health Connect-machtigingen aan wanneer Premium actief is.</li>
-    <li>Is de Health Connect-app niet geïnstalleerd, tik dan op <strong>Health Connect installeren</strong> om die uit Google Play te halen. (Android 9 en nieuwer. Op Android 14+ is Health Connect ingebouwd.)</li>
-    <li>Tik op <strong>Health Connect koppelen</strong>.</li>
+    <li>Open in Heda <strong>Instellingen → Meting en apparaten → Health Connect</strong>. Hiervoor is Premium nodig. Heda vraagt geen Health Connect-machtigingen aan totdat Premium actief is.</li>
+    <li>Is de Health Connect-app niet geïnstalleerd, tik dan op <strong>Health Connect installeren</strong> om die uit Google Play te halen. Op Android 14 en nieuwer is Health Connect ingebouwd.</li>
+    <li>Tik op <strong>Health Connect verbinden</strong>.</li>
     <li>Geef Heda in het machtigingenscherm van Health Connect toegang tot <strong>Slaap</strong>, <strong>Hartslagvariabiliteit</strong>, <strong>Hartslag</strong>, <strong>Stappen</strong> en <strong>Sport</strong>.</li>
-    <li>Ga terug naar Heda. De laatste 30 dagen worden opgehaald en weergegeven. Je kunt afzonderlijke dagen nog steeds met de hand aanvullen of corrigeren — zie <a href="#health-tab">Gezondheid</a>.</li>
+    <li>Ga terug naar Heda. De laatste 30 dagen worden opgehaald. Je nachten verschijnen daarna in de sectie Gezondheid.</li>
   </ul>
-  <h3>Synchronisatie op de achtergrond</h3>
-  <p>Standaard worden gezondheidsgegevens alleen opgehaald wanneer je het tabblad Gezondheid opent of op <strong>Vernieuwen</strong> tikt. Zet <strong>Automatische Health Connect-synchronisatie</strong> aan in de instellingen om de gegevens eenmaal per dag op de achtergrond op te halen.</p>
-  <h3>Toegang intrekken</h3>
-  <p>Je kunt Heda's Health Connect-machtigingen op elk moment intrekken in de Health Connect-app (<strong>Apps en apparaten beheren → Heda → Machtigingen</strong>) of via het tabblad <strong>Gezondheid</strong> in Heda. Eerder gecachte gegevens blijven op je apparaat totdat je ze verwijdert via <strong>Privacy en gegevens → Lokale gegevens verwijderen</strong>. Waarden die je met de hand hebt ingevoerd of uit een bestand hebt geïmporteerd, worden door het intrekken van de toegang niet geraakt.</p>
-  <div class="callout"><p><strong>Gegevens blijven op het apparaat.</strong> Health Connect-gegevens worden gecacht in de versleutelde database op het apparaat en worden nooit naar een server gestuurd.</p></div>
+  <p>Verleen je maar een deel van de machtigingen, of trek je er later een in, dan gaat Heda verder met de gegevens die het kan lezen. Waarden die al zijn opgeslagen, blijven bewaard.</p>
+  <h3>Synchroniseren</h3>
+  <p>Tik op de Health Connect-pagina op <strong>Vernieuwen</strong> om de laatste 30 dagen direct op te halen. Dagen die je al hebt gesynchroniseerd, blijven op je apparaat, zodat je historie blijft groeien. <strong>Automatische Health Connect-synchronisatie</strong> bij <strong>Instellingen → Meting en apparaten</strong> haalt daarnaast de laatste paar dagen op de achtergrond op, op de tijden die je kiest, standaard om 10:00, 14:00, 18:00 en 22:00.</p>
+  <h3>Wissen en intrekken</h3>
+  <p><strong>Lokale gegevens wissen</strong> op de Health Connect-pagina verwijdert de metingen die Heda uit Health Connect op dit apparaat heeft opgeslagen. Health Connect behoudt zijn eigen kopieën, en waarden die je met de hand hebt ingevoerd of geïmporteerd, blijven onaangetast.</p>
+  <p>Je kunt Heda's Health Connect-machtigingen op elk moment intrekken in de Health Connect-app (<strong>Apps en apparaten beheren → Heda → Machtigingen</strong>). Gegevens die al zijn opgeslagen, blijven op je apparaat totdat je ze wist.</p>
+  <div class="callout"><p><strong>Gegevens blijven op het apparaat.</strong> Health Connect-gegevens worden bewaard in de versleutelde database op het apparaat en worden nooit naar een server gestuurd.</p></div>
+
+  <h2 id="premium">Premium</h2>
+  <p>Premium is een <strong>eenmalige aankoop, geen abonnement</strong>. Het dagboek zelf is gratis: de kalender, het vastleggen, de statistieken, de rapporten, de CSV-export en de back-ups vereisen geen Premium. Premium ontgrendelt:</p>
+  <ul>
+    <li>de sectie <strong>Gezondheid</strong>, inclusief Health Connect, handmatige invoer en CSV-import van gezondheidsgegevens, en de check-ins</li>
+    <li>het tabblad <strong>Observaties</strong> en de bijbehorende meldingen</li>
+    <li>de sectie <strong>Sport</strong></li>
+    <li>het dagoverzicht in de kalender (afgelopen nacht, check-in en sessies)</li>
+    <li>de automatische Health Connect-synchronisatie</li>
+    <li><strong>PDF-export</strong></li>
+  </ul>
+  <p>Koop Premium vanaf een vergrendeld scherm of via de kaart Premiumstatus in Instellingen. De aankoop hoort bij het Google Play-account waarmee je hem hebt gedaan. Log na een herinstallatie of een nieuwe telefoon in met hetzelfde Google-account en tik in Instellingen op <strong>Status vernieuwen</strong>.</p>
 
   <hr>
-  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Deze documentatie wordt bijgewerkt naarmate de app zich ontwikkelt. Laatst herzien in augustus 2026.</p>
+  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Deze documentatie wordt bijgewerkt naarmate de app zich ontwikkelt. Laatst herzien in december 2026.</p>
 
   <div class="doc-cta">
     <h3>Vragen over Heda?</h3>

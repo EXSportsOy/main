@@ -56,8 +56,8 @@
     <a class="backlink" href="/heda/en/index.html"><span>←</span> Heda</a>
     <p class="eyebrow">Heda · Guide</p>
     <h1>How to use Heda</h1>
-    <div class="meta"><span>UK English</span><span>Last revised <b>August 2026</b></span></div>
-    <p class="lead" style="margin-top:20px;">A quiet diary for headache and migraine. Log your attacks, symptoms and notes — all stored privately on your device.</p>
+    <div class="meta"><span>UK English</span><span>Last revised <b>December 2026</b></span></div>
+    <p class="lead" style="margin-top:20px;">A quiet diary for headache and migraine. Log your attacks, symptoms and notes. Everything is stored privately on your device.</p>
   </div>
 </section>
 
@@ -72,114 +72,131 @@
       <li><a href="#logging"><span class="counter">04</span>Logging an event</a></li>
       <li><a href="#editing"><span class="counter">05</span>Editing &amp; deleting</a></li>
       <li><a href="#analysis"><span class="counter">06</span>Analysis</a></li>
-      <li><a href="#reports"><span class="counter">07</span>Reports</a></li>
-      <li><a href="#settings"><span class="counter">08</span>Settings</a></li>
-      <li><a href="#privacy"><span class="counter">09</span>Privacy &amp; Data</a></li>
-      <li><a href="#health-connect"><span class="counter">10</span>Health Connect</a></li>
+      <li><a href="#health-tab"><span class="counter">07</span>Health</a></li>
+      <li><a href="#exercise"><span class="counter">08</span>Exercise</a></li>
+      <li><a href="#settings"><span class="counter">09</span>Settings</a></li>
+      <li><a href="#reports"><span class="counter">10</span>Export &amp; reports</a></li>
+      <li><a href="#privacy"><span class="counter">11</span>Privacy &amp; Data</a></li>
+      <li><a href="#health-connect"><span class="counter">12</span>Health Connect</a></li>
+      <li><a href="#premium"><span class="counter">13</span>Premium</a></li>
     </ol>
   </nav>
 
   <h2 id="overview">Overview</h2>
   <p>Heda is an offline-first headache and migraine diary for Android. All health data is encrypted and stored only on your device.</p>
-  <p>The app has four main areas, accessible from the bottom navigation bar:</p>
+  <p>The app has five main areas in the bottom navigation bar. Health and Exercise require Heda Premium. You can hide the sections you do not use in <strong>Settings → Visible sections</strong>.</p>
   <div class="areas">
     <div class="area"><h4>Calendar</h4><p>Browse and manage your headache events by date. Add new events from here.</p></div>
-    <div class="area"><h4>Analysis</h4><p>Statistics and trend charts for all users. Correlations and Health (premium) detect patterns and hold your health data.</p></div>
-    <div class="area"><h4>Reports</h4><p>Monthly and daily summaries with charts. Export your data as CSV or PDF.</p></div>
-    <div class="area"><h4>Settings</h4><p>Premium status, sync and notifications, security, backup, theme, language, privacy, and advanced options.</p></div>
+    <div class="area"><h4>Analysis</h4><p>Statistics for all users. Observations (Premium) sets your measurements alongside your logged attacks.</p></div>
+    <div class="area"><h4>Health (Premium)</h4><p>Last night, morning and evening check-ins, trends and a list of your nights.</p></div>
+    <div class="area"><h4>Exercise (Premium)</h4><p>An exercise timer, logged exercises and a heart rate and step chart for the day.</p></div>
+    <div class="area"><h4>Settings</h4><p>Backup, export and reports, privacy, security, Health Connect, theme, language and visible sections.</p></div>
   </div>
 
   <h2 id="getting-started">Getting started</h2>
+  <h3>Terms and consent</h3>
+  <p>On first launch, Heda asks you to review and accept the privacy policy and the medical disclaimer. If you decline, the app closes. If either document changes later, Heda asks you to accept the updated version.</p>
+  <p>Next, Heda asks whether you want to share anonymous crash reports. This does not send any health data. You can change your choice later in <strong>Settings → Help &amp; support</strong>.</p>
+  <ul>
+    <li><strong>Anonymous crash reports</strong>: automatically reports crashes so bugs can be fixed quickly (GlitchTip). No usage analytics are collected.</li>
+  </ul>
   <h3>Sign in</h3>
-  <p>Heda requires a Google account to protect your data. Signing in creates an encrypted, device-bound key linked to your account — no health or diary data is stored in the cloud.</p>
+  <p>Heda requires a Google account to protect your data. Signing in creates an encrypted, device-bound key linked to your account. No health or diary data is stored in the cloud.</p>
   <ul>
     <li>Open Heda after installing it from Google Play.</li>
     <li>Tap <strong>Sign in with Google</strong> and choose your Google account.</li>
-    <li>Your account is now bound to this installation. The same Google account must be used if you reinstall the app.</li>
+    <li>Your account is now bound to this installation. If you sign in with a different Google account later, Heda asks you to use the original account or remove all local data.</li>
   </ul>
   <div class="callout"><p><strong>Privacy first.</strong> Heda does not upload any health data to external servers. Your Google account links the encryption keys to you on this device. Supabase processes your Google account email address for sign-in and to verify your one-time Premium purchase through Google Play, as described in the privacy policy.</p></div>
-  <h3>First-run consent</h3>
-  <p>On first launch, Heda asks whether you want to share anonymous crash reports. This does not send any health data. You can change your choice later in <strong>Settings → Privacy &amp; Data</strong>.</p>
-  <ul>
-    <li><strong>Anonymous crash reports</strong> — automatically reports crashes so bugs can be fixed quickly (GlitchTip). No usage analytics are collected.</li>
-  </ul>
+  <h3>App updates</h3>
+  <p>When Google Play has downloaded a new version in the background, Heda shows an <strong>Update ready</strong> prompt. Tap <strong>Restart now</strong> to finish the update, or <strong>Later</strong> to be asked again the next time you start the app.</p>
 
   <h2 id="calendar">Calendar</h2>
-  <p>The Calendar is your daily view. It shows the current month at a glance, with coloured dots indicating headache intensity on each day.</p>
+  <p>The Calendar is your daily view. It shows the current month at a glance, with dots marking the days that have logged attacks.</p>
   <h3>Month view</h3>
-  <p>The month strip at the top shows the current month in an ISO-week grid (weeks run Monday–Sunday). Each day that has at least one logged event shows a small intensity dot:</p>
+  <p>The month strip at the top shows the current month in a week grid. Each day touched by at least one logged event shows a dot coloured by the day's highest intensity:</p>
   <ul>
-    <li><strong>Blue</strong> — intensity 1–3 (mild)</li>
-    <li><strong>Red</strong> — intensity 4–5 (severe)</li>
+    <li><strong>Accent colour</strong>: intensity 1–3. The dot gets stronger as the intensity rises.</li>
+    <li><strong>Red</strong>: intensity 4–5 (severe)</li>
   </ul>
-  <p>Use the <strong>‹</strong> and <strong>›</strong> buttons to navigate between months. Tap any date to select it and see that day's events below. The current date is highlighted. Tapping the <strong>Today</strong> label or today's date scrolls back to the current day.</p>
+  <p>An attack that runs past midnight is marked and listed on both days. Use the <strong>‹</strong> and <strong>›</strong> buttons to move between months. Tap any date to select it and see that day below. The current date is highlighted.</p>
   <h3>Event cards</h3>
   <p>Events for the selected date are shown as cards below the month strip. Each card displays:</p>
   <ul>
     <li>The <strong>headache type</strong> (Headache or Migraine)</li>
-    <li><strong>Time range</strong> — start and end time, and the duration</li>
-    <li>An <strong>intensity bar</strong> (1–5 scale)</li>
-    <li>Aura and rescue medication indicators, if logged</li>
+    <li>The <strong>start and end time</strong></li>
+    <li>The <strong>intensity</strong> (1–5) as a figure and a bar</li>
+    <li>Aura and rescue medication indicators, and your notes, if logged</li>
   </ul>
   <p>Tap a card to open it in <strong>edit mode</strong> where all fields can be changed.</p>
   <h3>Quick Add</h3>
   <p>For fast logging, tap <strong>Quick Add</strong> at the bottom of the Calendar screen. A sheet slides up with the most essential fields:</p>
   <ul>
-    <li><strong>Type</strong> — Headache or Migraine</li>
-    <li><strong>Intensity</strong> — slider 1–5</li>
-    <li><strong>Aura</strong> — checkbox</li>
-    <li><strong>Rescue medication</strong> — checkbox</li>
+    <li><strong>Type</strong>: Headache or Migraine</li>
+    <li><strong>Intensity</strong>: slider 1–5</li>
+    <li><strong>Aura</strong>: on or off</li>
+    <li><strong>Rescue med</strong>: on or off</li>
   </ul>
-  <p>Tap <strong>Save</strong> to log immediately using the current time, or tap <strong>Add details…</strong> to open the full event form pre-filled with these values.</p>
+  <p>Tap <strong>Save</strong> to log the attack on the selected day at the current time, without an end time. Tap <strong>Add details…</strong> to open the full event form pre-filled with these values.</p>
+  <h3>Day overview (Premium)</h3>
+  <p>With Premium and the Health section visible, the selected day also shows:</p>
+  <ul>
+    <li><strong>Last night</strong>: sleep, night heart rate and HRV, with a level (Usual, Deviating, Strongly deviating, or No baseline yet). Tap the card to open the night's details. Days whose night deviated are also lightly tinted in the month view.</li>
+    <li><strong>Check-in</strong>: whether the morning and evening check-ins have been recorded. On today, tapping the row opens the Health section.</li>
+    <li><strong>Exercise</strong>: finished exercises appear in the same list as your attacks, with their time, duration and effort, and the day's total exercise time. Tap a card to open the exercise.</li>
+  </ul>
 
   <h2 id="logging">Logging an event</h2>
-  <p>To log a new event with full details, tap the <strong>+ Add event</strong> button in the Calendar. If you tapped a specific date first, that date will be pre-selected in the form.</p>
-  <h3>Type &amp; intensity</h3>
-  <p>Choose between <strong>Headache</strong> and <strong>Migraine</strong> using the selector at the top. Then set the intensity on a scale of 1 (mild) to 5 (incapacitating) using the slider.</p>
+  <p>To log a new event with full details, tap the <strong>+</strong> button next to Quick Add in the Calendar. If you tapped a specific date first, that date will be pre-selected in the form.</p>
   <h3>Date &amp; time</h3>
-  <p>Three fields control the timing of the event:</p>
+  <p>Three fields at the top control the timing of the event:</p>
   <ul>
-    <li><strong>Date</strong> — tap to open a date picker. Defaults to today.</li>
-    <li><strong>Start time</strong> — when the attack began. Tap to open a 24-hour time picker.</li>
-    <li><strong>End time</strong> — when the attack ended. Defaults to 2 hours after the start time. If you move the start time past the end time, the end time advances automatically to maintain the 2-hour gap.</li>
+    <li><strong>Date</strong>: tap to open a date picker. Defaults to the selected day.</li>
+    <li><strong>Start time</strong>: when the attack began.</li>
+    <li><strong>End time</strong>: when the attack ended. Defaults to 2 hours after the start time. If you move the start time to or past the end time, the end time moves to 2 hours after the new start.</li>
   </ul>
+  <p>If the end time is the same as or earlier than the start time, Heda treats it as the next day and shows <strong>+1 day</strong> next to it. An attack that started at 23:40 and ended at 06:00 is entered exactly like that. The longest attack the form can store is 24 hours.</p>
+  <h3>Precise timing</h3>
+  <p>The optional <strong>Precise timing</strong> section holds three more times: <strong>First symptom</strong>, <strong>Pain onset</strong> and <strong>Medication before attack</strong>. Each one is "Not set" until you choose a time, and can be cleared again. Heda places each time on the day nearest to the start of the attack and shows <strong>-1 day</strong> or <strong>+1 day</strong> next to it when it falls on another day. Recording the first symptom lets Observations compare your measurements with the true beginning of the attack.</p>
+  <h3>Type &amp; intensity</h3>
+  <p>Choose between <strong>Headache</strong> and <strong>Migraine</strong> using the selector. Then set the intensity on a scale of 1 (mild) to 5 (incapacitating) using the slider.</p>
   <h3>Pain area</h3>
-  <p>The <strong>3D head model</strong> lets you mark exactly where the pain is located. It supports two gestures:</p>
+  <p>The <strong>3D head model</strong> lets you mark exactly where the pain is located:</p>
   <ul>
-    <li><strong>One finger</strong> — paint pain areas by dragging across the surface of the head.</li>
-    <li><strong>Two fingers</strong> — rotate the head to reach areas at the back, sides, or neck.</li>
+    <li><strong>One finger</strong>: tap an area to switch it on or off, or drag across the head to paint several areas.</li>
+    <li><strong>Two fingers</strong>: rotate the head to reach areas at the back, sides, or neck.</li>
   </ul>
-  <p>Eight anatomical regions are supported: Frontal, Around eye — left, Around eye — right, Temple — left, Temple — right, Occipital — left, Occipital — right, and Neck.</p>
-  <p>Enable the <strong>Colour-code by intensity</strong> toggle to tint the painted regions with the intensity colour (light red for mild, deep red for severe). This is off by default.</p>
-  <div class="callout"><p><strong>Tip.</strong> You can remove painted regions by dragging over them again — the gesture toggles between adding and erasing.</p></div>
+  <p>Eight anatomical regions are supported: Frontal, Around eye (left), Around eye (right), Temple (left), Temple (right), Occipital (left), Occipital (right), and Neck.</p>
+  <p>Enable the <strong>Colour-code by intensity</strong> toggle to tint the painted regions with the intensity colour. This is off by default.</p>
+  <div class="callout"><p><strong>Tip.</strong> To erase, start a drag on an area that is already painted. The stroke then removes areas instead of adding them.</p></div>
+  <h3>Aura &amp; rescue medication</h3>
+  <ul>
+    <li><strong>Aura</strong>: switch on if this event was preceded by an aura (visual disturbances, tingling, speech changes, etc.).</li>
+    <li><strong>Rescue med</strong>: switch on if you took acute medication (e.g. a triptan, NSAID, or paracetamol) during this attack.</li>
+  </ul>
   <h3>Possible triggers</h3>
-  <p>Record potential triggers that may have contributed to this attack. They are grouped into seven categories:</p>
+  <p>Open <strong>Possible triggers</strong> to record what may have contributed to this attack. They are grouped into seven categories:</p>
   <table class="grid">
     <thead><tr><th>Category</th><th>Triggers</th></tr></thead>
     <tbody>
       <tr><td><strong>Stress &amp; mood</strong></td><td>Stress, Stress let-down, Anxiety</td></tr>
       <tr><td><strong>Sleep</strong></td><td>Too little sleep, Too much sleep, Irregular sleep</td></tr>
       <tr><td><strong>Food &amp; drink</strong></td><td>Skipped meal, Long fast, Dehydration, Alcohol, Caffeine, Caffeine withdrawal, Chocolate, Aged cheese, Food additives, Processed meat</td></tr>
-      <tr><td><strong>Hormonal</strong></td><td>Menstruation, Ovulation, Hormonal birth control</td></tr>
-      <tr><td><strong>Environment</strong></td><td>Weather change, Extreme temperature, Humidity</td></tr>
-      <tr><td><strong>Sensory</strong></td><td>Bright light, Strong smell, Loud noise, Screen flicker</td></tr>
-      <tr><td><strong>Physical</strong></td><td>Intense exercise, Neck tension, Travel, Medication overuse</td></tr>
+      <tr><td><strong>Hormonal</strong></td><td>Menstruation, Ovulation, Hormonal contraceptive</td></tr>
+      <tr><td><strong>Environment</strong></td><td>Weather or pressure change, Extreme temperature, High humidity</td></tr>
+      <tr><td><strong>Sensory</strong></td><td>Bright or flickering light, Strong smell, Loud noise, Screen flicker</td></tr>
+      <tr><td><strong>Physical</strong></td><td>Intense exercise, Neck or shoulder tension, Travel, Medication overuse</td></tr>
     </tbody>
   </table>
-  <h3>Aura &amp; rescue medication</h3>
-  <ul>
-    <li><strong>Aura</strong> — tick if this event was preceded by an aura (visual disturbances, tingling, speech changes, etc.).</li>
-    <li><strong>Rescue medication</strong> — tick if you took acute medication (e.g. a triptan, NSAID, or paracetamol) during this attack.</li>
-  </ul>
   <h3>Notes</h3>
-  <p>The free-text notes field captures anything not covered by the structured fields — context, observations, what helped, or any other detail you want to remember. Tap <strong>Save</strong> when done. The event appears on the Calendar immediately.</p>
+  <p>The free-text notes field captures anything not covered by the structured fields: context, observations, what helped, or any other detail you want to remember. Tap <strong>Save</strong> when done. The event appears on the Calendar immediately.</p>
 
   <h2 id="editing">Editing &amp; deleting events</h2>
   <h3>Editing an event</h3>
   <ul>
     <li>Navigate to the date in the Calendar.</li>
     <li>Tap the event card you want to change.</li>
-    <li>The event form opens in edit mode — all fields are editable.</li>
+    <li>The event form opens in edit mode and all fields are editable.</li>
     <li>Make your changes, then tap <strong>Update</strong> to save.</li>
   </ul>
   <h3>Deleting an event</h3>
@@ -191,201 +208,243 @@
   <div class="callout"><p><strong>Permanent action.</strong> Deletion cannot be undone. The event is removed immediately from the encrypted database on your device.</p></div>
 
   <h2 id="analysis">Analysis</h2>
-  <p>The Analysis screen has three tabs at the top: <strong>Statistics</strong>, <strong>Correlations</strong>, and <strong>Health</strong>. Statistics is available to all users. Correlations and Health require Heda Premium.</p>
+  <p>The Analysis screen has two tabs at the top: <strong>Statistics</strong> and <strong>Observations</strong>. Statistics is available to all users. Observations requires Heda Premium.</p>
 
   <h3 id="statistics">Statistics</h3>
   <p>The Statistics tab gives you an overview of your headache frequency and severity across a selected time period.</p>
-  <p><strong>Period selector.</strong> Choose between five time periods: 7 days, 30 days, 90 days, 1 year, and All time.</p>
-  <p><strong>Summary card.</strong> A hero card shows the following metrics for the selected period. Trend arrows (↑ / ↓) compare each figure to the equivalent previous period:</p>
+  <p><strong>Period selector.</strong> Choose between five time periods: 7 days, 30 days, 90 days, 1 year, and All time. All time starts from the month of your earliest event.</p>
+  <p><strong>Your statistics.</strong> A summary card shows the following figures for the selected period. Trend arrows (↑ / ↓) compare each figure to the equivalent previous period:</p>
   <div class="metric-grid">
-    <div class="metric"><b>Total events</b><span>Count of all headache and migraine events in the period.</span></div>
+    <div class="metric"><b>Attacks</b><span>Count of all headache and migraine events in the period.</span></div>
     <div class="metric"><b>Average intensity</b><span>Mean intensity (1–5) across all events in the period.</span></div>
-    <div class="metric"><b>Events with aura</b><span>How many events were accompanied by an aura.</span></div>
-    <div class="metric"><b>Events with rescue medication</b><span>How many events required acute medication.</span></div>
+    <div class="metric"><b>Aura</b><span>How many events were accompanied by an aura.</span></div>
+    <div class="metric"><b>Medication</b><span>How many events required rescue medication.</span></div>
   </div>
   <p><strong>Charts.</strong></p>
   <ul>
-    <li><strong>Trend chart</strong> — event count per time bucket (daily for 7/30/90 days, weekly for 1 year, monthly for All time).</li>
-    <li><strong>Weekday heatmap</strong> — shows which days of the week your headaches occur most often.</li>
+    <li><strong>Events over time</strong>: event count per time bucket (daily for 7/30/90 days, weekly for 1 year, monthly for All time).</li>
+    <li><strong>Day of week</strong>: shows which days of the week your headaches occur most often.</li>
   </ul>
-  <p><strong>Type breakdown &amp; triggers.</strong> A stacked bar shows the split between event types (Headache / Severe Headache / Migraine / Severe Migraine) with counts and percentages. Below it, a horizontal bar chart lists your most frequent triggers for the selected period.</p>
+  <p><strong>Event types &amp; triggers.</strong> A stacked bar shows the split between event types (Headache / Severe Headache / Migraine / Severe Migraine) with counts and percentages. Below it, a bar chart lists your most common triggers for the selected period. The <strong>Connect health data</strong> row at the bottom takes you to the Observations tab.</p>
 
-  <h3 id="correlations">Correlations</h3>
-  <p>The Correlations tab analyses your health data — read from Health Connect, entered by hand, or imported from a file — and looks for nine evidence-based patterns that commonly precede headache and migraine attacks. It looks back over the last 90 days.</p>
-  <div class="callout"><p><strong>Premium feature.</strong> The Correlations tab requires Heda Premium. It draws on the same sleep, heart rate, HRV, steps, and exercise data shown on the <a href="#health-tab">Health</a> tab, however that data got there.</p></div>
-  <p><strong>Your baseline.</strong> A baseline card at the top shows your 14-day median values for each health metric. A "—" is shown for any metric without sufficient data.</p>
+  <h3 id="correlations">Observations</h3>
+  <div class="callout"><p><strong>Premium feature.</strong> The Observations tab requires Heda Premium. It uses the sleep, heart rate, HRV, step and exercise data that Heda has read from Health Connect or that you have entered by hand or imported from a file.</p></div>
+  <p>Observations sets your measurements alongside your logged attacks over the last 90 days. For each of nine checks it counts how often a limit was met before an attack, and how often the same reading occurred on your other days.</p>
+  <table class="grid">
+    <thead><tr><th>Observation</th><th>The limit is met when</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Sleep duration</strong></td><td>You slept under 7 hours the night before (adjustable).</td></tr>
+      <tr><td><strong>Sleep-onset timing</strong></td><td>The time you fell asleep varied by more than 120 minutes over the week before (adjustable). Needs at least 5 valid nights out of 7.</td></tr>
+      <tr><td><strong>Step count</strong></td><td>You took under 3,000 steps the day before (adjustable).</td></tr>
+      <tr><td><strong>HRV measurement</strong></td><td>Night HRV was below 80 % of your comparison level (adjustable).</td></tr>
+      <tr><td><strong>Heart-rate measurement</strong></td><td>Night heart rate was clearly above your comparison level: about 8 bpm or 10 % higher, whichever is less.</td></tr>
+      <tr><td><strong>Recorded exercise duration</strong></td><td>Exercise the day before was more than twice your comparison level, and more than 60 minutes.</td></tr>
+      <tr><td><strong>Device-estimated deep sleep</strong></td><td>Deep sleep was under 65 % of your comparison level.</td></tr>
+      <tr><td><strong>Device-estimated REM sleep</strong></td><td>REM sleep was under 65 % of your comparison level.</td></tr>
+      <tr><td><strong>Device-estimated awake time</strong></td><td>Awake time during the night was more than twice your comparison level, more than 45 minutes, and at least 12 % of your sleep.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Your comparison level.</strong> The comparison level is the median of your own earlier measurements from the previous 28 days. It is shown only once at least 10 of those days have a valid measurement. Each attack, from its start to one day past its end, is left out, so an attack never counts as your "usual". You can restart the comparison in <strong>Settings → Health data → Reset baseline</strong>, for example after a medication change.</p>
+  <p><strong>The overview.</strong> The observations are sorted into three groups:</p>
   <ul>
-    <li><strong>Sleep</strong> — median nightly total sleep duration</li>
-    <li><strong>HRV</strong> — median heart rate variability (ms)</li>
-    <li><strong>Resting heart rate</strong> — median resting heart rate (bpm)</li>
-    <li><strong>Steps</strong> — median daily step count</li>
-    <li><strong>Exercise</strong> — median daily active minutes</li>
-    <li><strong>Deep sleep</strong> — median nightly deep sleep duration</li>
-    <li><strong>REM sleep</strong> — median nightly REM sleep duration</li>
-    <li><strong>Awake during sleep</strong> — median awake time within sleep sessions</li>
+    <li><strong>Seen before attacks</strong>: the limit was met before at least one assessed attack. Two bars compare the share <em>before the attack</em> with the share <em>on other days</em>.</li>
+    <li><strong>Not seen before attacks</strong>: the limit could be assessed but was never met.</li>
+    <li><strong>Waiting for measurements</strong>: checks that appear once enough valid measurements build up.</li>
   </ul>
-  <p><strong>Detected patterns.</strong> Heda checks nine evidence-based patterns for each headache event. Each finding shows the measured value and the threshold it crossed — for example: <em>"Slept 5 h 30 min before this event (threshold: 7 h)"</em>.</p>
-  <ul>
-    <li><strong>Short sleep</strong> — total sleep the night before was less than 7 hours (configurable in Settings → Advanced).</li>
-    <li><strong>Irregular sleep schedule</strong> — sleep timing varied by more than 120 minutes (std. dev.) over the preceding 7 days.</li>
-    <li><strong>Low step count</strong> — fewer than 3 000 steps the day before the event (configurable).</li>
-    <li><strong>HRV drop</strong> — HRV fell below 30 ms or below 80 % of your 14-day personal baseline.</li>
-    <li><strong>Elevated resting heart rate</strong> — resting heart rate was above your 14-day median the day before the event.</li>
-    <li><strong>Exercise spike</strong> — active minutes were unusually high compared to your 14-day median the day before.</li>
-    <li><strong>Low deep sleep</strong> — deep sleep was well below your 14-day median the night before.</li>
-    <li><strong>Low REM sleep</strong> — REM sleep was well below your 14-day median the night before.</li>
-    <li><strong>Fragmented sleep</strong> — awake time within sleep sessions was unusually high relative to total sleep and your baseline.</li>
-  </ul>
-  <p><strong>Recommendations.</strong> Based on the detected patterns, Heda generates personalised recommendations ranked by priority (High / Medium / Low). Examples include improving sleep duration or regularity, increasing daily activity, or managing stress and recovery.</p>
-  <div class="callout"><p><strong>Not medical advice.</strong> Detected patterns are correlations, not diagnoses. Always consult a healthcare professional for medical guidance about your headaches.</p></div>
+  <p><strong>One observation.</strong> Tap an observation to see every assessed attack, newest first, with the measured period, the source, the comparison data and the limit. Attacks that could not be assessed are listed with the reason, such as a missing measurement or too little comparison data. <strong>Measurements and sources</strong> opens the full detail, including alternative sources that were not used.</p>
+  <p><strong>Exercise you logged.</strong> If you have logged exercises, a separate card counts migraines that began during an exercise or within 0–2, 2–12 and 12–24 hours after one, and groups your exercises by duration, by your own effort rating and by week over the last 12 weeks.</p>
+  <p><strong>Notifications.</strong> You can switch on <strong>Observations to review</strong> in Settings to get a notification when there are observations to look at. Tapping it opens the Observations tab.</p>
+  <div class="callout"><p><strong>Not medical advice.</strong> The figures are descriptive counts of your own entries and measurements. They cannot establish a cause, and the limits are app thresholds, not clinical or personal risk limits. Always consult a healthcare professional for medical guidance about your headaches.</p></div>
 
-  <h3 id="health-tab">Health</h3>
-  <div class="callout"><p><strong>Premium feature.</strong> The Health tab requires Heda Premium. Until Premium is active the tab shows an <strong>Unlock Health Connect</strong> screen instead — Heda requests no Health Connect permissions and reads no health data before that.</p></div>
-  <p>The Health tab is where your sleep, heart rate variability (HRV), resting heart rate, step count and exercise data live — the same five metrics Correlations analyses. Data can reach it in three ways:</p>
+  <h2 id="health-tab">Health</h2>
+  <div class="callout"><p><strong>Premium feature.</strong> The Health section requires Heda Premium. Until Premium is active it shows an <strong>Unlock Health Connect</strong> screen instead. Heda requests no Health Connect permissions and reads no health data before that.</p></div>
+  <p>The Health section shows your nights and daily measurements: sleep, night heart rate, heart rate variability (HRV), steps and exercise. From top to bottom it holds:</p>
   <ul>
-    <li><strong>Health Connect</strong> — read automatically from a connected wearable or another app that writes to Health Connect. Each sync fetches the last 30 days, and days you have already synced stay on your device, so your history keeps growing. Tap <strong>Refresh</strong> to sync on demand. See <a href="#health-connect">Health Connect</a> for setup.</li>
-    <li><strong>Manual values</strong> — under <em>Manual values</em>, tap <strong>Add value for a day</strong> to enter resting heart rate, HRV, sleep duration, steps or exercise by hand for any date. A source label (for example "Polar Flow → Nightly Recharge") records where the numbers came from. A value outside the usual range is flagged with a warning but can still be saved, and any manual value can be edited or deleted later.</li>
-    <li><strong>Import from a file</strong> — tap <strong>Import from a file</strong> to read a CSV exported from another device or app. You choose the file, match its columns to the date and value fields, and check a preview — rows read and skipped, new days, days that already have a value, and the full date range — before anything is saved. Where a day already has a value, you choose once whether to keep yours or replace it with the imported one.</li>
+    <li><strong>Last night</strong>: last night's values and a line telling whether everything is within your usual range or which signal deviates from your baseline. A comparison appears once 10 nights from the past 28 days have accumulated.</li>
+    <li><strong>Morning and evening check-in</strong>: see below.</li>
+    <li><strong>Trend</strong>: a curve of the chosen signal over your recent nights, with your baseline band, a 7-day average and the days marked by an attack. Tap the curve to read a single night.</li>
+    <li><strong>Show all signals</strong>: a table of every signal with its deviation and recent range. It also shows the <strong>air pressure</strong> and its change in 6 hours, measured with the phone's own barometer when the phone has one.</li>
+    <li><strong>Nights</strong>: a list of your nights. Tap a night to open its details: sleep window, sleep stages, heart rate, HRV, other metrics, the raw samples and the baseline used.</li>
+    <li><strong>Add or import values</strong>: <strong>Manual entry</strong> and <strong>CSV import</strong>.</li>
   </ul>
-  <p>Values you enter or import carry a <strong>Manual</strong> badge, are stored exactly like Health Connect data — encrypted, on your device only — and are used by Correlations alongside anything read from Health Connect. Revoking Health Connect access does not touch them.</p>
-  <p>The rest of the tab shows your latest synced night with its sleep window, a 30-day sleep average, a sleep-duration trend, and a <strong>Daily health details</strong> list for individual days.</p>
+  <h3 id="check-in">Daily check-in</h3>
+  <p>The check-in takes about 30 seconds. The <strong>morning check-in</strong> card is offered between 06:00 and 11:00 and asks how you felt waking up and whether you have prodrome symptoms (for example yawning, neck stiffness, food craving or light sensitivity). The <strong>evening check-in</strong> is offered between 18:00 and 23:00 and asks about stress, mood, a skipped meal, alcohol, caffeine, illness, travel and prodrome symptoms. Tap <strong>Fill in</strong> to answer or <strong>Skip</strong> to dismiss the card. Every question can be left unanswered.</p>
+  <p>In <strong>Settings → Health data</strong> you can switch the check-in cards off, enter your birth year and sex, switch on <strong>Cycle tracking</strong> (adds a menstruation question to the morning check-in), and reset the baseline.</p>
+  <h3 id="manual-values">Manual entry and CSV import</h3>
+  <p>If you have no connected device, or want to correct a day, you can add values yourself:</p>
+  <ul>
+    <li><strong>Manual entry</strong>: tap <strong>Add value for a day</strong> to enter resting heart rate, HRV, sleep duration, steps or exercise by hand for any date. A source label (for example "Polar Flow → Nightly Recharge") records where the numbers came from. A value outside the usual range is flagged with a warning but can still be saved, and any manual value can be edited or deleted later.</li>
+    <li><strong>CSV import</strong>: read a CSV file exported from another device or app. You choose the file, match its columns to the date and value fields, and check a preview (rows read and skipped, new days, days that already have a value, and the full date range) before anything is saved. Where a day already has a value, you choose once whether to keep yours or replace it with the imported one.</li>
+  </ul>
+  <p>Values you enter or import are marked as entered by hand, are stored exactly like Health Connect data (encrypted, on your device only), and take priority over a measured value for the same day. Revoking Health Connect access or clearing Health Connect data does not touch them.</p>
+  <h3 id="baseline">Baseline</h3>
+  <p>Deviations are measured against a baseline built from your earlier nights. Reset it in <strong>Settings → Health data → Reset baseline</strong> when preventive medication starts, stops or changes dose, when you switch your watch, or after a long illness or trip. Do not reset it because of a single bad night: deviations are calculated again only once 10 new nights have accumulated. A reset does not delete any measurements.</p>
 
-  <h2 id="reports">Reports</h2>
-  <p>The Reports tab lets you view structured summaries of your data and export it for sharing with a healthcare professional.</p>
+  <h2 id="exercise">Exercise</h2>
+  <div class="callout"><p><strong>Premium feature.</strong> The Exercise section requires Heda Premium. Exercises you have already logged are kept if Premium is not active.</p></div>
+  <h3>Timing an exercise</h3>
+  <p>Tap <strong>Start exercise</strong> to start the timer. Use <strong>Pause</strong> and <strong>Resume</strong> for breaks and <strong>Finish</strong> to end. Heda shows both the <strong>exercise time</strong> (breaks left out) and the <strong>total time</strong>. Only one exercise can run at a time.</p>
+  <h3>Logging an earlier exercise</h3>
+  <p>Tap <strong>Log an earlier exercise</strong> to enter one afterwards: day, start and end time, an optional perceived exertion (Light, Moderate or Hard) and a note. If the exercise ran past midnight, mark that it ends the next day. Under <strong>Edit pauses</strong> you can split the exercise into stretches. The exercise time is the sum of the stretches.</p>
+  <h3>Today and the last 7 days</h3>
+  <p>The page shows today's exercise time and steps, a day chart, and your exercises from the last 7 days. Tap an exercise to see its active and total time, exertion, notes, heart rate (average, max and min) and steps, and to edit or delete it.</p>
+  <h3>Day chart</h3>
+  <p>The day chart draws your heart rate and steps from Health Connect and shades each exercise and pause. Pinch to zoom, tap the chart to read a value, and open it full screen to move between days. <strong>Chart layers</strong> lets you choose what is drawn: steps per hour or a running step total, days marked by an attack, missing data, the peak, your resting heart rate, the average, heart-rate recovery after each stretch, and a summary chip on each exercise.</p>
+  <h3>Overlapping exercises</h3>
+  <p>If an exercise you logged in Heda overlaps one written to Health Connect by another app, Heda asks which one should count. Tap <strong>Count this one</strong> on the one you choose, or <strong>Decide later</strong>. Both records stay on your device. The other one is only left out of the analysis.</p>
+
+  <h2 id="settings">Settings</h2>
+  <p>Open Settings from the bottom navigation bar. Changes take effect immediately. The groups below are listed in the same order as they appear in the app.</p>
+
+  <h3>Premium status</h3>
+  <p>While Premium is inactive, a <strong>Premium status</strong> card sits at the top of Settings. <strong>Buy premium</strong> opens the purchase dialog. <strong>Refresh status</strong> re-checks an existing purchase, which is what you need after reinstalling or moving to a new phone. If a check failed, the card says why: no connection to Google Play or the verification server, a payment still pending, a purchase made with a different Google account, and so on. Once Premium is active the card disappears. See <a href="#premium">Premium</a> for what it unlocks.</p>
+
+  <h3>Own data</h3>
+  <p><strong>Backup &amp; restore</strong> is free and needs no Premium. <strong>Create backup</strong> writes one encrypted file that you can store anywhere. You choose the password that locks it. It must be at least 10 characters with a capital letter, a small letter and a number, using unaccented characters only (ä, ö and å cannot be used). <strong>If you lose the password the file cannot be opened. There is no recovery.</strong></p>
+  <p><strong>Restore from backup</strong> merges the file into what is already on the phone rather than wiping it. If some records exist on both sides with different content, Heda asks once whether to keep what is on the phone or replace it with the backup, then reports how many entries, health days and exercises were added, replaced and skipped. App settings such as theme and language are not included in a backup. Set those again on the new device.</p>
+  <p><strong>Export &amp; reports</strong> opens the reports and the CSV and PDF exports. See <a href="#reports">Export &amp; reports</a>.</p>
+  <p><strong>Privacy &amp; Data</strong> opens the screen where you manage your account, review what is stored and delete your data. See <a href="#privacy">Privacy &amp; Data</a>.</p>
+
+  <h3>Security</h3>
+  <p><strong>Biometric lock</strong> requires a fingerprint, face unlock or the device PIN to open Heda. The app locks again after it has been in the background for more than 30 seconds. The switch needs a screen lock set up in your device's own Settings.</p>
+  <p><strong>Allow screenshots</strong> is off by default, so Heda's screens cannot be captured or recorded and its preview is hidden in the recent apps view. Switch it on if you need to take screenshots. Remember that they can show your health data.</p>
+
+  <h3>Measurement &amp; devices</h3>
+  <p><strong>Health data</strong> (Premium) opens the check-in, profile and baseline settings described under <a href="#health-tab">Health</a>.</p>
+  <p><strong>Health Connect</strong> (Premium) opens the page where you connect Health Connect, refresh the data and clear it. See <a href="#health-connect">Health Connect</a>.</p>
+  <p><strong>Automatic Health Connect sync</strong> (Premium) fetches your latest health data in the background at the local times you choose, even when the app is closed. It is on by default. If you switch it off, it stays off. The times appear as chips under the switch, by default 10:00, 14:00, 18:00 and 22:00. Tap a chip to change its time, tap its X to remove it, or tap <strong>Add time</strong> to add one (up to 6 times). Removing the last time switches the sync off. Android may shift a run by a few minutes. The sync also needs Health Connect permissions.</p>
+
+  <h3>App</h3>
+  <p><strong>Theme.</strong> Choose how the app looks:</p>
+  <ul>
+    <li><strong>Light</strong>: warm paper-toned light mode.</li>
+    <li><strong>Dark</strong>: deep forest dark mode.</li>
+    <li><strong>System</strong>: follows your device's dark/light mode setting automatically.</li>
+  </ul>
+  <p><strong>Language.</strong> Choose <strong>System</strong> to follow your device's language, or one of 12 languages: English, Suomi, Svenska, Norsk (bokmål), Dansk, Deutsch, Nederlands, Français, Español, Italiano, Português and Polski.</p>
+  <p><strong>Observations to review</strong> (Premium) sends an optional notification when there are assessable observations to look at. It is off by default and requires the device's notification permission.</p>
+  <p><strong>Visible sections</strong> lets you hide Health, Exercise, Statistics and Observations from the navigation. Hiding a section only changes what is shown. Nothing is deleted, and background sync and notifications keep running.</p>
+
+  <h3>Support</h3>
+  <p><strong>Help &amp; support</strong> holds:</p>
+  <ul>
+    <li><strong>User Guide</strong>: opens this online guide.</li>
+    <li><strong>Report a Bug</strong>: opens the bug report form.</li>
+    <li><strong>Error reporting</strong>: optionally shares anonymous crash reports (GlitchTip) so bugs can be fixed. <strong>No health data is ever included</strong>, and no usage analytics are collected. You can change this at any time.</li>
+    <li><strong>Copyrights</strong>: credits for the app, its 3D model and its typography.</li>
+  </ul>
+  <p><strong>Advanced</strong> holds the adjustable limits used by <a href="#correlations">Observations</a>. They are app observation limits, not health recommendations:</p>
+  <table class="grid">
+    <thead><tr><th>Setting</th><th>Default</th><th>Description</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Sleep duration</strong></td><td>7 h 0 min</td><td>Sleep below this duration meets the Sleep duration limit. Range 3–10 h.</td></tr>
+      <tr><td><strong>Sleep-onset timing</strong></td><td>120 min</td><td>Variation in the time you fell asleep above this meets the Sleep-onset timing limit. Range 30–240 min.</td></tr>
+      <tr><td><strong>Step count</strong></td><td>3,000</td><td>A step count below this meets the Step count limit. Range 500–10,000.</td></tr>
+      <tr><td><strong>HRV measurement</strong></td><td>30 ms</td><td>A fixed reference value shown next to the measurements. It does not decide whether the HRV limit is met. Range 10–60 ms.</td></tr>
+      <tr><td><strong>HRV comparison fraction</strong></td><td>0.80</td><td>HRV below this fraction of your comparison level meets the HRV limit. Range 0.50–1.00.</td></tr>
+    </tbody>
+  </table>
+  <p>Tap <strong>Reset to defaults</strong> to restore all limits to their original values.</p>
+
+  <h3>Version and legal notice</h3>
+  <p>The foot of the screen shows the installed app version and a link to the <strong>Legal notice (Impressum)</strong> with the provider details for EXSports Oy.</p>
+
+  <h2 id="reports">Export &amp; reports</h2>
+  <p>Open <strong>Settings → Export &amp; reports</strong> to view structured summaries of your data and export it for sharing with a healthcare professional.</p>
   <h3>Monthly report</h3>
   <p>The monthly report shows a calendar view for each selected month, with each day colour-coded by status:</p>
   <ul>
-    <li><strong>No events</strong> — no attack recorded</li>
-    <li><strong>Headache</strong> — at least one headache event</li>
-    <li><strong>Migraine</strong> — at least one migraine event</li>
+    <li><strong>No events</strong>: no attack recorded</li>
+    <li><strong>Headache</strong>: at least one headache event</li>
+    <li><strong>Migraine</strong>: at least one migraine event</li>
   </ul>
   <p>A pie chart shows the proportion of days in each category. Select one or more months using the month chips. Tap <strong>Select all</strong> or <strong>Clear</strong> to quickly select or deselect all months.</p>
   <h3>Daily report</h3>
   <p>The daily report focuses on individual events within a selected period. Choose from 7 days, 30 days, 90 days, or All time. A summary row at the top shows total events, average intensity, and the date range. Below it, each event is listed with its type, time, and intensity.</p>
   <h3>Exporting data</h3>
   <ul>
-    <li><strong>Export as CSV</strong> — saves a comma-separated file with all events in the current period. Columns: Date, Time, Type, Intensity, Aura, Rescue medication, Triggers, Notes. The Android system file picker lets you choose the save location.</li>
-    <li><strong>Export as PDF</strong> — generates a formatted PDF document with the summary and event table, suitable for printing or sending to a doctor. <strong>Requires Premium</strong>; without it, tapping the button opens the purchase dialog.</li>
-    <li><strong>Export health data as CSV</strong> — optionally export your health data alongside your headache events. This file has four columns — date, sleep in hours, HRV in milliseconds, and steps — and covers the days synced from Health Connect.</li>
+    <li><strong>Export as PDF</strong>: generates a formatted PDF document with the summary and event table, suitable for printing or sending to a doctor. <strong>Requires Premium</strong>. Without it, tapping the button opens the purchase dialog.</li>
+    <li><strong>Export as CSV</strong>: saves a comma-separated file with all events in the current period. Columns: Date, Time, Type, Intensity, Aura, Rescue medication, Triggers, Notes.</li>
+    <li><strong>Export HC data as CSV</strong>: saves the daily values synced from Health Connect for the same period. This file has four columns: date, sleep in hours, HRV in milliseconds, and steps.</li>
   </ul>
-  <div class="callout"><p><strong>File location.</strong> Heda uses the Android Storage Access Framework, so you choose where the exported file is saved. No files are uploaded to any server.</p></div>
-
-  <h2 id="settings">Settings</h2>
-  <p>Access Settings from the bottom navigation bar. Changes take effect immediately. The sections below are listed in the same order as they appear in the app.</p>
-
-  <h3>Premium status</h3>
-  <p>While Premium is inactive, a <strong>Premium status</strong> card sits at the top of Settings. <strong>Buy premium</strong> opens the purchase dialog; <strong>Refresh status</strong> re-checks an existing purchase, which is what you need after reinstalling or moving to a new phone. If a check failed, the card says why — no connection to Google Play or the verification server, a payment still pending, a purchase made with a different Google account, and so on. Once Premium is active the card disappears.</p>
-  <p>Premium is a <strong>one-time purchase, not a subscription</strong>. It unlocks the Correlations and Health tabs on the Analysis screen (including manual entry and file import of health data), automatic Health Connect sync, daily health recommendations, and PDF export on the Reports screen.</p>
-
-  <h3>Sync &amp; notifications</h3>
-  <p><strong>Automatic Health Connect sync.</strong> When enabled, Heda fetches your latest health data from Health Connect once per day in the background, even when the app is closed. This is <strong>off by default</strong> and <strong>requires Premium</strong> — tapping it without Premium opens the purchase dialog. It also requires Health Connect permissions to be granted.</p>
-  <p><strong>Daily health recommendations.</strong> When enabled, Heda sends a daily notification if a high-priority correlation is detected. Tapping the notification opens the Analysis screen on the Correlations tab. This is <strong>off by default</strong>, <strong>requires Premium</strong>, and requires the device's notification permission.</p>
-
-  <h3>Advanced</h3>
-  <p>Expand the Advanced section to fine-tune the thresholds used by the correlation engine. The defaults match established clinical guidelines for migraine prevention:</p>
-  <table class="grid">
-    <thead><tr><th>Setting</th><th>Default</th><th>Description</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Minimum sleep</strong></td><td>7 h 0 min</td><td>Sleep below this duration is flagged as a possible trigger.</td></tr>
-      <tr><td><strong>Max sleep variability</strong></td><td>60 min</td><td>Standard deviation of sleep timing above this triggers the irregular-sleep pattern.</td></tr>
-      <tr><td><strong>Minimum steps</strong></td><td>3 000</td><td>Step count below this is flagged as low activity.</td></tr>
-      <tr><td><strong>Minimum HRV</strong></td><td>30 ms</td><td>HRV below this absolute threshold is flagged.</td></tr>
-      <tr><td><strong>HRV baseline fraction</strong></td><td>0.80</td><td>HRV below this fraction of your 14-day baseline is also flagged.</td></tr>
-    </tbody>
-  </table>
-  <p>Tap <strong>Reset to defaults</strong> to restore all thresholds to their original values.</p>
-
-  <h3>Security</h3>
-  <p>The Security section holds the <strong>Biometric lock</strong> switch — require a fingerprint, face unlock or PIN to open Heda. The switch stays unavailable until you have set up a screen lock in your device's own Settings.</p>
-
-  <h3>Backup</h3>
-  <p>The Backup section has a single <strong>Backup &amp; restore</strong> row, and it is free — no Premium needed. <strong>Create backup</strong> writes one encrypted file that you can store anywhere; you choose the password that locks it, and it must be at least 10 characters with an upper-case letter, a lower-case letter and a number, using unaccented characters only (ä, ö and å cannot be used). <strong>If you lose the password the file cannot be opened — there is no recovery.</strong></p>
-  <p><strong>Restore from backup</strong> merges the file into what is already on the phone rather than wiping it. If some records exist on both sides with different content, Heda asks once whether to keep what is on the phone or replace it with the backup, then reports how many entries and health days were added, replaced and skipped. App settings such as theme and language are not included in a backup — set those again on the new device.</p>
-
-  <h3>Appearance</h3>
-  <p><strong>Theme.</strong> Choose how the app looks:</p>
-  <ul>
-    <li><strong>Light</strong> — warm paper-toned light mode.</li>
-    <li><strong>Dark</strong> — deep forest dark mode (default).</li>
-    <li><strong>System</strong> — follows your device's dark/light mode setting automatically.</li>
-  </ul>
-  <p><strong>Language.</strong> Choose from 30+ languages grouped by region (Nordic, Germanic, Romance, Slavic, Baltic, and Other). The selected language applies to all text in the app. Choose <strong>System</strong> to follow your device's language setting.</p>
-
-  <h3>Diagnostics</h3>
-  <p><strong>Error reporting</strong> optionally shares anonymous crash reports (GlitchTip) so bugs can be fixed. <strong>No health data is ever included</strong>, and no usage analytics are collected. You can change this at any time; the app restarts the reporter when you do.</p>
-
-  <h3>Help &amp; Legal</h3>
-  <ul>
-    <li><strong>User Guide</strong> — opens this online guide.</li>
-    <li><strong>Disclaimer</strong> — the medical and liability disclaimer.</li>
-    <li><strong>Imprint</strong> — provider details for EXSports Oy.</li>
-    <li><strong>Privacy &amp; Data</strong> — opens the Privacy &amp; Data screen, where you manage your account, review what is stored, exercise your GDPR rights, and delete your data. See <a href="#privacy">Privacy &amp; Data</a>.</li>
-    <li><strong>Report a Bug</strong> — opens the bug report form.</li>
-  </ul>
-
-  <h3>About</h3>
-  <p>The foot of the screen shows the installed app version, and a collapsible <strong>Copyrights</strong> block crediting the app, its 3D model, and its typography.</p>
+  <div class="callout"><p><strong>File location.</strong> The Android system file picker lets you choose where the exported file is saved. No files are uploaded to any server.</p></div>
 
   <h2 id="privacy">Privacy &amp; Data</h2>
-  <p>Open <strong>Settings → Privacy &amp; Data</strong> to manage all data and account settings.</p>
+  <p>Open <strong>Settings → Privacy &amp; Data</strong> to manage your account and your data.</p>
   <h3>Your account</h3>
-  <p>The top of the screen shows the Google account currently signed in. Tap <strong>Sign out</strong> to sign out of the app. Your data remains on the device; you can sign back in at any time.</p>
+  <p>The top of the screen shows the Google account currently signed in. Tap <strong>Sign out</strong> to sign out of the app. Your data remains on the device and you can sign back in at any time.</p>
   <h3>What data is stored</h3>
-  <p>All data is stored locally on your device in two encrypted databases:</p>
+  <p>All health data is stored locally on your device and encrypted:</p>
   <table class="grid">
     <thead><tr><th>Data type</th><th>Contents</th><th>Encryption</th></tr></thead>
     <tbody>
       <tr><td><strong>Headache events</strong></td><td>Timestamps, pain areas, intensity, aura, rescue medication, triggers, notes</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Health Connect cache</strong></td><td>Sleep, sleep stages, HRV, heart rate, steps, and exercise synced from Health Connect</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Health Connect data</strong></td><td>Sleep, sleep stages, HRV, heart rate, steps, and exercise read from Health Connect, and the nightly figures calculated from them</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Manual health entries</strong></td><td>Resting heart rate, HRV, sleep duration, steps, and exercise you entered by hand or imported from a file</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Check-ins and exercises</strong></td><td>Your morning and evening check-in answers, your health profile, the exercises you logged, and air pressure readings from the phone's barometer</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Authentication token</strong></td><td>Supabase user ID, email, sign-in timestamp, account binding</td><td>AES-256-GCM (Tink)</td></tr>
-      <tr><td><strong>App settings</strong></td><td>Theme and language preference only — no health data</td><td>Unencrypted</td></tr>
+      <tr><td><strong>App settings</strong></td><td>Theme, language and other preferences. No health data.</td><td>Unencrypted</td></tr>
     </tbody>
   </table>
   <p>Encryption keys are stored in the Android Keystore, hardware-backed where available, and never leave the device.</p>
+  <div class="callout"><p><strong>If local data cannot be opened.</strong> After a device restore the encryption key may have changed, and Heda shows a <strong>Local data can't be opened</strong> screen. <strong>Reset local data</strong> removes the unreadable data. Your account and settings stay, and you can then restore a backup file from Settings.</p></div>
   <h3>Your GDPR rights</h3>
   <p>Heda complies with EU GDPR Article 9 (special categories of personal data). Your rights:</p>
   <ul>
-    <li><strong>Right of access (Art. 15)</strong> — all your data is visible in Calendar and Statistics.</li>
-    <li><strong>Right to rectification (Art. 16)</strong> — edit any event by tapping it in the Calendar.</li>
-    <li><strong>Right to erasure (Art. 17)</strong> — delete all data via the Danger zone (see below).</li>
-    <li><strong>Right to restriction (Art. 18)</strong> — sign out to stop all processing.</li>
-    <li><strong>Right to data portability (Art. 20)</strong> — create an encrypted backup from <strong>Settings → Backup</strong>, or export all events as CSV from the Reports screen.</li>
-    <li><strong>Right to object (Art. 21)</strong> — sign out; processing stops immediately.</li>
+    <li><strong>Right of access (Art. 15)</strong>: all your data is visible in the app.</li>
+    <li><strong>Right to rectification (Art. 16)</strong>: edit any event by tapping it in the Calendar.</li>
+    <li><strong>Right to erasure (Art. 17)</strong>: delete all data via the Danger zone (see below).</li>
+    <li><strong>Right to restriction (Art. 18)</strong>: sign out to stop processing, or delete local data while keeping your account.</li>
+    <li><strong>Right to data portability (Art. 20)</strong>: create an encrypted backup from <strong>Settings → Backup &amp; restore</strong>, or export your events as CSV from <strong>Export &amp; reports</strong>.</li>
+    <li><strong>Right to object (Art. 21)</strong>: sign out and processing stops immediately.</li>
   </ul>
   <h3>Danger zone</h3>
   <p><strong>These actions are permanent and cannot be undone.</strong></p>
   <ul>
-    <li><strong>Delete local data (keep account)</strong> — permanently deletes all headache records, health data, settings, and encryption keys from this device. Your Google account link is kept, so you can sign in again on any device.</li>
-    <li><strong>Delete account and all data</strong> — permanently deletes everything above plus your Supabase account. There is no recovery. A two-step confirmation is required.</li>
+    <li><strong>Delete local data (keep account)</strong>: permanently deletes all headache records, health data, settings, and encryption keys from this device. Your Google account link is kept.</li>
+    <li><strong>Delete account and all data</strong>: permanently deletes everything above plus your Heda account. There is no recovery. A two-step confirmation is required. Your Premium purchase stays with Google Play and can be restored later with the same Google account.</li>
   </ul>
 
   <h2 id="health-connect">Health Connect</h2>
-  <p>Health Connect is Google's unified health data platform for Android. Heda reads five types of health data from it to power the Correlations and Health tabs on the Analysis screen. If you have no connected device or app, you can enter the same five metrics by hand or import them from a file instead — see <a href="#health-tab">Health</a>.</p>
+  <p>Health Connect is Google's unified health data platform for Android. Heda reads five types of health data from it for the Health, Exercise and Observations views. If you have no connected device or app, you can enter values by hand or import them from a file instead. See <a href="#manual-values">Manual entry and CSV import</a>.</p>
   <div class="metric-grid">
     <div class="metric"><b>Sleep sessions</b><span>Nightly sleep duration and sleep stages (REM, deep, light, and awake time) from your wearable or sleep-tracking app.</span></div>
-    <div class="metric"><b>Heart rate variability (HRV)</b><span>Daily RMSSD measurements indicating recovery status and autonomic nervous system balance.</span></div>
-    <div class="metric"><b>Heart rate</b><span>Continuous heart rate samples used to derive your daily average and resting heart rate.</span></div>
-    <div class="metric"><b>Step count</b><span>Daily step count from your phone or wearable.</span></div>
-    <div class="metric"><b>Exercise sessions</b><span>Exercise session durations used to calculate your daily activity level.</span></div>
+    <div class="metric"><b>Heart rate variability (HRV)</b><span>RMSSD measurements recorded by your wearable.</span></div>
+    <div class="metric"><b>Heart rate</b><span>Heart rate samples, used for your night heart rate and the exercise chart.</span></div>
+    <div class="metric"><b>Step count</b><span>Steps from your phone or wearable.</span></div>
+    <div class="metric"><b>Exercise sessions</b><span>Exercise sessions recorded by other apps.</span></div>
   </div>
-  <div class="callout"><p><strong>Read-only.</strong> Heda only reads data from Health Connect — it never writes to it. Only the specific record types required for correlation analysis are requested.</p></div>
+  <div class="callout"><p><strong>Read-only.</strong> Heda only reads data from Health Connect and never writes to it. Only the record types listed above are requested.</p></div>
   <h3>Setting up Health Connect</h3>
   <ul>
-    <li>Open the <strong>Health</strong> tab on the Analysis screen in Heda. Without Premium the tab shows the <strong>Unlock Health Connect</strong> screen instead — Heda requests no Health Connect permissions until Premium is active.</li>
-    <li>If the Health Connect app is not installed, tap <strong>Install Health Connect</strong> to get it from Google Play. (Android 9 and later. On Android 14+, Health Connect is built in.)</li>
+    <li>Open <strong>Settings → Measurement &amp; devices → Health Connect</strong> in Heda. This requires Premium. Heda requests no Health Connect permissions until Premium is active.</li>
+    <li>If the Health Connect app is not installed, tap <strong>Install Health Connect</strong> to get it from Google Play. On Android 14 and later, Health Connect is built in.</li>
     <li>Tap <strong>Connect Health Connect</strong>.</li>
     <li>In the Health Connect permission screen, grant Heda access to <strong>Sleep</strong>, <strong>Heart rate variability</strong>, <strong>Heart rate</strong>, <strong>Steps</strong>, and <strong>Exercise</strong>.</li>
-    <li>Return to Heda. The last 30 days are fetched and displayed. You can still add or correct individual days by hand — see <a href="#health-tab">Health</a>.</li>
+    <li>Return to Heda. The last 30 days are fetched. Your nights then appear in the Health section.</li>
   </ul>
-  <h3>Background sync</h3>
-  <p>By default, health data is only fetched when you open the Health tab or tap <strong>Refresh</strong>. Enable <strong>Automatic Health Connect sync</strong> in Settings to fetch data once per day in the background.</p>
-  <h3>Revoking access</h3>
-  <p>You can revoke Heda's Health Connect permissions at any time in the Health Connect app (<strong>Manage apps &amp; devices → Heda → Permissions</strong>) or from the <strong>Health</strong> tab inside Heda. Previously cached data remains on your device until you delete it via <strong>Privacy &amp; Data → Delete local data</strong>. Values you entered by hand or imported from a file are not affected by revoking Health Connect access.</p>
-  <div class="callout"><p><strong>Data stays on device.</strong> Health Connect data is cached in the encrypted on-device database and is never sent to any server.</p></div>
+  <p>If you grant only some of the permissions, or revoke one later, Heda continues with the data it can read. Values it has already stored are kept.</p>
+  <h3>Syncing</h3>
+  <p>Tap <strong>Refresh</strong> on the Health Connect page to fetch the latest 30 days on demand. Days you have already synced stay on your device, so your history keeps growing. <strong>Automatic Health Connect sync</strong> in <strong>Settings → Measurement &amp; devices</strong> also fetches the last few days in the background at the times you choose, by default at 10:00, 14:00, 18:00 and 22:00.</p>
+  <h3>Clearing and revoking</h3>
+  <p><strong>Clear local data</strong> on the Health Connect page removes the measurements Heda has stored from Health Connect on this device. Health Connect keeps its own copies, and values you entered by hand or imported are not affected.</p>
+  <p>You can revoke Heda's Health Connect permissions at any time in the Health Connect app (<strong>Manage apps &amp; devices → Heda → Permissions</strong>). Data already stored remains on your device until you clear it.</p>
+  <div class="callout"><p><strong>Data stays on device.</strong> Health Connect data is stored in the encrypted on-device database and is never sent to any server.</p></div>
+
+  <h2 id="premium">Premium</h2>
+  <p>Premium is a <strong>one-time purchase, not a subscription</strong>. The diary itself is free: the calendar, logging, statistics, reports, CSV export and backups need no Premium. Premium unlocks:</p>
+  <ul>
+    <li>the <strong>Health</strong> section, including Health Connect, manual entry and CSV import of health data, and the check-ins</li>
+    <li>the <strong>Observations</strong> tab and its notifications</li>
+    <li>the <strong>Exercise</strong> section</li>
+    <li>the calendar's day overview (last night, check-in and exercises)</li>
+    <li>automatic Health Connect sync</li>
+    <li><strong>PDF export</strong></li>
+  </ul>
+  <p>Buy Premium from any locked screen or from the Premium status card in Settings. The purchase belongs to the Google Play account you bought it with. After reinstalling or changing phone, sign in with the same Google account and tap <strong>Refresh status</strong> in Settings.</p>
 
   <hr>
-  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. This documentation is updated as the app evolves. Last revised August 2026.</p>
+  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. This documentation is updated as the app evolves. Last revised December 2026.</p>
 
   <div class="doc-cta">
     <h3>Questions about Heda?</h3>

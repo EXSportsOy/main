@@ -56,8 +56,8 @@
     <a class="backlink" href="/heda/pl/index.html"><span>←</span> Heda</a>
     <p class="eyebrow">Heda · Podręcznik</p>
     <h1>Jak używać Hedy</h1>
-    <div class="meta"><span>Polski</span><span>Ostatnia aktualizacja <b>sierpień 2026</b></span></div>
-    <p class="lead" style="margin-top:20px;">Spokojny dziennik bólów głowy i migreny. Zapisuj ataki, objawy i notatki — wszystko pozostaje prywatnie na Twoim urządzeniu.</p>
+    <div class="meta"><span>Polski</span><span>Ostatnia aktualizacja <b>grudzień 2026</b></span></div>
+    <p class="lead" style="margin-top:20px;">Spokojny dziennik bólów głowy i migreny. Zapisuj napady, objawy i notatki. Wszystko jest przechowywane prywatnie na Twoim urządzeniu.</p>
   </div>
 </section>
 
@@ -72,320 +72,379 @@
       <li><a href="#logging"><span class="counter">04</span>Zapisywanie epizodu</a></li>
       <li><a href="#editing"><span class="counter">05</span>Edycja i usuwanie</a></li>
       <li><a href="#analysis"><span class="counter">06</span>Analiza</a></li>
-      <li><a href="#reports"><span class="counter">07</span>Raporty</a></li>
-      <li><a href="#settings"><span class="counter">08</span>Ustawienia</a></li>
-      <li><a href="#privacy"><span class="counter">09</span>Prywatność i dane</a></li>
-      <li><a href="#health-connect"><span class="counter">10</span>Health Connect</a></li>
+      <li><a href="#health-tab"><span class="counter">07</span>Zdrowie</a></li>
+      <li><a href="#exercise"><span class="counter">08</span>Aktywność</a></li>
+      <li><a href="#settings"><span class="counter">09</span>Ustawienia</a></li>
+      <li><a href="#reports"><span class="counter">10</span>Eksport i raporty</a></li>
+      <li><a href="#privacy"><span class="counter">11</span>Prywatność i dane</a></li>
+      <li><a href="#health-connect"><span class="counter">12</span>Health Connect</a></li>
+      <li><a href="#premium"><span class="counter">13</span>Premium</a></li>
     </ol>
   </nav>
 
   <h2 id="overview">Przegląd</h2>
   <p>Heda to dziennik bólów głowy i migreny dla Androida, działający przede wszystkim offline. Wszystkie dane zdrowotne są zaszyfrowane i przechowywane wyłącznie na Twoim urządzeniu.</p>
-  <p>Aplikacja ma cztery główne obszary dostępne z dolnego paska nawigacji:</p>
+  <p>Aplikacja ma pięć głównych obszarów na dolnym pasku nawigacji. Zdrowie i Aktywność wymagają Heda Premium. Sekcje, z których nie korzystasz, możesz ukryć w <strong>Ustawienia → Widoczne sekcje</strong>.</p>
   <div class="areas">
-    <div class="area"><h4>Kalendarz</h4><p>Przeglądaj i zarządzaj epizodami bólu głowy według daty. Stąd dodajesz nowe epizody.</p></div>
-    <div class="area"><h4>Analiza</h4><p>Statystyki i wykresy trendów dla wszystkich. Korelacje i Zdrowie (premium) wykrywają wzorce i przechowują Twoje dane zdrowotne.</p></div>
-    <div class="area"><h4>Raporty</h4><p>Podsumowania miesięczne i dzienne z wykresami. Eksportuj dane do CSV lub PDF.</p></div>
-    <div class="area"><h4>Ustawienia</h4><p>Status premium, synchronizacja i powiadomienia, bezpieczeństwo, kopia zapasowa, motyw, język, prywatność i opcje zaawansowane.</p></div>
+    <div class="area"><h4>Kalendarz</h4><p>Przeglądaj epizody bólu głowy według daty i zarządzaj nimi. Stąd dodajesz nowe epizody.</p></div>
+    <div class="area"><h4>Analiza</h4><p>Statystyka dla wszystkich użytkowników. Obserwacje (Premium) zestawiają Twoje pomiary z zapisanymi napadami.</p></div>
+    <div class="area"><h4>Zdrowie (Premium)</h4><p>Ostatnia noc, poranna i wieczorna ankieta, trendy i lista Twoich nocy.</p></div>
+    <div class="area"><h4>Aktywność (Premium)</h4><p>Stoper aktywności, zapisane sesje oraz dzienny wykres tętna i kroków.</p></div>
+    <div class="area"><h4>Ustawienia</h4><p>Kopia zapasowa, eksport i raporty, prywatność, bezpieczeństwo, Health Connect, motyw, język i widoczne sekcje.</p></div>
   </div>
 
   <h2 id="getting-started">Pierwsze kroki</h2>
+  <h3>Warunki i zgoda</h3>
+  <p>Przy pierwszym uruchomieniu Heda prosi o zapoznanie się z polityką prywatności i zastrzeżeniem medycznym oraz o ich akceptację. Jeśli odmówisz, aplikacja się zamknie. Jeśli któryś z dokumentów później się zmieni, Heda poprosi o akceptację nowej wersji.</p>
+  <p>Następnie Heda pyta, czy chcesz udostępniać anonimowe raporty o awariach. Nie są przy tym wysyłane żadne dane zdrowotne. Wybór możesz zmienić później w <strong>Ustawienia → Pomoc i wsparcie</strong>.</p>
+  <ul>
+    <li><strong>Anonimowe raporty o awariach</strong>: automatycznie zgłaszają awarie, aby błędy można było szybko naprawić (GlitchTip). Statystyki użycia nie są zbierane.</li>
+  </ul>
   <h3>Logowanie</h3>
-  <p>Heda wymaga konta Google, aby chronić Twoje dane. Logowanie tworzy zaszyfrowany klucz powiązany z urządzeniem i Twoim kontem — dane zdrowotne ani dane dziennika nie są zapisywane w chmurze.</p>
+  <p>Heda wymaga konta Google, aby chronić Twoje dane. Logowanie tworzy zaszyfrowany klucz powiązany z urządzeniem i Twoim kontem. Dane zdrowotne ani dane dziennika nie są zapisywane w chmurze.</p>
   <ul>
     <li>Otwórz Hedę po zainstalowaniu jej z Google Play.</li>
-    <li>Dotknij <strong>Zaloguj się przez Google</strong> i wybierz swoje konto Google.</li>
-    <li>Twoje konto jest teraz powiązane z tą instalacją. Po ponownej instalacji trzeba użyć tego samego konta Google.</li>
+    <li>Dotknij <strong>Zaloguj się za pomocą Google</strong> i wybierz swoje konto Google.</li>
+    <li>Twoje konto jest teraz powiązane z tą instalacją. Jeśli później zalogujesz się na inne konto Google, Heda poprosi o użycie pierwotnego konta albo usunięcie wszystkich danych lokalnych.</li>
   </ul>
   <div class="callout"><p><strong>Prywatność przede wszystkim.</strong> Heda nie wysyła żadnych danych zdrowotnych na zewnętrzne serwery. Konto Google wiąże klucze szyfrujące z Tobą na tym urządzeniu. Supabase przetwarza adres e-mail Twojego konta Google w celu logowania i weryfikacji jednorazowego zakupu Premium przez Google Play, zgodnie z polityką prywatności.</p></div>
-  <h3>Zgoda przy pierwszym uruchomieniu</h3>
-  <p>Przy pierwszym uruchomieniu Heda pyta, czy chcesz udostępniać anonimowe raporty o awariach. Nie są przy tym wysyłane żadne dane zdrowotne. Wybór możesz zmienić później w <strong>Ustawienia → Prywatność i dane</strong>.</p>
-  <ul>
-    <li><strong>Anonimowe raporty o awariach</strong> — automatycznie zgłaszają awarie, aby błędy można było szybko naprawić (GlitchTip). Statystyki użycia nie są zbierane.</li>
-  </ul>
+  <h3>Aktualizacje aplikacji</h3>
+  <p>Gdy Google Play pobierze w tle nową wersję, Heda pokazuje komunikat <strong>Aktualizacja gotowa</strong>. Dotknij <strong>Uruchom ponownie</strong>, aby dokończyć aktualizację, albo <strong>Później</strong>, a pytanie wróci przy następnym uruchomieniu aplikacji.</p>
 
   <h2 id="calendar">Kalendarz</h2>
-  <p>Kalendarz to Twój codzienny widok. Pokazuje bieżący miesiąc na jednym ekranie, z kolorowymi kropkami oznaczającymi natężenie bólu głowy w poszczególnych dniach.</p>
+  <p>Kalendarz to Twój codzienny widok. Pokazuje bieżący miesiąc na jednym ekranie, a kropki oznaczają dni z zapisanymi napadami.</p>
   <h3>Widok miesiąca</h3>
-  <p>Pasek miesiąca u góry pokazuje bieżący miesiąc w siatce tygodni ISO (tygodnie od poniedziałku do niedzieli). Każdy dzień z co najmniej jednym zapisanym epizodem ma małą kropkę natężenia:</p>
+  <p>Pasek miesiąca u góry pokazuje bieżący miesiąc w siatce tygodni. Każdy dzień, na który przypada co najmniej jeden zapisany epizod, ma kropkę w kolorze najwyższej intensywności tego dnia:</p>
   <ul>
-    <li><strong>Niebieska</strong> — natężenie 1–3 (łagodne)</li>
-    <li><strong>Czerwona</strong> — natężenie 4–5 (silne)</li>
+    <li><strong>Kolor akcentu</strong>: intensywność 1–3. Kropka staje się wyraźniejsza wraz ze wzrostem intensywności.</li>
+    <li><strong>Czerwony</strong>: intensywność 4–5 (silny ból)</li>
   </ul>
-  <p>Przyciskami <strong>‹</strong> i <strong>›</strong> przechodzisz między miesiącami. Dotknij dowolnej daty, aby ją wybrać i zobaczyć poniżej epizody z tego dnia. Bieżąca data jest wyróżniona. Dotknięcie etykiety <strong>Dziś</strong> lub dzisiejszej daty przenosi z powrotem do bieżącego dnia.</p>
+  <p>Napad, który trwa dłużej niż do północy, jest oznaczany i wymieniany w obu dniach. Przyciskami <strong>‹</strong> i <strong>›</strong> przechodzisz między miesiącami. Dotknij dowolnej daty, aby ją wybrać i zobaczyć ten dzień poniżej. Bieżąca data jest wyróżniona.</p>
   <h3>Karty epizodów</h3>
   <p>Epizody z wybranej daty pojawiają się jako karty pod paskiem miesiąca. Każda karta pokazuje:</p>
   <ul>
     <li><strong>typ bólu głowy</strong> (Ból głowy lub Migrena)</li>
-    <li><strong>przedział czasu</strong> — godzinę początku, końca oraz czas trwania</li>
-    <li><strong>pasek natężenia</strong> (skala 1–5)</li>
-    <li>oznaczenia aury i leku doraźnego, jeśli zostały zapisane</li>
+    <li><strong>godzinę rozpoczęcia i zakończenia</strong></li>
+    <li><strong>intensywność</strong> (1–5) jako liczbę i pasek</li>
+    <li>oznaczenia aury i leku doraźnego oraz Twoje notatki, jeśli zostały zapisane</li>
   </ul>
   <p>Dotknij karty, aby otworzyć ją w <strong>trybie edycji</strong>, w którym można zmienić wszystkie pola.</p>
   <h3>Szybkie dodawanie</h3>
-  <p>Aby szybko zapisać epizod, dotknij <strong>Szybkie dodawanie</strong> u dołu kalendarza. Wysunie się arkusz z najważniejszymi polami:</p>
+  <p>Aby szybko zapisać epizod, dotknij <strong>Szybkie dodawanie</strong> u dołu ekranu Kalendarz. Wysunie się arkusz z najważniejszymi polami:</p>
   <ul>
-    <li><strong>Typ</strong> — Ból głowy lub Migrena</li>
-    <li><strong>Natężenie</strong> — suwak 1–5</li>
-    <li><strong>Aura</strong> — pole wyboru</li>
-    <li><strong>Lek doraźny</strong> — pole wyboru</li>
+    <li><strong>Typ</strong>: Ból głowy lub Migrena</li>
+    <li><strong>Intensywność</strong>: suwak 1–5</li>
+    <li><strong>Aura</strong>: włączona lub wyłączona</li>
+    <li><strong>Medycyna ratunkowa</strong>: włączona lub wyłączona</li>
   </ul>
-  <p>Dotknij <strong>Zapisz</strong>, aby zapisać od razu z bieżącą godziną, albo <strong>Dodaj szczegóły…</strong>, aby otworzyć pełny formularz wypełniony tymi wartościami.</p>
+  <p>Dotknij <strong>Zapisz</strong>, aby zapisać napad w wybranym dniu z bieżącą godziną, bez godziny zakończenia. Dotknij <strong>Dodaj szczegóły…</strong>, aby otworzyć pełny formularz wypełniony tymi wartościami.</p>
+  <h3>Przegląd dnia (Premium)</h3>
+  <p>Gdy masz Premium, a sekcja Zdrowie jest widoczna, przy wybranym dniu widać też:</p>
+  <ul>
+    <li><strong>Ostatnia noc</strong>: sen, tętno nocne i HRV wraz z poziomem (Typowy, Odbiegający, Silnie odbiegający lub Brak jeszcze wartości bazowej). Dotknij karty, aby otworzyć szczegóły nocy. Dni, których noc odbiegała od normy, są też lekko podbarwione w widoku miesiąca.</li>
+    <li><strong>Check-in</strong>: informacja, czy poranna i wieczorna ankieta zostały zapisane. W dzisiejszym dniu dotknięcie wiersza otwiera sekcję Zdrowie.</li>
+    <li><strong>Aktywność</strong>: zakończone sesje pojawiają się na tej samej liście co napady, z godziną, czasem trwania i wysiłkiem, a obok widać łączny czas aktywności w danym dniu. Dotknij karty, aby otworzyć sesję.</li>
+  </ul>
 
   <h2 id="logging">Zapisywanie epizodu</h2>
-  <p>Aby zapisać nowy epizod ze wszystkimi szczegółami, dotknij <strong>+ Dodaj epizod</strong> w kalendarzu. Jeśli wcześniej dotknąłeś konkretnej daty, będzie ona już wybrana w formularzu.</p>
-  <h3>Typ i natężenie</h3>
-  <p>Wybierz <strong>Ból głowy</strong> lub <strong>Migrena</strong> przełącznikiem u góry. Następnie ustaw natężenie w skali od 1 (łagodne) do 5 (obezwładniające) za pomocą suwaka.</p>
+  <p>Aby zapisać nowy epizod ze wszystkimi szczegółami, dotknij przycisku <strong>+</strong> obok Szybkiego dodawania w Kalendarzu. Jeśli wcześniej wybierzesz konkretną datę, będzie ona już ustawiona w formularzu.</p>
   <h3>Data i godzina</h3>
-  <p>Trzy pola określają czas epizodu:</p>
+  <p>Trzy pola u góry określają czas epizodu:</p>
   <ul>
-    <li><strong>Data</strong> — dotknij, aby otworzyć wybór daty. Domyślnie dzisiaj.</li>
-    <li><strong>Godzina rozpoczęcia</strong> — kiedy zaczął się atak. Dotknij, aby otworzyć 24-godzinny wybór czasu.</li>
-    <li><strong>Godzina zakończenia</strong> — kiedy atak się skończył. Domyślnie 2 godziny po rozpoczęciu. Jeśli przesuniesz początek za koniec, godzina zakończenia przesunie się automatycznie, zachowując 2-godzinny odstęp.</li>
+    <li><strong>Data</strong>: dotknij, aby otworzyć wybór daty. Domyślnie jest to wybrany dzień.</li>
+    <li><strong>Czas rozpoczęcia</strong>: kiedy zaczął się napad.</li>
+    <li><strong>Czas zakończenia</strong>: kiedy napad się skończył. Domyślnie 2 godziny po rozpoczęciu. Jeśli przesuniesz czas rozpoczęcia na czas zakończenia lub za niego, zakończenie przesunie się na 2 godziny po nowym początku.</li>
   </ul>
+  <p>Jeśli czas zakończenia jest taki sam jak czas rozpoczęcia lub wcześniejszy, Heda traktuje go jako następny dzień i pokazuje obok <strong>+1 dzień</strong>. Napad, który zaczął się o 23:40 i skończył o 06:00, wpisujesz dokładnie tak. Najdłuższy napad, jaki można zapisać w formularzu, trwa 24 godziny.</p>
+  <h3>Dokładne czasy</h3>
+  <p>Opcjonalna sekcja <strong>Dokładne czasy</strong> zawiera trzy dodatkowe godziny: <strong>Pierwszy objaw</strong>, <strong>Początek bólu</strong> i <strong>Lek przed napadem</strong>. Każda ma wartość „Nie ustawiono”, dopóki nie wybierzesz godziny, i można ją ponownie wyczyścić. Heda umieszcza każdą godzinę w dniu najbliższym początkowi napadu i pokazuje obok <strong>-1 dzień</strong> lub <strong>+1 dzień</strong>, gdy przypada ona na inny dzień. Dzięki zapisaniu pierwszego objawu Obserwacje mogą porównywać pomiary z faktycznym początkiem napadu.</p>
+  <h3>Typ i intensywność</h3>
+  <p>Wybierz przełącznikiem <strong>Ból głowy</strong> lub <strong>Migrena</strong>. Następnie ustaw suwakiem intensywność w skali od 1 (łagodna) do 5 (obezwładniająca).</p>
   <h3>Obszar bólu</h3>
-  <p><strong>Model 3D głowy</strong> pozwala dokładnie zaznaczyć, gdzie zlokalizowany jest ból. Obsługuje dwa gesty:</p>
+  <p><strong>Model 3D głowy</strong> pozwala dokładnie zaznaczyć, gdzie zlokalizowany jest ból:</p>
   <ul>
-    <li><strong>Jeden palec</strong> — maluj obszary bólu, przeciągając po powierzchni głowy.</li>
-    <li><strong>Dwa palce</strong> — obracaj głowę, aby dotrzeć do tyłu, boków lub karku.</li>
+    <li><strong>Jeden palec</strong>: dotknij obszaru, aby go włączyć lub wyłączyć, albo przeciągnij po głowie, aby zamalować kilka obszarów.</li>
+    <li><strong>Dwa palce</strong>: obracaj głowę, aby dotrzeć do tyłu, boków lub karku.</li>
   </ul>
-  <p>Obsługiwanych jest osiem obszarów anatomicznych: Czoło, Wokół oka — lewe, Wokół oka — prawe, Skroń — lewa, Skroń — prawa, Potylica — lewa, Potylica — prawa oraz Kark.</p>
-  <p>Włącz przełącznik <strong>Koduj kolorem według natężenia</strong>, aby zabarwić zamalowane obszary kolorem natężenia (jaśniejsza czerwień dla łagodnego, głęboka czerwień dla silnego). Domyślnie wyłączone.</p>
-  <div class="callout"><p><strong>Wskazówka.</strong> Zamalowane obszary usuwasz, przeciągając po nich ponownie — gest przełącza się między dodawaniem a wymazywaniem.</p></div>
+  <p>Obsługiwanych jest osiem obszarów anatomicznych: Czoło, Wokół oka (lewe), Wokół oka (prawe), Skroń (lewa), Skroń (prawa), Potylica (lewa), Potylica (prawa) oraz Kark.</p>
+  <p>Włącz przełącznik <strong>Kodowanie kolorami według intensywności</strong>, aby zabarwić zamalowane obszary kolorem intensywności. Domyślnie jest wyłączony.</p>
+  <div class="callout"><p><strong>Wskazówka.</strong> Aby wymazać, zacznij przeciąganie na obszarze, który jest już zamalowany. Taki ruch usuwa obszary, zamiast je dodawać.</p></div>
+  <h3>Aura i lek ratunkowy</h3>
+  <ul>
+    <li><strong>Aura</strong>: włącz, jeśli epizod poprzedziła aura (zaburzenia widzenia, mrowienie, zaburzenia mowy itp.).</li>
+    <li><strong>Lek ratunkowy</strong>: włącz, jeśli w trakcie tego napadu został przyjęty lek doraźny (np. tryptan, NLPZ lub paracetamol).</li>
+  </ul>
   <h3>Możliwe czynniki wyzwalające</h3>
-  <p>Zapisz możliwe czynniki, które mogły przyczynić się do tego ataku. Są pogrupowane w siedem kategorii:</p>
+  <p>Otwórz <strong>Możliwe czynniki wyzwalające</strong>, aby zapisać, co mogło przyczynić się do tego napadu. Są pogrupowane w siedem kategorii:</p>
   <table class="grid">
     <thead><tr><th>Kategoria</th><th>Czynniki</th></tr></thead>
     <tbody>
-      <tr><td><strong>Stres i nastrój</strong></td><td>Stres, Rozluźnienie po stresie, Lęk</td></tr>
+      <tr><td><strong>Stres i nastrój</strong></td><td>Stres, Rozładowanie stresu, Lęk</td></tr>
       <tr><td><strong>Sen</strong></td><td>Za mało snu, Za dużo snu, Nieregularny sen</td></tr>
-      <tr><td><strong>Jedzenie i napoje</strong></td><td>Pominięty posiłek, Długi post, Odwodnienie, Alkohol, Kofeina, Odstawienie kofeiny, Czekolada, Ser dojrzewający, Dodatki do żywności, Przetworzone mięso</td></tr>
-      <tr><td><strong>Hormonalne</strong></td><td>Miesiączka, Owulacja, Antykoncepcja hormonalna</td></tr>
-      <tr><td><strong>Środowisko</strong></td><td>Zmiana pogody, Skrajna temperatura, Wilgotność</td></tr>
-      <tr><td><strong>Zmysłowe</strong></td><td>Jasne światło, Silny zapach, Głośny dźwięk, Migotanie ekranu</td></tr>
-      <tr><td><strong>Fizyczne</strong></td><td>Intensywny wysiłek, Napięcie karku, Podróż, Nadużywanie leków</td></tr>
+      <tr><td><strong>Jedzenie i napoje</strong></td><td>Pominięty posiłek, Długo szybko, Odwodnienie, Alkohol, Kofeina, Odstawienie kofeiny, Czekolada, Dojrzały ser, Dodatki do żywności, Przetworzone mięso</td></tr>
+      <tr><td><strong>Hormonalne</strong></td><td>Miesiączka, Jajeczkowanie, Hormonalny środek antykoncepcyjny</td></tr>
+      <tr><td><strong>Środowisko</strong></td><td>Zmiana pogody/ciśnienia, Ekstremalna temperatura, Wysoka wilgotność</td></tr>
+      <tr><td><strong>Sensoryczny</strong></td><td>Jasne/migoczące światło, Silny zapach, Głośny hałas, Migotanie ekranu</td></tr>
+      <tr><td><strong>Fizyczny</strong></td><td>Intensywne ćwiczenia, Napięcie szyi/ramion, Podróż, Nadużywanie leków</td></tr>
     </tbody>
   </table>
-  <h3>Aura i lek doraźny</h3>
-  <ul>
-    <li><strong>Aura</strong> — zaznacz, jeśli epizod poprzedziła aura (zaburzenia widzenia, mrowienie, zaburzenia mowy itp.).</li>
-    <li><strong>Lek doraźny</strong> — zaznacz, jeśli w trakcie ataku przyjąłeś lek doraźny (np. tryptan, NLPZ lub paracetamol).</li>
-  </ul>
   <h3>Notatki</h3>
-  <p>Pole notatek w dowolnym tekście zbiera wszystko, czego nie obejmują pola strukturalne — kontekst, spostrzeżenia, co pomogło, czy inne szczegóły, które chcesz zapamiętać. Po zakończeniu dotknij <strong>Zapisz</strong>. Epizod natychmiast pojawi się w kalendarzu.</p>
+  <p>Pole notatek z dowolnym tekstem mieści wszystko, czego nie obejmują pola strukturalne: kontekst, spostrzeżenia, co pomogło albo inne szczegóły, które chcesz zapamiętać. Po zakończeniu dotknij <strong>Zapisz</strong>. Epizod natychmiast pojawi się w Kalendarzu.</p>
 
   <h2 id="editing">Edycja i usuwanie epizodów</h2>
   <h3>Edycja epizodu</h3>
   <ul>
-    <li>Przejdź do właściwej daty w kalendarzu.</li>
+    <li>Przejdź do właściwej daty w Kalendarzu.</li>
     <li>Dotknij karty epizodu, który chcesz zmienić.</li>
-    <li>Formularz otworzy się w trybie edycji — wszystkie pola są edytowalne.</li>
-    <li>Wprowadź zmiany i dotknij <strong>Aktualizuj</strong>, aby zapisać.</li>
+    <li>Formularz otworzy się w trybie edycji i wszystkie pola można zmieniać.</li>
+    <li>Wprowadź zmiany i dotknij <strong>Zaktualizuj</strong>, aby zapisać.</li>
   </ul>
   <h3>Usuwanie epizodu</h3>
   <ul>
-    <li>Otwórz epizod w trybie edycji (dotknij jego karty w kalendarzu).</li>
+    <li>Otwórz epizod w trybie edycji (dotknij jego karty w Kalendarzu).</li>
     <li>Przewiń na dół i dotknij <strong>Usuń wpis</strong>.</li>
     <li>Pojawi się okno potwierdzenia. Dotknij <strong>Usuń</strong>, aby trwale usunąć epizod.</li>
   </ul>
   <div class="callout"><p><strong>Działanie nieodwracalne.</strong> Usunięcia nie da się cofnąć. Epizod zostaje natychmiast usunięty z zaszyfrowanej bazy danych na Twoim urządzeniu.</p></div>
 
   <h2 id="analysis">Analiza</h2>
-  <p>Ekran Analiza ma u góry trzy karty: <strong>Statystyka</strong>, <strong>Korelacje</strong> i <strong>Zdrowie</strong>. Statystyka jest dostępna dla wszystkich. Korelacje i Zdrowie wymagają Heda Premium.</p>
+  <p>Ekran Analiza ma u góry dwie karty: <strong>Statystyka</strong> i <strong>Obserwacje</strong>. Statystyka jest dostępna dla wszystkich użytkowników. Obserwacje wymagają Heda Premium.</p>
 
   <h3 id="statistics">Statystyka</h3>
   <p>Karta Statystyka daje przegląd częstości i nasilenia bólów głowy w wybranym okresie.</p>
-  <p><strong>Wybór okresu.</strong> Wybierz jeden z pięciu okresów: 7 dni, 30 dni, 90 dni, 1 rok lub Cały okres.</p>
-  <p><strong>Karta podsumowania.</strong> Główna karta pokazuje następujące wskaźniki dla wybranego okresu. Strzałki trendu (↑ / ↓) porównują je z poprzednim, odpowiadającym okresem:</p>
-  <ul>
-    <li><strong>Łączna liczba epizodów</strong> — liczba epizodów bólu głowy i migreny w okresie.</li>
-    <li><strong>Średnie natężenie</strong> — średnia natężenia (1–5) wszystkich epizodów w okresie.</li>
-    <li><strong>Epizody z aurą</strong> — ile ataków przebiegało z aurą.</li>
-    <li><strong>Epizody z lekiem doraźnym</strong> — ile ataków wymagało leku doraźnego.</li>
-  </ul>
+  <p><strong>Wybór okresu.</strong> Wybierz jeden z pięciu okresów: 7 dni, 30 dni, 90 dni, 1 rok lub Cały czas. Cały czas zaczyna się od miesiąca Twojego najwcześniejszego epizodu.</p>
+  <p><strong>Twoje statystyki.</strong> Karta podsumowania pokazuje poniższe liczby dla wybranego okresu. Strzałki trendu (↑ / ↓) porównują każdą z nich z odpowiadającym poprzednim okresem:</p>
+  <div class="metric-grid">
+    <div class="metric"><b>Napady</b><span>Liczba wszystkich epizodów bólu głowy i migreny w okresie.</span></div>
+    <div class="metric"><b>Średnia intensywność</b><span>Średnia intensywność (1–5) wszystkich epizodów w okresie.</span></div>
+    <div class="metric"><b>Aura</b><span>Ilu epizodom towarzyszyła aura.</span></div>
+    <div class="metric"><b>Lek</b><span>Ile epizodów wymagało leku doraźnego.</span></div>
+  </div>
   <p><strong>Wykresy.</strong></p>
   <ul>
-    <li><strong>Wykres trendu</strong> — liczba epizodów w przedziale czasu (dziennie dla 7/30/90 dni, tygodniowo dla 1 roku, miesięcznie dla całego okresu).</li>
-    <li><strong>Mapa cieplna dni tygodnia</strong> — pokazuje, w które dni tygodnia bóle głowy występują najczęściej.</li>
+    <li><strong>Zdarzenia w czasie</strong>: liczba epizodów w przedziale czasu (dziennie dla 7/30/90 dni, tygodniowo dla 1 roku, miesięcznie dla okresu Cały czas).</li>
+    <li><strong>Dzień tygodnia</strong>: pokazuje, w które dni tygodnia bóle głowy występują najczęściej.</li>
   </ul>
-  <p><strong>Podział typów i czynniki wyzwalające.</strong> Skumulowany wykres słupkowy pokazuje podział na typy epizodów (Ból głowy / Silny ból głowy / Migrena / Silna migrena) wraz z liczbami i procentami. Poniżej poziomy wykres słupkowy wymienia najczęstsze czynniki wyzwalające w wybranym okresie.</p>
+  <p><strong>Typy zdarzeń i wyzwalacze.</strong> Skumulowany pasek pokazuje podział na typy epizodów (Ból głowy / Silny ból głowy / Migrena / Silna migrena) wraz z liczbami i procentami. Poniżej wykres słupkowy wymienia najczęstsze czynniki wyzwalające w wybranym okresie. Wiersz <strong>Połącz dane zdrowotne</strong> na dole prowadzi do karty Obserwacje.</p>
 
-  <h3 id="correlations">Korelacje</h3>
-  <p>Karta Korelacje analizuje Twoje dane zdrowotne — odczytane z Health Connect, wpisane ręcznie lub zaimportowane z pliku — i szuka dziewięciu opartych na dowodach wzorców, które często poprzedzają ataki bólu głowy i migreny. Obejmuje ostatnie 90 dni.</p>
-  <div class="callout"><p><strong>Funkcja premium.</strong> Karta Korelacje wymaga Heda Premium. Korzysta z tych samych danych o śnie, tętnie, HRV, krokach i aktywności, które widać na karcie <a href="#health-tab">Zdrowie</a> — niezależnie od tego, w jaki sposób tam trafiły.</p></div>
-  <p><strong>Twoja linia bazowa.</strong> Karta linii bazowej u góry pokazuje mediany z 14 dni dla każdego wskaźnika zdrowotnego. Przy wskaźnikach bez wystarczających danych widnieje „—”.</p>
+  <h3 id="correlations">Obserwacje</h3>
+  <div class="callout"><p><strong>Funkcja Premium.</strong> Karta Obserwacje wymaga Heda Premium. Korzysta z danych o śnie, tętnie, HRV, krokach i aktywności, które Heda odczytała z Health Connect albo które zostały wpisane ręcznie lub zaimportowane z pliku.</p></div>
+  <p>Obserwacje zestawiają Twoje pomiary z zapisanymi napadami z ostatnich 90 dni. Dla każdej z dziewięciu ocen liczą, jak często próg był spełniony przed napadem i jak często ten sam odczyt występował w pozostałe dni.</p>
+  <table class="grid">
+    <thead><tr><th>Obserwacja</th><th>Próg jest spełniony, gdy</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Czas snu</strong></td><td>Sen poprzedniej nocy trwał krócej niż 7 godzin (wartość można zmienić).</td></tr>
+      <tr><td><strong>Pora zasypiania</strong></td><td>Pora zaśnięcia wahała się o ponad 120 minut w ciągu poprzedzającego tygodnia (wartość można zmienić). Wymaga co najmniej 5 prawidłowych nocy z 7.</td></tr>
+      <tr><td><strong>Liczba kroków</strong></td><td>Poprzedniego dnia było mniej niż 3 000 kroków (wartość można zmienić).</td></tr>
+      <tr><td><strong>Pomiar HRV</strong></td><td>Nocne HRV było poniżej 80 % Twojego poziomu porównawczego (wartość można zmienić).</td></tr>
+      <tr><td><strong>Pomiar tętna</strong></td><td>Tętno nocne było wyraźnie powyżej Twojego poziomu porównawczego: o około 8 uderzeń na minutę lub o 10 %, zależnie od tego, która wartość jest mniejsza.</td></tr>
+      <tr><td><strong>Zapisany czas ćwiczeń</strong></td><td>Aktywność poprzedniego dnia była ponad dwa razy dłuższa niż Twój poziom porównawczy i trwała ponad 60 minut.</td></tr>
+      <tr><td><strong>Sen głęboki oszacowany przez urządzenie</strong></td><td>Sen głęboki wynosił mniej niż 65 % Twojego poziomu porównawczego.</td></tr>
+      <tr><td><strong>Sen REM oszacowany przez urządzenie</strong></td><td>Sen REM wynosił mniej niż 65 % Twojego poziomu porównawczego.</td></tr>
+      <tr><td><strong>Czas czuwania oszacowany przez urządzenie</strong></td><td>Czas czuwania w nocy był ponad dwa razy dłuższy niż Twój poziom porównawczy, przekraczał 45 minut i stanowił co najmniej 12 % snu.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Twój poziom porównawczy.</strong> Poziom porównawczy to mediana Twoich własnych wcześniejszych pomiarów z poprzednich 28 dni. Jest pokazywany dopiero wtedy, gdy co najmniej 10 z tych dni ma prawidłowy pomiar. Każdy napad, od jego początku do jednego dnia po zakończeniu, jest pomijany, więc napad nigdy nie liczy się jako Twoja „norma”. Porównanie możesz rozpocząć od nowa w <strong>Ustawienia → Dane zdrowotne → Zresetuj poziom odniesienia</strong>, na przykład po zmianie leków.</p>
+  <p><strong>Przegląd.</strong> Obserwacje są podzielone na trzy grupy:</p>
   <ul>
-    <li><strong>Sen</strong> — mediana łącznego czasu snu nocnego</li>
-    <li><strong>HRV</strong> — mediana zmienności rytmu serca (ms)</li>
-    <li><strong>Tętno spoczynkowe</strong> — mediana tętna spoczynkowego (uderzenia/min)</li>
-    <li><strong>Kroki</strong> — mediana dziennej liczby kroków</li>
-    <li><strong>Aktywność</strong> — mediana dziennych minut aktywności</li>
-    <li><strong>Sen głęboki</strong> — mediana snu głębokiego na noc</li>
-    <li><strong>Sen REM</strong> — mediana snu REM na noc</li>
-    <li><strong>Czuwanie podczas snu</strong> — mediana czasu czuwania w obrębie okresu snu</li>
+    <li><strong>Widoczne przed napadami</strong>: próg był spełniony przed co najmniej jednym ocenionym napadem. Dwa paski porównują udział <em>przed napadem</em> z udziałem <em>w inne dni</em>.</li>
+    <li><strong>Niewidoczne przed napadami</strong>: próg dało się ocenić, ale nigdy nie był spełniony.</li>
+    <li><strong>Czeka na pomiary</strong>: oceny, które pojawią się, gdy zbierze się wystarczająco dużo prawidłowych pomiarów.</li>
   </ul>
-  <p><strong>Wykryte wzorce.</strong> Przy każdym ataku bólu głowy Heda sprawdza dziewięć opartych na dowodach wzorców. Każde ustalenie podaje zmierzoną wartość i przekroczony próg — na przykład: <em>„Spałeś 5 godz. 30 min przed tym atakiem (próg: 7 godz.)”</em>.</p>
-  <ul>
-    <li><strong>Krótki sen</strong> — łączny sen poprzedniej nocy był krótszy niż 7 godzin (do zmiany w Ustawienia → Zaawansowane).</li>
-    <li><strong>Nieregularny sen</strong> — pory snu wahały się o ponad 120 minut (odchylenie standardowe) w ciągu poprzedzających 7 dni.</li>
-    <li><strong>Mała liczba kroków</strong> — mniej niż 3 000 kroków dzień przed atakiem (do zmiany).</li>
-    <li><strong>Spadek HRV</strong> — HRV spadło poniżej 30 ms lub poniżej 80 % Twojej osobistej linii bazowej z 14 dni.</li>
-    <li><strong>Podwyższone tętno spoczynkowe</strong> — tętno spoczynkowe dzień przed atakiem przekraczało medianę z 14 dni.</li>
-    <li><strong>Szczyt aktywności</strong> — minuty aktywności były nietypowo wysokie w porównaniu z medianą z 14 dni w dniu poprzedzającym atak.</li>
-    <li><strong>Mało snu głębokiego</strong> — sen głęboki poprzedniej nocy był wyraźnie poniżej mediany z 14 dni.</li>
-    <li><strong>Mało snu REM</strong> — sen REM poprzedniej nocy był wyraźnie poniżej mediany z 14 dni.</li>
-    <li><strong>Sen przerywany</strong> — czas czuwania w obrębie okresu snu był nietypowo wysoki w stosunku do całkowitego snu i linii bazowej.</li>
-  </ul>
-  <p><strong>Zalecenia.</strong> Na podstawie wykrytych wzorców Heda tworzy spersonalizowane zalecenia uszeregowane według priorytetu (Wysoki / Średni / Niski). Przykłady to poprawa długości lub regularności snu, zwiększenie codziennej aktywności albo lepsze zarządzanie stresem i regeneracją.</p>
-  <div class="callout"><p><strong>To nie jest porada medyczna.</strong> Wykryte wzorce to korelacje, a nie diagnozy. W sprawach medycznych dotyczących bólów głowy zawsze konsultuj się z pracownikiem ochrony zdrowia.</p></div>
+  <p><strong>Pojedyncza obserwacja.</strong> Dotknij obserwacji, aby zobaczyć wszystkie ocenione napady, od najnowszych, wraz z okresem pomiaru, źródłem, danymi porównawczymi i progiem. Napady, których nie dało się ocenić, są wymienione z przyczyną, taką jak brak pomiaru lub za mało danych porównawczych. <strong>Pomiary i źródła</strong> otwiera pełne szczegóły, w tym alternatywne źródła, których nie użyto.</p>
+  <p><strong>Zapisany przez Ciebie ruch.</strong> Jeśli masz zapisane sesje aktywności, osobna karta liczy migreny, które zaczęły się w trakcie sesji albo w ciągu 0–2, 2–12 i 12–24 godzin po niej, oraz grupuje sesje według czasu trwania, Twojej własnej oceny wysiłku i tygodni z ostatnich 12 tygodni.</p>
+  <p><strong>Powiadomienia.</strong> W Ustawieniach możesz włączyć <strong>Obserwacje do przejrzenia</strong>, aby dostawać powiadomienie, gdy są obserwacje do obejrzenia. Dotknięcie go otwiera kartę Obserwacje.</p>
+  <div class="callout"><p><strong>To nie jest porada medyczna.</strong> Liczby to opisowe zestawienia Twoich własnych wpisów i pomiarów. Nie pozwalają ustalić przyczyny, a progi są progami aplikacji, nie klinicznymi ani osobistymi granicami ryzyka. W sprawach medycznych dotyczących bólów głowy zawsze konsultuj się z pracownikiem ochrony zdrowia.</p></div>
 
-  <h3 id="health-tab">Zdrowie</h3>
-  <div class="callout"><p><strong>Funkcja premium.</strong> Karta Zdrowie wymaga Heda Premium. Dopóki Premium nie jest aktywne, karta pokazuje zamiast tego ekran <strong>Odblokuj Health Connect</strong> — do tego czasu Heda nie prosi o uprawnienia Health Connect i nie odczytuje żadnych danych zdrowotnych.</p></div>
-  <p>Na karcie Zdrowie znajdują się Twoje dane o śnie, zmienności rytmu serca (HRV), tętnie spoczynkowym, krokach i aktywności — te same pięć wskaźników, które analizują Korelacje. Dane mogą tam trafić na trzy sposoby:</p>
+  <h2 id="health-tab">Zdrowie</h2>
+  <div class="callout"><p><strong>Funkcja Premium.</strong> Sekcja Zdrowie wymaga Heda Premium. Dopóki Premium nie jest aktywne, zamiast niej widać ekran <strong>Odblokuj Health Connect</strong>. Do tego czasu Heda nie prosi o uprawnienia Health Connect i nie odczytuje żadnych danych zdrowotnych.</p></div>
+  <p>Sekcja Zdrowie pokazuje Twoje noce i dzienne pomiary: sen, tętno nocne, zmienność rytmu serca (HRV), kroki i aktywność. Od góry do dołu zawiera:</p>
   <ul>
-    <li><strong>Health Connect</strong> — odczytywane automatycznie z połączonego urządzenia ubieralnego lub innej aplikacji zapisującej do Health Connect. Każda synchronizacja pobiera ostatnie 30 dni, a już zsynchronizowane dni pozostają na urządzeniu, więc historia stale rośnie. Dotknij <strong>Odśwież</strong>, aby zsynchronizować od razu. Konfigurację opisuje sekcja <a href="#health-connect">Health Connect</a>.</li>
-    <li><strong>Wartości ręczne</strong> — w sekcji <em>Wartości ręczne</em> dotknij <strong>Dodaj wartość dla dnia</strong>, aby ręcznie wpisać tętno spoczynkowe, HRV, długość snu, kroki lub aktywność dla dowolnego dnia. Etykieta źródła (na przykład „Polar Flow → Nightly Recharge”) zachowuje informację, skąd pochodzą liczby. Wartość spoza zwykłego zakresu zostaje oznaczona ostrzeżeniem, ale nadal można ją zapisać, a każdą wartość ręczną można później zmienić lub usunąć.</li>
-    <li><strong>Importuj z pliku</strong> — dotknij <strong>Importuj z pliku</strong>, aby wczytać plik CSV wyeksportowany z innego urządzenia lub aplikacji. Wybierasz plik, dopasowujesz jego kolumny do pól daty i wartości oraz sprawdzasz podgląd — wczytane i pominięte wiersze, nowe dni, dni mające już wartość oraz pełny zakres dat — zanim cokolwiek zostanie zapisane. Jeśli dany dzień ma już wartość, raz decydujesz, czy zachować własną, czy zastąpić ją zaimportowaną.</li>
+    <li><strong>Ostatnia noc</strong>: wartości z ostatniej nocy i wiersz informujący, czy wszystko mieści się w Twoim typowym zakresie, czy też któryś sygnał odbiega od poziomu odniesienia. Porównanie pojawia się, gdy z ostatnich 28 dni zbierze się 10 nocy.</li>
+    <li><strong>Poranna i wieczorna ankieta</strong>: patrz niżej.</li>
+    <li><strong>Trend</strong>: krzywa wybranego sygnału z ostatnich nocy, z pasmem poziomu odniesienia, średnią z 7 dni i dniami oznaczonymi napadem. Dotknij krzywej, aby odczytać pojedynczą noc.</li>
+    <li><strong>Pokaż wszystkie sygnały</strong>: tabela wszystkich sygnałów z odchyleniem i ostatnim zakresem. Pokazuje też <strong>ciśnienie atmosferyczne</strong> i jego zmianę w ciągu 6 godzin, mierzone barometrem telefonu, jeśli telefon go ma.</li>
+    <li><strong>Noce</strong>: lista Twoich nocy. Dotknij nocy, aby otworzyć jej szczegóły: okno snu, fazy snu, tętno, HRV, inne parametry, dane surowe i użyty poziom odniesienia.</li>
+    <li><strong>Dodaj lub importuj wartości</strong>: <strong>Wprowadzanie ręczne</strong> i <strong>Import CSV</strong>.</li>
   </ul>
-  <p>Wartości, które wpiszesz lub zaimportujesz, są oznaczone etykietą <strong>Ręcznie</strong>, przechowywane dokładnie tak jak dane z Health Connect — zaszyfrowane, wyłącznie na Twoim urządzeniu — i wykorzystywane przez Korelacje razem ze wszystkim, co odczytano z Health Connect. Cofnięcie dostępu do Health Connect ich nie narusza.</p>
-  <p>Dalsza część karty pokazuje ostatnią zsynchronizowaną noc wraz z oknem snu, 30-dniową średnią snu, trend długości snu oraz listę <strong>Dzienne szczegóły zdrowotne</strong> dla poszczególnych dni.</p>
+  <h3 id="check-in">Codzienna ankieta</h3>
+  <p>Ankieta zajmuje około 30 sekund. Karta <strong>porannej ankiety</strong> pojawia się między 06:00 a 11:00 i pyta o samopoczucie po przebudzeniu oraz o objawy zwiastunowe (na przykład ziewanie, sztywność karku, ochotę na jedzenie lub nadwrażliwość na światło). <strong>Wieczorna ankieta</strong> pojawia się między 18:00 a 23:00 i pyta o stres, nastrój, pominięty posiłek, alkohol, kofeinę, chorobę, podróż i objawy zwiastunowe. Dotknij <strong>Uzupełnij</strong>, aby odpowiedzieć, albo <strong>Pomiń</strong>, aby zamknąć kartę. Każde pytanie można zostawić bez odpowiedzi.</p>
+  <p>W <strong>Ustawienia → Dane zdrowotne</strong> możesz wyłączyć karty ankiet, podać rok urodzenia i płeć, włączyć <strong>Śledzenie cyklu</strong> (dodaje do porannej ankiety pytanie o miesiączkę) oraz zresetować poziom odniesienia.</p>
+  <h3 id="manual-values">Wprowadzanie ręczne i import CSV</h3>
+  <p>Jeśli nie masz połączonego urządzenia albo chcesz poprawić któryś dzień, możesz dodać wartości samodzielnie:</p>
+  <ul>
+    <li><strong>Wprowadzanie ręczne</strong>: dotknij <strong>Dodaj wartość dla dnia</strong>, aby ręcznie wpisać tętno spoczynkowe, HRV, czas snu, kroki lub aktywność dla dowolnego dnia. Etykieta źródła (na przykład „Polar Flow → Nightly Recharge”) zachowuje informację, skąd pochodzą liczby. Wartość spoza zwykłego zakresu zostaje oznaczona ostrzeżeniem, ale nadal można ją zapisać, a każdą wartość ręczną można później zmienić lub usunąć.</li>
+    <li><strong>Import CSV</strong>: wczytaj plik CSV wyeksportowany z innego urządzenia lub aplikacji. Wybierasz plik, dopasowujesz jego kolumny do pól daty i wartości oraz sprawdzasz podgląd (wczytane i pominięte wiersze, nowe dni, dni mające już wartość oraz pełny zakres dat), zanim cokolwiek zostanie zapisane. Jeśli dany dzień ma już wartość, raz decydujesz, czy zachować własną, czy zastąpić ją zaimportowaną.</li>
+  </ul>
+  <p>Wartości, które wpiszesz lub zaimportujesz, są oznaczone jako wpisane ręcznie, przechowywane dokładnie tak jak dane z Health Connect (zaszyfrowane, wyłącznie na Twoim urządzeniu) i mają pierwszeństwo przed wartością zmierzoną dla tego samego dnia. Cofnięcie dostępu do Health Connect ani wyczyszczenie danych Health Connect ich nie narusza.</p>
+  <h3 id="baseline">Poziom odniesienia</h3>
+  <p>Odchylenia są mierzone względem poziomu odniesienia zbudowanego z Twoich wcześniejszych nocy. Zresetuj go w <strong>Ustawienia → Dane zdrowotne → Zresetuj poziom odniesienia</strong>, gdy leczenie profilaktyczne się zaczyna, kończy lub zmienia się jego dawka, gdy zmieniasz zegarek albo po długiej chorobie lub podróży. Nie resetuj go z powodu jednej złej nocy: odchylenia są ponownie obliczane dopiero po zebraniu 10 nowych nocy. Reset nie usuwa żadnych pomiarów.</p>
 
-  <h2 id="reports">Raporty</h2>
-  <p>Karta Raporty pozwala przeglądać uporządkowane podsumowania danych i eksportować je, aby udostępnić je pracownikowi ochrony zdrowia.</p>
-  <h3>Raport miesięczny</h3>
-  <p>Raport miesięczny pokazuje widok kalendarza dla każdego wybranego miesiąca, w którym każdy dzień jest oznaczony kolorem według statusu:</p>
-  <ul>
-    <li><strong>Brak epizodów</strong> — nie zapisano ataku</li>
-    <li><strong>Ból głowy</strong> — co najmniej jeden epizod bólu głowy</li>
-    <li><strong>Migrena</strong> — co najmniej jeden epizod migreny</li>
-  </ul>
-  <p>Wykres kołowy pokazuje udział dni w każdej kategorii. Wybierz jeden lub więcej miesięcy za pomocą etykiet miesięcy. Dotknij <strong>Zaznacz wszystko</strong> lub <strong>Wyczyść</strong>, aby szybko zaznaczyć lub odznaczyć wszystkie miesiące.</p>
-  <h3>Raport dzienny</h3>
-  <p>Raport dzienny skupia się na pojedynczych epizodach w wybranym okresie. Wybierz 7 dni, 30 dni, 90 dni lub Cały okres. Wiersz podsumowania u góry pokazuje łączną liczbę epizodów, średnie natężenie i zakres dat. Poniżej każdy epizod jest wymieniony z typem, godziną i natężeniem.</p>
-  <h3>Eksport danych</h3>
-  <ul>
-    <li><strong>Eksportuj jako CSV</strong> — zapisuje plik z wartościami rozdzielonymi przecinkami, zawierający wszystkie epizody z bieżącego okresu. Kolumny: Data, Godzina, Typ, Natężenie, Aura, Lek doraźny, Czynniki wyzwalające, Notatki. Systemowy selektor plików Androida pozwala wybrać miejsce zapisu.</li>
-    <li><strong>Eksportuj jako PDF</strong> — tworzy sformatowany dokument PDF z podsumowaniem i tabelą epizodów, nadający się do wydruku lub wysłania lekarzowi. <strong>Wymaga Premium</strong>; bez niego przycisk otwiera okno zakupu.</li>
-    <li><strong>Eksportuj dane zdrowotne jako CSV</strong> — opcjonalnie wyeksportuj dane zdrowotne obok epizodów bólu głowy. Ten plik ma cztery kolumny — data, sen w godzinach, HRV w milisekundach i kroki — i obejmuje dni zsynchronizowane z Health Connect.</li>
-  </ul>
-  <div class="callout"><p><strong>Lokalizacja pliku.</strong> Heda korzysta ze Storage Access Framework Androida, więc to Ty wybierasz, gdzie zapisać wyeksportowany plik. Żadne pliki nie są przesyłane na serwer.</p></div>
+  <h2 id="exercise">Aktywność</h2>
+  <div class="callout"><p><strong>Funkcja Premium.</strong> Sekcja Aktywność wymaga Heda Premium. Zapisane już sesje zostają zachowane, gdy Premium nie jest aktywne.</p></div>
+  <h3>Mierzenie czasu sesji</h3>
+  <p>Dotknij <strong>Rozpocznij sesję</strong>, aby uruchomić stoper. Na przerwy używaj <strong>Wstrzymaj</strong> i <strong>Wznów</strong>, a na koniec <strong>Zakończ</strong>. Heda pokazuje zarówno <strong>czas aktywności</strong> (bez przerw), jak i <strong>czas łączny</strong>. Jednocześnie może trwać tylko jedna sesja.</p>
+  <h3>Zapisywanie wcześniejszej sesji</h3>
+  <p>Dotknij <strong>Zapisz wcześniejszą sesję</strong>, aby wpisać ją po fakcie: dzień, godzinę początku i końca, opcjonalnie odczuwany wysiłek (Lekki, Umiarkowany lub Ciężki) i notatkę. Jeśli sesja trwała dłużej niż do północy, zaznacz, że kończy się następnego dnia. W <strong>Edytuj przerwy</strong> możesz podzielić sesję na odcinki. Czas aktywności to suma odcinków.</p>
+  <h3>Dziś i ostatnie 7 dni</h3>
+  <p>Strona pokazuje dzisiejszy czas aktywności i kroki, wykres dnia oraz sesje z ostatnich 7 dni. Dotknij sesji, aby zobaczyć jej czas aktywności i czas łączny, wysiłek, notatki, tętno (średnie, maksymalne i minimalne) oraz kroki, a także aby ją edytować lub usunąć.</p>
+  <h3>Wykres dnia</h3>
+  <p>Wykres dnia rysuje tętno i kroki z Health Connect oraz cieniuje każdą sesję i przerwę. Rozsuń lub zsuń palce, aby zmienić powiększenie, dotknij wykresu, aby odczytać wartość, i otwórz go na pełnym ekranie, aby przechodzić między dniami. <strong>Warstwy wykresu</strong> pozwalają wybrać, co jest rysowane: kroki na godzinę lub narastająca suma kroków, dni oznaczone napadem, brakujące dane, szczyt, tętno spoczynkowe, średnia, regeneracja tętna po każdym odcinku oraz etykieta z podsumowaniem przy każdej sesji.</p>
+  <h3>Nakładające się sesje</h3>
+  <p>Jeśli sesja zapisana w Hedzie nakłada się na sesję zapisaną w Health Connect przez inną aplikację, Heda pyta, którą z nich liczyć. Dotknij <strong>Licz tę</strong> przy wybranej sesji albo <strong>Zdecyduj później</strong>. Oba zapisy zostają na urządzeniu. Druga sesja jest tylko pomijana w analizie.</p>
 
   <h2 id="settings">Ustawienia</h2>
-  <p>Otwórz Ustawienia z dolnego paska nawigacji. Zmiany działają natychmiast. Poniższe sekcje wymieniono w tej samej kolejności, w jakiej występują w aplikacji.</p>
+  <p>Otwórz Ustawienia z dolnego paska nawigacji. Zmiany działają natychmiast. Poniższe grupy wymieniono w tej samej kolejności, w jakiej występują w aplikacji.</p>
 
-  <h3>Status premium</h3>
-  <p>Dopóki Premium nie jest aktywne, u góry Ustawień znajduje się karta <strong>Status premium</strong>. <strong>Kup premium</strong> otwiera okno zakupu; <strong>Odśwież status</strong> ponownie sprawdza istniejący zakup — właśnie tego potrzebujesz po ponownej instalacji lub zmianie telefonu. Jeśli sprawdzenie się nie powiodło, karta wyjaśnia dlaczego: brak połączenia z Google Play lub serwerem weryfikacji, płatność wciąż oczekująca, zakup dokonany na innym koncie Google i tak dalej. Gdy Premium jest aktywne, karta znika.</p>
-  <p>Premium to <strong>zakup jednorazowy, nie subskrypcja</strong>. Odblokowuje karty Korelacje i Zdrowie na ekranie Analiza (w tym ręczne wpisywanie i import danych zdrowotnych z pliku), automatyczną synchronizację z Health Connect, dzienne zalecenia zdrowotne oraz eksport do PDF na ekranie Raporty.</p>
+  <h3>Status Premium</h3>
+  <p>Dopóki Premium nie jest aktywne, u góry Ustawień znajduje się karta <strong>Status Premium</strong>. <strong>Kup Premium</strong> otwiera okno zakupu. <strong>Odśwież status</strong> ponownie sprawdza istniejący zakup, czego potrzebujesz po ponownej instalacji lub zmianie telefonu. Jeśli sprawdzenie się nie powiodło, karta wyjaśnia dlaczego: brak połączenia z Google Play lub serwerem weryfikacji, płatność wciąż oczekująca, zakup dokonany na innym koncie Google i tak dalej. Gdy Premium jest aktywne, karta znika. Co odblokowuje Premium, opisuje sekcja <a href="#premium">Premium</a>.</p>
 
-  <h3>Synchronizacja i powiadomienia</h3>
-  <p><strong>Automatyczna synchronizacja z Health Connect.</strong> Gdy jest włączona, Heda raz dziennie pobiera w tle najnowsze dane zdrowotne z Health Connect, nawet przy zamkniętej aplikacji. Jest <strong>domyślnie wyłączona</strong> i <strong>wymaga Premium</strong> — dotknięcie jej bez Premium otwiera okno zakupu. Wymaga też przyznanych uprawnień Health Connect.</p>
-  <p><strong>Dzienne zalecenia zdrowotne.</strong> Gdy są włączone, Heda wysyła codzienne powiadomienie, jeśli wykryje korelację o wysokim priorytecie. Dotknięcie powiadomienia otwiera ekran Analiza na karcie Korelacje. Są <strong>domyślnie wyłączone</strong>, <strong>wymagają Premium</strong> i potrzebują uprawnienia do powiadomień w urządzeniu.</p>
+  <h3>Moje dane</h3>
+  <p><strong>Kopia zapasowa i przywracanie</strong> jest bezpłatna i nie wymaga Premium. <strong>Utwórz kopię zapasową</strong> zapisuje jeden zaszyfrowany plik, który możesz przechowywać gdziekolwiek. To Ty wybierasz hasło, które go chroni. Musi mieć co najmniej 10 znaków, w tym wielką literę, małą literę i cyfrę, i może zawierać wyłącznie znaki bez znaków diakrytycznych (ą, ę i ł nie można użyć). <strong>Jeśli zgubisz hasło, pliku nie da się otworzyć. Nie ma możliwości odzyskania.</strong></p>
+  <p><strong>Przywróć z kopii zapasowej</strong> scala plik z tym, co już jest w telefonie, zamiast to usuwać. Jeśli pewne zapisy istnieją po obu stronach z inną treścią, Heda pyta raz, czy zachować to, co jest w telefonie, czy zastąpić kopią zapasową, a następnie podaje, ile wpisów, dni danych zdrowotnych i sesji aktywności dodano, zastąpiono i pominięto. Ustawienia aplikacji, takie jak motyw i język, nie wchodzą w skład kopii zapasowej. Ustaw je ponownie na nowym urządzeniu.</p>
+  <p><strong>Eksport i raporty</strong> otwiera raporty oraz eksport do CSV i PDF. Zobacz <a href="#reports">Eksport i raporty</a>.</p>
+  <p><strong>Prywatność i dane</strong> otwiera ekran, na którym zarządzasz kontem, sprawdzasz, co jest przechowywane, i usuwasz dane. Zobacz <a href="#privacy">Prywatność i dane</a>.</p>
 
-  <h3>Zaawansowane</h3>
-  <p>Rozwiń sekcję Zaawansowane, aby precyzyjnie dostroić progi używane przez silnik korelacji. Wartości domyślne odpowiadają uznanym wytycznym klinicznym profilaktyki migreny:</p>
+  <h3>Bezpieczeństwo</h3>
+  <p><strong>Zamek biometryczny</strong> wymaga odcisku palca, rozpoznawania twarzy lub kodu PIN urządzenia, aby otworzyć Hedę. Aplikacja blokuje się ponownie, gdy pozostaje w tle dłużej niż 30 sekund. Przełącznik wymaga blokady ekranu skonfigurowanej w ustawieniach urządzenia.</p>
+  <p><strong>Zezwalaj na zrzuty ekranu</strong> jest domyślnie wyłączone, więc ekranów Hedy nie można przechwycić ani nagrać, a podgląd aplikacji jest ukryty w widoku ostatnich aplikacji. Włącz tę opcję, jeśli potrzebujesz robić zrzuty ekranu. Pamiętaj, że mogą one pokazywać Twoje dane zdrowotne.</p>
+
+  <h3>Pomiar i urządzenia</h3>
+  <p><strong>Dane zdrowotne</strong> (Premium) otwiera ustawienia ankiet, profilu i poziomu odniesienia opisane w sekcji <a href="#health-tab">Zdrowie</a>.</p>
+  <p><strong>Health Connect</strong> (Premium) otwiera stronę, na której łączysz Health Connect, odświeżasz dane i je czyścisz. Zobacz <a href="#health-connect">Health Connect</a>.</p>
+  <p><strong>Automatyczna synchronizacja Health Connect</strong> (Premium) pobiera w tle najnowsze dane zdrowotne o wybranych przez Ciebie godzinach czasu lokalnego, nawet gdy aplikacja jest zamknięta. Jest domyślnie włączona. Jeśli ją wyłączysz, pozostanie wyłączona. Godziny są widoczne jako etykiety pod przełącznikiem, domyślnie 10:00, 14:00, 18:00 i 22:00. Dotknij etykiety, aby zmienić godzinę, dotknij jej X, aby ją usunąć, albo dotknij <strong>Dodaj godzinę</strong>, aby dodać kolejną (maksymalnie 6 godzin). Usunięcie ostatniej godziny wyłącza synchronizację. Android może przesunąć uruchomienie o kilka minut. Synchronizacja wymaga też uprawnień Health Connect.</p>
+
+  <h3>Aplikacja</h3>
+  <p><strong>Temat.</strong> Wybierz wygląd aplikacji:</p>
+  <ul>
+    <li><strong>Światło</strong>: ciepły, papierowy tryb jasny.</li>
+    <li><strong>Ciemny</strong>: głęboki leśny tryb ciemny.</li>
+    <li><strong>System</strong>: automatycznie podąża za ustawieniem trybu jasnego lub ciemnego w urządzeniu.</li>
+  </ul>
+  <p><strong>Język.</strong> Wybierz <strong>System</strong>, aby podążać za językiem urządzenia, albo jeden z 12 języków: English, Suomi, Svenska, Norsk (bokmål), Dansk, Deutsch, Nederlands, Français, Español, Italiano, Português i Polski.</p>
+  <p><strong>Obserwacje do przejrzenia</strong> (Premium) wysyła opcjonalne powiadomienie, gdy są możliwe do oceny obserwacje do obejrzenia. Jest domyślnie wyłączone i wymaga uprawnienia do powiadomień w urządzeniu.</p>
+  <p><strong>Widoczne sekcje</strong> pozwala ukryć w nawigacji Zdrowie, Aktywność, Statystykę i Obserwacje. Ukrycie sekcji zmienia tylko to, co jest widoczne. Nic nie jest usuwane, a synchronizacja w tle i powiadomienia działają dalej.</p>
+
+  <h3>Wsparcie</h3>
+  <p><strong>Pomoc i wsparcie</strong> zawiera:</p>
+  <ul>
+    <li><strong>Podręcznik użytkownika</strong>: otwiera ten podręcznik online.</li>
+    <li><strong>Zgłoś błąd</strong>: otwiera formularz zgłoszenia błędu.</li>
+    <li><strong>Raporty błędów</strong>: opcjonalnie udostępnia anonimowe raporty o awariach (GlitchTip), aby można było naprawiać błędy. <strong>Dane zdrowotne nigdy nie są dołączane</strong>, a statystyki użycia nie są zbierane. Możesz to zmienić w dowolnym momencie.</li>
+    <li><strong>Prawa autorskie</strong>: informacje o twórcach aplikacji, jej modelu 3D i typografii.</li>
+  </ul>
+  <p><strong>Zaawansowane</strong> zawiera regulowane progi używane przez <a href="#correlations">Obserwacje</a>. To progi obserwacji w aplikacji, a nie zalecenia zdrowotne:</p>
   <table class="grid">
     <thead><tr><th>Ustawienie</th><th>Domyślnie</th><th>Opis</th></tr></thead>
     <tbody>
-      <tr><td><strong>Minimalny sen</strong></td><td>7 godz. 0 min</td><td>Sen krótszy niż ten czas jest oznaczany jako możliwy czynnik wyzwalający.</td></tr>
-      <tr><td><strong>Maksymalna zmienność snu</strong></td><td>60 min</td><td>Odchylenie standardowe pór snu powyżej tej wartości uruchamia wzorzec nieregularnego snu.</td></tr>
-      <tr><td><strong>Minimalna liczba kroków</strong></td><td>3 000</td><td>Liczba kroków poniżej tej wartości jest oznaczana jako niska aktywność.</td></tr>
-      <tr><td><strong>Minimalne HRV</strong></td><td>30 ms</td><td>HRV poniżej tego bezwzględnego progu jest oznaczane.</td></tr>
-      <tr><td><strong>Ułamek linii bazowej HRV</strong></td><td>0,80</td><td>HRV poniżej tego ułamka Twojej 14-dniowej linii bazowej również jest oznaczane.</td></tr>
+      <tr><td><strong>Czas snu</strong></td><td>7 godz. 0 min</td><td>Sen krótszy niż ten czas spełnia próg Czas snu. Zakres 3–10 godz.</td></tr>
+      <tr><td><strong>Pora zasypiania</strong></td><td>120 min</td><td>Wahania pory zaśnięcia powyżej tej wartości spełniają próg Pora zasypiania. Zakres 30–240 min.</td></tr>
+      <tr><td><strong>Liczba kroków</strong></td><td>3 000</td><td>Liczba kroków poniżej tej wartości spełnia próg Liczba kroków. Zakres 500–10 000.</td></tr>
+      <tr><td><strong>Pomiar HRV</strong></td><td>30 ms</td><td>Stała wartość odniesienia pokazywana obok pomiarów. Nie decyduje o tym, czy próg HRV jest spełniony. Zakres 10–60 ms.</td></tr>
+      <tr><td><strong>Współczynnik porównania HRV</strong></td><td>0,80</td><td>HRV poniżej tego ułamka Twojego poziomu porównawczego spełnia próg HRV. Zakres 0,50–1,00.</td></tr>
     </tbody>
   </table>
-  <p>Dotknij <strong>Przywróć domyślne</strong>, aby przywrócić wszystkim progom pierwotne wartości.</p>
+  <p>Dotknij <strong>Przywróć ustawienia domyślne</strong>, aby przywrócić wszystkim progom pierwotne wartości.</p>
 
-  <h3>Bezpieczeństwo</h3>
-  <p>Sekcja Bezpieczeństwo zawiera przełącznik <strong>Zamek biometryczny</strong> — wymagaj odcisku palca, rozpoznawania twarzy lub kodu PIN, aby otworzyć Hedę. Przełącznik pozostaje niedostępny, dopóki nie skonfigurujesz blokady ekranu w ustawieniach urządzenia.</p>
+  <h3>Wersja i nota prawna</h3>
+  <p>U dołu ekranu widać zainstalowaną wersję aplikacji oraz link <strong>Nota prawna (Impressum)</strong> z danymi dostawcy, EXSports Oy.</p>
 
-  <h3>Kopia zapasowa</h3>
-  <p>Sekcja Kopia zapasowa ma jeden wiersz, <strong>Kopia zapasowa i przywracanie</strong>, i jest bezpłatna — Premium nie jest potrzebne. <strong>Utwórz kopię zapasową</strong> zapisuje pojedynczy zaszyfrowany plik, który możesz przechować gdziekolwiek; to Ty wybierasz hasło, które go chroni, a musi ono mieć co najmniej 10 znaków, w tym wielką literę, małą literę i cyfrę, i może zawierać wyłącznie znaki bez znaków diakrytycznych (znaki takie jak ą, ę czy ł nie mogą być użyte). <strong>Jeśli zgubisz hasło, pliku nie da się otworzyć — nie ma możliwości odzyskania.</strong></p>
-  <p><strong>Przywróć z kopii zapasowej</strong> scala plik z tym, co już jest w telefonie, zamiast to usuwać. Jeśli pewne wpisy istnieją po obu stronach z inną treścią, Heda pyta raz, czy zachować to, co w telefonie, czy zastąpić kopią zapasową, a następnie podaje, ile wpisów i dni danych zdrowotnych dodano, zastąpiono i pominięto. Ustawienia aplikacji, takie jak motyw i język, nie wchodzą w skład kopii zapasowej — ustaw je ponownie na nowym urządzeniu.</p>
-
-  <h3>Wygląd</h3>
-  <p><strong>Motyw.</strong> Wybierz wygląd aplikacji:</p>
+  <h2 id="reports">Eksport i raporty</h2>
+  <p>Otwórz <strong>Ustawienia → Eksport i raporty</strong>, aby przeglądać uporządkowane podsumowania danych i eksportować je, na przykład dla pracownika ochrony zdrowia.</p>
+  <h3>Raport miesięczny</h3>
+  <p>Raport miesięczny pokazuje widok kalendarza dla każdego wybranego miesiąca, w którym każdy dzień jest oznaczony kolorem według statusu:</p>
   <ul>
-    <li><strong>Jasny</strong> — ciepły, papierowy tryb jasny.</li>
-    <li><strong>Ciemny</strong> — głęboki leśny tryb ciemny (domyślny).</li>
-    <li><strong>Systemowy</strong> — automatycznie podąża za ustawieniem jasny/ciemny w urządzeniu.</li>
+    <li><strong>Brak wydarzeń</strong>: nie zapisano napadu</li>
+    <li><strong>Ból głowy</strong>: co najmniej jeden epizod bólu głowy</li>
+    <li><strong>Migrena</strong>: co najmniej jeden epizod migreny</li>
   </ul>
-  <p><strong>Język.</strong> Wybierz spośród ponad 30 języków pogrupowanych według regionów (nordyckie, germańskie, romańskie, słowiańskie, bałtyckie i pozostałe). Wybrany język obowiązuje we wszystkich tekstach aplikacji. Wybierz <strong>Systemowy</strong>, aby podążać za ustawieniem języka urządzenia.</p>
-
-  <h3>Diagnostyka</h3>
-  <p><strong>Raporty błędów</strong> opcjonalnie udostępniają anonimowe raporty o awariach (GlitchTip), aby można było naprawiać błędy. <strong>Dane zdrowotne nigdy nie są dołączane</strong>, a statystyki użycia nie są zbierane. Możesz to zmienić w dowolnym momencie; aplikacja ponownie uruchamia wtedy moduł raportowania.</p>
-
-  <h3>Pomoc i informacje prawne</h3>
+  <p>Wykres kołowy pokazuje udział dni w każdej kategorii. Wybierz jeden lub więcej miesięcy za pomocą etykiet miesięcy. Dotknij <strong>Zaznacz wszystko</strong> lub <strong>Jasne</strong>, aby szybko zaznaczyć lub odznaczyć wszystkie miesiące.</p>
+  <h3>Codzienny raport</h3>
+  <p>Codzienny raport skupia się na pojedynczych epizodach w wybranym okresie. Wybierz 7 dni, 30 dni, 90 dni lub Cały czas. Wiersz podsumowania u góry pokazuje łączną liczbę epizodów, średnią intensywność i zakres dat. Poniżej każdy epizod jest wymieniony z typem, godziną i intensywnością.</p>
+  <h3>Eksport danych</h3>
   <ul>
-    <li><strong>Podręcznik użytkownika</strong> — otwiera ten podręcznik online.</li>
-    <li><strong>Zastrzeżenie</strong> — zastrzeżenie medyczne i dotyczące odpowiedzialności.</li>
-    <li><strong>Impressum</strong> — dane dostawcy EXSports Oy.</li>
-    <li><strong>Prywatność i dane</strong> — otwiera ekran Prywatność i dane, gdzie zarządzasz kontem, sprawdzasz, co jest przechowywane, korzystasz z praw RODO i usuwasz dane. Zobacz <a href="#privacy">Prywatność i dane</a>.</li>
-    <li><strong>Zgłoś błąd</strong> — otwiera formularz zgłoszenia błędu.</li>
+    <li><strong>Eksportuj jako plik PDF</strong>: tworzy sformatowany dokument PDF z podsumowaniem i tabelą epizodów, nadający się do wydruku lub wysłania lekarzowi. <strong>Wymaga Premium</strong>. Bez niego dotknięcie przycisku otwiera okno zakupu.</li>
+    <li><strong>Eksportuj jako CSV</strong>: zapisuje plik z wartościami rozdzielonymi przecinkami, zawierający wszystkie epizody z bieżącego okresu. Kolumny: Data, Czas, Typ, Intensywność, Aura, Lek ratunkowy, Wyzwalacze, Notatki.</li>
+    <li><strong>Eksportuj dane HC jako CSV</strong>: zapisuje dzienne wartości zsynchronizowane z Health Connect dla tego samego okresu. Ten plik ma cztery kolumny: data, sen w godzinach, HRV w milisekundach i kroki.</li>
   </ul>
-
-  <h3>Informacje</h3>
-  <p>U dołu ekranu widnieje zainstalowana wersja aplikacji oraz rozwijany blok <strong>Prawa autorskie</strong>, wymieniający twórców aplikacji, jej modelu 3D i typografii.</p>
+  <div class="callout"><p><strong>Lokalizacja pliku.</strong> Systemowy selektor plików Androida pozwala wybrać, gdzie zostanie zapisany wyeksportowany plik. Żadne pliki nie są przesyłane na serwer.</p></div>
 
   <h2 id="privacy">Prywatność i dane</h2>
-  <p>Otwórz <strong>Ustawienia → Prywatność i dane</strong>, aby zarządzać wszystkimi danymi i ustawieniami konta.</p>
+  <p>Otwórz <strong>Ustawienia → Prywatność i dane</strong>, aby zarządzać kontem i danymi.</p>
   <h3>Twoje konto</h3>
-  <p>U góry ekranu widoczne jest konto Google, na które jesteś zalogowany. Dotknij <strong>Wyloguj się</strong>, aby wyjść z aplikacji. Twoje dane pozostają na urządzeniu; możesz zalogować się ponownie w każdej chwili.</p>
+  <p>U góry ekranu widać aktualnie zalogowane konto Google. Dotknij <strong>Wyloguj się</strong>, aby wylogować się z aplikacji. Twoje dane pozostają na urządzeniu i w każdej chwili możesz zalogować się ponownie.</p>
   <h3>Jakie dane są przechowywane</h3>
-  <p>Wszystkie dane są przechowywane lokalnie na Twoim urządzeniu w dwóch zaszyfrowanych bazach danych:</p>
+  <p>Wszystkie dane zdrowotne są przechowywane lokalnie na Twoim urządzeniu i zaszyfrowane:</p>
   <table class="grid">
     <thead><tr><th>Typ danych</th><th>Zawartość</th><th>Szyfrowanie</th></tr></thead>
     <tbody>
-      <tr><td><strong>Epizody bólu głowy</strong></td><td>Znaczniki czasu, obszary bólu, natężenie, aura, lek doraźny, czynniki wyzwalające, notatki</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Pamięć podręczna Health Connect</strong></td><td>Sen, fazy snu, HRV, tętno, kroki i aktywność zsynchronizowane z Health Connect</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Ręczne wpisy zdrowotne</strong></td><td>Tętno spoczynkowe, HRV, długość snu, kroki i aktywność wpisane ręcznie lub zaimportowane z pliku</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Zdarzenia związane z bólem głowy</strong></td><td>Znaczniki czasu, obszary bólu, intensywność, aura, lek doraźny, czynniki wyzwalające, notatki</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Dane Health Connect</strong></td><td>Sen, fazy snu, HRV, tętno, kroki i aktywność odczytane z Health Connect oraz obliczone z nich wartości nocne</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Ręczne wpisy zdrowotne</strong></td><td>Tętno spoczynkowe, HRV, czas snu, kroki i aktywność wpisane ręcznie lub zaimportowane z pliku</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Ankiety i sesje aktywności</strong></td><td>Twoje odpowiedzi z porannych i wieczornych ankiet, profil zdrowotny, zapisane sesje aktywności oraz odczyty ciśnienia atmosferycznego z barometru telefonu</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Token uwierzytelniający</strong></td><td>Identyfikator użytkownika Supabase, e-mail, znacznik czasu logowania, powiązanie konta</td><td>AES-256-GCM (Tink)</td></tr>
-      <tr><td><strong>Ustawienia aplikacji</strong></td><td>Wyłącznie motyw i język — żadnych danych zdrowotnych</td><td>Niezaszyfrowane</td></tr>
+      <tr><td><strong>Ustawienia aplikacji</strong></td><td>Motyw, język i inne preferencje. Żadnych danych zdrowotnych.</td><td>Niezaszyfrowane</td></tr>
     </tbody>
   </table>
   <p>Klucze szyfrujące są przechowywane w Android Keystore, wspierane sprzętowo tam, gdzie to możliwe, i nigdy nie opuszczają urządzenia.</p>
-  <h3>Twoje prawa wynikające z RODO</h3>
+  <div class="callout"><p><strong>Jeśli nie można otworzyć danych lokalnych.</strong> Po przywróceniu urządzenia klucz szyfrowania mógł się zmienić i wtedy Heda pokazuje ekran <strong>Nie można otworzyć danych lokalnych</strong>. <strong>Zresetuj dane lokalne</strong> usuwa nieczytelne dane. Twoje konto i ustawienia zostają, a potem możesz przywrócić plik kopii zapasowej w Ustawieniach.</p></div>
+  <h3>Twoje prawa RODO</h3>
   <p>Heda spełnia wymogi art. 9 unijnego RODO (szczególne kategorie danych osobowych). Twoje prawa:</p>
   <ul>
-    <li><strong>Prawo dostępu (art. 15)</strong> — wszystkie Twoje dane są widoczne w Kalendarzu i Statystyce.</li>
-    <li><strong>Prawo do sprostowania (art. 16)</strong> — edytuj dowolny epizod, dotykając go w kalendarzu.</li>
-    <li><strong>Prawo do usunięcia (art. 17)</strong> — usuń wszystkie dane w strefie zagrożenia (patrz niżej).</li>
-    <li><strong>Prawo do ograniczenia (art. 18)</strong> — wyloguj się, aby zatrzymać wszelkie przetwarzanie.</li>
-    <li><strong>Prawo do przenoszenia danych (art. 20)</strong> — utwórz zaszyfrowaną kopię zapasową w <strong>Ustawienia → Kopia zapasowa</strong> lub wyeksportuj wszystkie epizody do CSV z ekranu Raporty.</li>
-    <li><strong>Prawo do sprzeciwu (art. 21)</strong> — wyloguj się; przetwarzanie ustaje natychmiast.</li>
+    <li><strong>Prawo dostępu (art. 15)</strong>: wszystkie Twoje dane są widoczne w aplikacji.</li>
+    <li><strong>Prawo do sprostowania (art. 16)</strong>: edytuj dowolny epizod, dotykając go w Kalendarzu.</li>
+    <li><strong>Prawo do usunięcia danych (art. 17)</strong>: usuń wszystkie dane w Strefie niebezpieczeństwa (patrz niżej).</li>
+    <li><strong>Prawo do ograniczenia (art. 18)</strong>: wyloguj się, aby zatrzymać przetwarzanie, albo usuń dane lokalne, zachowując konto.</li>
+    <li><strong>Prawo do przenoszenia danych (art. 20)</strong>: utwórz zaszyfrowaną kopię zapasową w <strong>Ustawienia → Kopia zapasowa i przywracanie</strong> albo wyeksportuj epizody do CSV w <strong>Eksport i raporty</strong>.</li>
+    <li><strong>Prawo do sprzeciwu (art. 21)</strong>: wyloguj się, a przetwarzanie natychmiast ustanie.</li>
   </ul>
-  <h3>Strefa zagrożenia</h3>
-  <p><strong>Te działania są nieodwracalne i nie można ich cofnąć.</strong></p>
+  <h3>Strefa niebezpieczeństwa</h3>
+  <p><strong>Te działania są trwałe i nie można ich cofnąć.</strong></p>
   <ul>
-    <li><strong>Usuń dane lokalne (zachowaj konto)</strong> — trwale usuwa z tego urządzenia wszystkie zapisy bólu głowy, dane zdrowotne, ustawienia i klucze szyfrujące. Powiązanie z kontem Google zostaje zachowane, więc możesz zalogować się ponownie na dowolnym urządzeniu.</li>
-    <li><strong>Usuń konto i wszystkie dane</strong> — trwale usuwa wszystko powyższe oraz Twoje konto Supabase. Odzyskanie nie jest możliwe. Wymagane jest dwustopniowe potwierdzenie.</li>
+    <li><strong>Usuń dane lokalne (zachowaj konto)</strong>: trwale usuwa z tego urządzenia wszystkie zapisy bólu głowy, dane zdrowotne, ustawienia i klucze szyfrujące. Powiązanie z kontem Google zostaje zachowane.</li>
+    <li><strong>Usuń konto i wszystkie dane</strong>: trwale usuwa wszystko powyższe oraz Twoje konto Heda. Odzyskanie nie jest możliwe. Wymagane jest dwustopniowe potwierdzenie. Zakup Premium pozostaje w Google Play i można go później przywrócić na tym samym koncie Google.</li>
   </ul>
 
   <h2 id="health-connect">Health Connect</h2>
-  <p>Health Connect to ujednolicona platforma danych zdrowotnych Google dla Androida. Heda odczytuje z niej pięć rodzajów danych zdrowotnych, zasilających karty Korelacje i Zdrowie na ekranie Analiza. Jeśli nie masz połączonego urządzenia ani aplikacji, możesz wpisać te same pięć wskaźników ręcznie lub zaimportować je z pliku — zobacz <a href="#health-tab">Zdrowie</a>.</p>
+  <p>Health Connect to ujednolicona platforma danych zdrowotnych Google dla Androida. Heda odczytuje z niej pięć rodzajów danych zdrowotnych na potrzeby widoków Zdrowie, Aktywność i Obserwacje. Jeśli nie masz połączonego urządzenia ani aplikacji, możesz zamiast tego wpisać wartości ręcznie lub zaimportować je z pliku. Zobacz <a href="#manual-values">Wprowadzanie ręczne i import CSV</a>.</p>
   <div class="metric-grid">
-    <div class="metric"><b>Sesje snu</b><span>Nocna długość snu i fazy (REM, głęboki, lekki oraz czas czuwania) z urządzenia ubieralnego lub aplikacji do snu.</span></div>
-    <div class="metric"><b>Zmienność rytmu serca (HRV)</b><span>Dzienne pomiary RMSSD wskazujące stan regeneracji i równowagę autonomicznego układu nerwowego.</span></div>
-    <div class="metric"><b>Tętno</b><span>Ciągłe pomiary tętna, na podstawie których obliczane są średnia dobowa i tętno spoczynkowe.</span></div>
-    <div class="metric"><b>Liczba kroków</b><span>Dzienna liczba kroków z telefonu lub urządzenia ubieralnego.</span></div>
-    <div class="metric"><b>Sesje aktywności</b><span>Czas trwania sesji aktywności, używany do obliczenia dziennego poziomu aktywności.</span></div>
+    <div class="metric"><b>Sesje snu</b><span>Nocny czas snu i fazy snu (REM, głęboki, lekki oraz czas czuwania) z urządzenia ubieralnego lub aplikacji do śledzenia snu.</span></div>
+    <div class="metric"><b>Zmienność rytmu serca (HRV)</b><span>Pomiary RMSSD zapisane przez urządzenie ubieralne.</span></div>
+    <div class="metric"><b>Tętno</b><span>Próbki tętna, używane do tętna nocnego i wykresu aktywności.</span></div>
+    <div class="metric"><b>Liczba kroków</b><span>Kroki z telefonu lub urządzenia ubieralnego.</span></div>
+    <div class="metric"><b>Sesje aktywności</b><span>Sesje aktywności zapisane przez inne aplikacje.</span></div>
   </div>
-  <div class="callout"><p><strong>Tylko odczyt.</strong> Heda wyłącznie odczytuje dane z Health Connect — nigdy tam nie zapisuje. Żądane są tylko te typy rekordów, które są potrzebne do analizy korelacji.</p></div>
+  <div class="callout"><p><strong>Tylko odczyt.</strong> Heda wyłącznie odczytuje dane z Health Connect i nigdy niczego tam nie zapisuje. Żądane są tylko wymienione wyżej typy rekordów.</p></div>
   <h3>Konfiguracja Health Connect</h3>
   <ul>
-    <li>Otwórz kartę <strong>Zdrowie</strong> na ekranie Analiza w Hedzie. Bez Premium karta pokazuje zamiast tego ekran <strong>Odblokuj Health Connect</strong> — Heda nie prosi o uprawnienia Health Connect, dopóki Premium nie jest aktywne.</li>
-    <li>Jeśli aplikacja Health Connect nie jest zainstalowana, dotknij <strong>Zainstaluj Health Connect</strong>, aby pobrać ją z Google Play. (Android 9 i nowsze. W Androidzie 14+ Health Connect jest wbudowany.)</li>
+    <li>Otwórz w Hedzie <strong>Ustawienia → Pomiar i urządzenia → Health Connect</strong>. To wymaga Premium. Heda nie prosi o uprawnienia Health Connect, dopóki Premium nie jest aktywne.</li>
+    <li>Jeśli aplikacja Health Connect nie jest zainstalowana, dotknij <strong>Zainstaluj Health Connect</strong>, aby pobrać ją z Google Play. W Androidzie 14 i nowszych Health Connect jest wbudowany.</li>
     <li>Dotknij <strong>Połącz Health Connect</strong>.</li>
-    <li>Na ekranie uprawnień Health Connect przyznaj Hedzie dostęp do <strong>Snu</strong>, <strong>Zmienności rytmu serca</strong>, <strong>Tętna</strong>, <strong>Kroków</strong> i <strong>Aktywności</strong>.</li>
-    <li>Wróć do Hedy. Zostanie pobranych i wyświetlonych ostatnie 30 dni. Nadal możesz ręcznie dodawać lub poprawiać pojedyncze dni — zobacz <a href="#health-tab">Zdrowie</a>.</li>
+    <li>Na ekranie uprawnień Health Connect przyznaj Hedzie dostęp do danych <strong>Sen</strong>, <strong>Zmienność rytmu serca</strong>, <strong>Tętno</strong>, <strong>Kroki</strong> i <strong>Aktywność</strong>.</li>
+    <li>Wróć do Hedy. Zostanie pobranych ostatnie 30 dni. Twoje noce pojawią się wtedy w sekcji Zdrowie.</li>
   </ul>
-  <h3>Synchronizacja w tle</h3>
-  <p>Domyślnie dane zdrowotne są pobierane tylko wtedy, gdy otworzysz kartę Zdrowie lub dotkniesz <strong>Odśwież</strong>. Włącz <strong>Automatyczną synchronizację z Health Connect</strong> w Ustawieniach, aby pobierać je raz dziennie w tle.</p>
-  <h3>Cofanie dostępu</h3>
-  <p>Uprawnienia Hedy do Health Connect możesz cofnąć w dowolnym momencie w aplikacji Health Connect (<strong>Zarządzaj aplikacjami i urządzeniami → Heda → Uprawnienia</strong>) lub z karty <strong>Zdrowie</strong> w Hedzie. Dane wcześniej zapisane w pamięci podręcznej pozostają na urządzeniu, dopóki nie usuniesz ich przez <strong>Prywatność i dane → Usuń dane lokalne</strong>. Cofnięcie dostępu nie wpływa na wartości wpisane ręcznie ani zaimportowane z pliku.</p>
-  <div class="callout"><p><strong>Dane zostają na urządzeniu.</strong> Dane z Health Connect są buforowane w zaszyfrowanej bazie danych na urządzeniu i nigdy nie są wysyłane na żaden serwer.</p></div>
+  <p>Jeśli przyznasz tylko część uprawnień albo później cofniesz któreś z nich, Heda działa dalej na danych, które może odczytać. Wartości już zapisane zostają zachowane.</p>
+  <h3>Synchronizacja</h3>
+  <p>Dotknij <strong>Odśwież</strong> na stronie Health Connect, aby na żądanie pobrać ostatnie 30 dni. Dni już zsynchronizowane pozostają na urządzeniu, więc historia stale rośnie. <strong>Automatyczna synchronizacja Health Connect</strong> w <strong>Ustawienia → Pomiar i urządzenia</strong> dodatkowo pobiera w tle kilka ostatnich dni o wybranych przez Ciebie godzinach, domyślnie o 10:00, 14:00, 18:00 i 22:00.</p>
+  <h3>Czyszczenie danych i cofanie dostępu</h3>
+  <p><strong>Wyczyść dane lokalne</strong> na stronie Health Connect usuwa z tego urządzenia pomiary, które Heda zapisała z Health Connect. Health Connect zachowuje własne kopie, a wartości wpisane ręcznie lub zaimportowane pozostają nienaruszone.</p>
+  <p>Uprawnienia Hedy do Health Connect możesz cofnąć w dowolnym momencie w aplikacji Health Connect (<strong>Zarządzaj aplikacjami i urządzeniami → Heda → Uprawnienia</strong>). Dane już zapisane pozostają na urządzeniu, dopóki ich nie wyczyścisz.</p>
+  <div class="callout"><p><strong>Dane zostają na urządzeniu.</strong> Dane z Health Connect są przechowywane w zaszyfrowanej bazie danych na urządzeniu i nigdy nie są wysyłane na żaden serwer.</p></div>
+
+  <h2 id="premium">Premium</h2>
+  <p>Premium to <strong>zakup jednorazowy, nie subskrypcja</strong>. Sam dziennik jest bezpłatny: kalendarz, zapisywanie epizodów, statystyki, raporty, eksport do CSV i kopie zapasowe nie wymagają Premium. Premium odblokowuje:</p>
+  <ul>
+    <li>sekcję <strong>Zdrowie</strong>, w tym Health Connect, ręczne wprowadzanie i import CSV danych zdrowotnych oraz ankiety</li>
+    <li>kartę <strong>Obserwacje</strong> i jej powiadomienia</li>
+    <li>sekcję <strong>Aktywność</strong></li>
+    <li>przegląd dnia w kalendarzu (ostatnia noc, ankiety i sesje aktywności)</li>
+    <li>automatyczną synchronizację Health Connect</li>
+    <li><strong>eksport do PDF</strong></li>
+  </ul>
+  <p>Premium kupisz z dowolnego zablokowanego ekranu albo z karty Status Premium w Ustawieniach. Zakup należy do konta Google Play, na którym został dokonany. Po ponownej instalacji lub zmianie telefonu zaloguj się na to samo konto Google i dotknij <strong>Odśwież status</strong> w Ustawieniach.</p>
 
   <hr>
-  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Ta dokumentacja jest aktualizowana wraz z rozwojem aplikacji. Ostatnia aktualizacja: sierpień 2026.</p>
+  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Ta dokumentacja jest aktualizowana wraz z rozwojem aplikacji. Ostatnia aktualizacja: grudzień 2026.</p>
 
   <div class="doc-cta">
     <h3>Pytania o Hedę?</h3>
