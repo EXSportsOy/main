@@ -56,8 +56,8 @@
     <a class="backlink" href="/heda/sv/index.html"><span>←</span> Heda</a>
     <p class="eyebrow">Heda · Handbok</p>
     <h1>Så använder du Heda</h1>
-    <div class="meta"><span>Svenska</span><span>Senast reviderad <b>augusti 2026</b></span></div>
-    <p class="lead" style="margin-top:20px;">En stillsam dagbok för huvudvärk och migrän. Registrera dina attacker, symtom och anteckningar — allt lagras privat på din enhet.</p>
+    <div class="meta"><span>Svenska</span><span>Senast reviderad <b>december 2026</b></span></div>
+    <p class="lead" style="margin-top:20px;">En stillsam dagbok för huvudvärk och migrän. Registrera dina anfall, symtom och anteckningar. Allt lagras privat på din enhet.</p>
   </div>
 </section>
 
@@ -70,322 +70,381 @@
       <li><a href="#getting-started"><span class="counter">02</span>Kom igång</a></li>
       <li><a href="#calendar"><span class="counter">03</span>Kalender</a></li>
       <li><a href="#logging"><span class="counter">04</span>Registrera en händelse</a></li>
-      <li><a href="#editing"><span class="counter">05</span>Redigera &amp; radera</a></li>
+      <li><a href="#editing"><span class="counter">05</span>Redigera och ta bort</a></li>
       <li><a href="#analysis"><span class="counter">06</span>Analys</a></li>
-      <li><a href="#reports"><span class="counter">07</span>Rapporter</a></li>
-      <li><a href="#settings"><span class="counter">08</span>Inställningar</a></li>
-      <li><a href="#privacy"><span class="counter">09</span>Integritet &amp; data</a></li>
-      <li><a href="#health-connect"><span class="counter">10</span>Health Connect</a></li>
+      <li><a href="#health-tab"><span class="counter">07</span>Hälsa</a></li>
+      <li><a href="#exercise"><span class="counter">08</span>Träning</a></li>
+      <li><a href="#settings"><span class="counter">09</span>Inställningar</a></li>
+      <li><a href="#reports"><span class="counter">10</span>Export och rapporter</a></li>
+      <li><a href="#privacy"><span class="counter">11</span>Integritet och data</a></li>
+      <li><a href="#health-connect"><span class="counter">12</span>Health Connect</a></li>
+      <li><a href="#premium"><span class="counter">13</span>Premium</a></li>
     </ol>
   </nav>
 
   <h2 id="overview">Översikt</h2>
   <p>Heda är en offline-först-dagbok för huvudvärk och migrän för Android. All hälsodata är krypterad och lagras endast på din enhet.</p>
-  <p>Appen har fyra huvudområden som du når från navigeringsfältet längst ned:</p>
+  <p>Appen har fem huvudområden i navigeringsfältet längst ned. Hälsa och Träning kräver Heda Premium. Sektioner du inte använder kan du dölja under <strong>Inställningar → Synliga sektioner</strong>.</p>
   <div class="areas">
     <div class="area"><h4>Kalender</h4><p>Bläddra bland och hantera dina huvudvärkshändelser efter datum. Lägg till nya händelser härifrån.</p></div>
-    <div class="area"><h4>Analys</h4><p>Statistik och trenddiagram för alla användare. Korrelationer och Hälsa (premium) hittar mönster och rymmer dina hälsodata.</p></div>
-    <div class="area"><h4>Rapporter</h4><p>Månads- och dagssammanfattningar med diagram. Exportera dina data som CSV eller PDF.</p></div>
-    <div class="area"><h4>Inställningar</h4><p>Premiumstatus, synk och aviseringar, säkerhet, säkerhetskopiering, tema, språk, integritet och avancerade alternativ.</p></div>
+    <div class="area"><h4>Analys</h4><p>Statistik för alla användare. Observationer (Premium) ställer dina mätningar bredvid dina registrerade anfall.</p></div>
+    <div class="area"><h4>Hälsa (Premium)</h4><p>Senaste natten, morgon- och kvällsregistrering, trender och en lista över dina nätter.</p></div>
+    <div class="area"><h4>Träning (Premium)</h4><p>En träningstimer, registrerade träningspass och ett diagram över dagens puls och steg.</p></div>
+    <div class="area"><h4>Inställningar</h4><p>Säkerhetskopiering, export och rapporter, integritet, säkerhet, Health Connect, tema, språk och synliga sektioner.</p></div>
   </div>
 
   <h2 id="getting-started">Kom igång</h2>
+  <h3>Villkor och samtycke</h3>
+  <p>Vid första starten ber Heda dig läsa och godkänna integritetspolicyn och den medicinska ansvarsfriskrivningen. Om du avböjer stängs appen. Om något av dokumenten ändras senare ber Heda dig godkänna den uppdaterade versionen.</p>
+  <p>Därefter frågar Heda om du vill dela anonyma kraschrapporter. Detta skickar ingen hälsodata. Du kan ändra ditt val senare under <strong>Inställningar → Hjälp och support</strong>.</p>
+  <ul>
+    <li><strong>Anonyma kraschrapporter</strong>: rapporterar automatiskt krascher så att fel kan åtgärdas snabbt (GlitchTip). Ingen användningsstatistik samlas in.</li>
+  </ul>
   <h3>Logga in</h3>
-  <p>Heda kräver ett Google-konto för att skydda dina data. Inloggningen skapar en krypterad, enhetsbunden nyckel kopplad till ditt konto — inga hälso- eller dagboksdata lagras i molnet.</p>
+  <p>Heda kräver ett Google-konto för att skydda dina data. Inloggningen skapar en krypterad, enhetsbunden nyckel kopplad till ditt konto. Inga hälso- eller dagboksdata lagras i molnet.</p>
   <ul>
     <li>Öppna Heda efter att du installerat appen från Google Play.</li>
     <li>Tryck på <strong>Logga in med Google</strong> och välj ditt Google-konto.</li>
-    <li>Ditt konto är nu bundet till den här installationen. Samma Google-konto måste användas om du installerar om appen.</li>
+    <li>Ditt konto är nu bundet till den här installationen. Om du senare loggar in med ett annat Google-konto ber Heda dig använda det ursprungliga kontot eller ta bort alla lokala data.</li>
   </ul>
   <div class="callout"><p><strong>Integritet först.</strong> Heda laddar inte upp någon hälsodata till externa servrar. Ditt Google-konto knyter krypteringsnycklarna till dig på den här enheten. Supabase behandlar Google-kontots e-postadress för inloggning och för att verifiera ditt engångsköp av Premium via Google Play, enligt integritetspolicyn.</p></div>
-  <h3>Samtycke vid första starten</h3>
-  <p>Vid första starten frågar Heda om du vill dela anonyma kraschrapporter. Detta skickar ingen hälsodata. Du kan ändra ditt val senare under <strong>Inställningar → Integritet och data</strong>.</p>
-  <ul>
-    <li><strong>Anonyma kraschrapporter</strong> — rapporterar automatiskt krascher så att fel kan åtgärdas snabbt (GlitchTip). Ingen användningsstatistik samlas in.</li>
-  </ul>
+  <h3>Appuppdateringar</h3>
+  <p>När Google Play har laddat ned en ny version i bakgrunden visar Heda meddelandet <strong>Uppdatering klar</strong>. Tryck på <strong>Starta om nu</strong> för att slutföra uppdateringen, eller på <strong>Senare</strong> för att få frågan igen nästa gång du startar appen.</p>
 
   <h2 id="calendar">Kalender</h2>
-  <p>Kalendern är din dagliga vy. Den visar den aktuella månaden med en blick, med färgade punkter som anger huvudvärkens intensitet varje dag.</p>
+  <p>Kalendern är din dagliga vy. Den visar den aktuella månaden med en blick, med punkter på de dagar som har registrerade anfall.</p>
   <h3>Månadsvy</h3>
-  <p>Månadsraden högst upp visar den aktuella månaden i ett ISO-veckorutnät (veckor löper måndag–söndag). Varje dag med minst en registrerad händelse visar en liten intensitetspunkt:</p>
+  <p>Månadsraden högst upp visar den aktuella månaden i ett veckorutnät. Varje dag som berörs av minst en registrerad händelse får en punkt, färgad efter dagens högsta intensitet:</p>
   <ul>
-    <li><strong>Blå</strong> — intensitet 1–3 (lindrig)</li>
-    <li><strong>Röd</strong> — intensitet 4–5 (svår)</li>
+    <li><strong>Accentfärg</strong>: intensitet 1–3. Punkten blir starkare ju högre intensiteten är.</li>
+    <li><strong>Röd</strong>: intensitet 4–5 (svår)</li>
   </ul>
-  <p>Använd knapparna <strong>‹</strong> och <strong>›</strong> för att bläddra mellan månader. Tryck på ett datum för att välja det och se dagens händelser nedanför. Dagens datum är markerat. Tryck på etiketten <strong>Idag</strong> eller dagens datum för att komma tillbaka till aktuell dag.</p>
+  <p>Ett anfall som fortsätter över midnatt markeras och listas på båda dagarna. Använd knapparna <strong>‹</strong> och <strong>›</strong> för att bläddra mellan månader. Tryck på ett datum för att välja det och se den dagen nedanför. Dagens datum är markerat.</p>
   <h3>Händelsekort</h3>
   <p>Händelser för valt datum visas som kort under månadsraden. Varje kort visar:</p>
   <ul>
     <li><strong>Huvudvärkstypen</strong> (Huvudvärk eller Migrän)</li>
-    <li><strong>Tidsintervallet</strong> — start- och sluttid samt längd</li>
-    <li>En <strong>intensitetsstapel</strong> (skala 1–5)</li>
-    <li>Markeringar för aura och anfallsmedicin, om de registrerats</li>
+    <li><strong>Start- och sluttiden</strong></li>
+    <li><strong>Intensiteten</strong> (1–5) som siffra och stapel</li>
+    <li>Markeringar för aura och anfallsmedicin samt dina anteckningar, om de registrerats</li>
   </ul>
   <p>Tryck på ett kort för att öppna det i <strong>redigeringsläge</strong> där alla fält kan ändras.</p>
-  <h3>Snabbregistrering</h3>
-  <p>För snabb registrering trycker du på <strong>Snabbregistrering</strong> längst ned i kalendern. Ett blad glider upp med de viktigaste fälten:</p>
+  <h3>Snabbregistrera</h3>
+  <p>För snabb registrering trycker du på <strong>Snabbregistrera</strong> längst ned i kalendern. Ett blad glider upp med de viktigaste fälten:</p>
   <ul>
-    <li><strong>Typ</strong> — Huvudvärk eller Migrän</li>
-    <li><strong>Intensitet</strong> — reglage 1–5</li>
-    <li><strong>Aura</strong> — kryssruta</li>
-    <li><strong>Anfallsmedicin</strong> — kryssruta</li>
+    <li><strong>Typ</strong>: Huvudvärk eller Migrän</li>
+    <li><strong>Intensitet</strong>: reglage 1–5</li>
+    <li><strong>Aura</strong>: på eller av</li>
+    <li><strong>Anfallsmedicin</strong>: på eller av</li>
   </ul>
-  <p>Tryck på <strong>Spara</strong> för att registrera direkt med aktuell tid, eller på <strong>Lägg till detaljer…</strong> för att öppna det fullständiga händelseformuläret förifyllt med dessa värden.</p>
+  <p>Tryck på <strong>Spara</strong> för att registrera anfallet på den valda dagen med aktuell tid, utan sluttid. Tryck på <strong>Lägg till detaljer…</strong> för att öppna det fullständiga händelseformuläret förifyllt med dessa värden.</p>
+  <h3>Dagsöversikt (Premium)</h3>
+  <p>Med Premium och sektionen Hälsa synlig visar den valda dagen också:</p>
+  <ul>
+    <li><strong>I natt</strong>: sömn, nattpuls och HRV, med en nivå (Vanlig, Avvikande, Starkt avvikande eller Ingen baslinje än). Tryck på kortet för att öppna nattens detaljer. Dagar vars natt avvek får också en svag toning i månadsvyn.</li>
+    <li><strong>Check-in</strong>: om morgon- och kvällsregistreringen har gjorts. För dagens datum öppnar ett tryck på raden sektionen Hälsa.</li>
+    <li><strong>Träning</strong>: avslutade träningspass visas i samma lista som dina anfall, med tid, längd och ansträngning, tillsammans med dagens totala träningstid. Tryck på ett kort för att öppna passet.</li>
+  </ul>
 
   <h2 id="logging">Registrera en händelse</h2>
-  <p>För att registrera en ny händelse med alla detaljer trycker du på <strong>+ Lägg till händelse</strong> i kalendern. Om du först tryckte på ett visst datum är det förvalt i formuläret.</p>
-  <h3>Typ och intensitet</h3>
-  <p>Välj mellan <strong>Huvudvärk</strong> och <strong>Migrän</strong> med väljaren högst upp. Ställ sedan in intensiteten på en skala från 1 (lindrig) till 5 (invalidiserande) med reglaget.</p>
+  <p>För att registrera en ny händelse med alla detaljer trycker du på knappen <strong>+</strong> bredvid Snabbregistrera i kalendern. Om du först tryckte på ett visst datum är det förvalt i formuläret.</p>
   <h3>Datum och tid</h3>
-  <p>Tre fält styr händelsens tidpunkt:</p>
+  <p>Tre fält högst upp styr händelsens tidpunkt:</p>
   <ul>
-    <li><strong>Datum</strong> — tryck för att öppna en datumväljare. Standard är idag.</li>
-    <li><strong>Starttid</strong> — när attacken började. Tryck för att öppna en 24-timmars tidväljare.</li>
-    <li><strong>Sluttid</strong> — när attacken slutade. Standard är 2 timmar efter starttiden. Om du flyttar starttiden förbi sluttiden flyttas sluttiden automatiskt så att intervallet på 2 timmar bibehålls.</li>
+    <li><strong>Datum</strong>: tryck för att öppna en datumväljare. Standard är den valda dagen.</li>
+    <li><strong>Starttid</strong>: när anfallet började.</li>
+    <li><strong>Sluttid</strong>: när anfallet slutade. Standard är 2 timmar efter starttiden. Om du flyttar starttiden till eller förbi sluttiden flyttas sluttiden till 2 timmar efter den nya starttiden.</li>
   </ul>
+  <p>Om sluttiden är samma som eller tidigare än starttiden tolkar Heda den som nästa dag och visar <strong>+1 dag</strong> bredvid den. Ett anfall som började 23:40 och slutade 06:00 anges precis så. Det längsta anfall formuläret kan spara är 24 timmar.</p>
+  <h3>Exakt tidpunkt</h3>
+  <p>Det valfria avsnittet <strong>Exakt tidpunkt</strong> rymmer tre tider till: <strong>Första symtom</strong>, <strong>Smärtans start</strong> och <strong>Medicin före anfallet</strong>. Var och en visar ”Inte angiven” tills du väljer en tid, och kan rensas igen. Heda lägger varje tid på den dag som ligger närmast anfallets start och visar <strong>-1 dag</strong> eller <strong>+1 dag</strong> bredvid den när den hamnar på en annan dag. Om du anger första symtomet kan Observationer jämföra dina mätningar med anfallets verkliga början.</p>
+  <h3>Typ och intensitet</h3>
+  <p>Välj mellan <strong>Huvudvärk</strong> och <strong>Migrän</strong> med väljaren. Ställ sedan in intensiteten på en skala från 1 (lindrig) till 5 (invalidiserande) med reglaget.</p>
   <h3>Smärtområde</h3>
-  <p>Med <strong>3D-huvudmodellen</strong> kan du markera exakt var smärtan sitter. Den stöder två gester:</p>
+  <p>Med <strong>3D-huvudmodellen</strong> kan du markera exakt var smärtan sitter:</p>
   <ul>
-    <li><strong>Ett finger</strong> — måla smärtområden genom att dra över huvudets yta.</li>
-    <li><strong>Två fingrar</strong> — rotera huvudet för att nå baksidan, sidorna eller nacken.</li>
+    <li><strong>Ett finger</strong>: tryck på ett område för att slå på eller av det, eller dra över huvudet för att måla flera områden.</li>
+    <li><strong>Två fingrar</strong>: rotera huvudet för att nå baksidan, sidorna eller nacken.</li>
   </ul>
-  <p>Åtta anatomiska områden stöds: Panna, Runt ögat — vänster, Runt ögat — höger, Tinning — vänster, Tinning — höger, Nackknöl — vänster, Nackknöl — höger och Nacke.</p>
-  <p>Aktivera reglaget <strong>Färgkoda efter intensitet</strong> för att tona de målade områdena med intensitetsfärgen (ljusare rött för lindrigt, djupt rött för svårt). Detta är avstängt som standard.</p>
-  <div class="callout"><p><strong>Tips.</strong> Du kan ta bort målade områden genom att dra över dem igen — gesten växlar mellan att lägga till och radera.</p></div>
+  <p>Åtta anatomiska områden stöds: Panna, Runt ögat (vänster), Runt ögat (höger), Tinning (vänster), Tinning (höger), Nackknöl (vänster), Nackknöl (höger) och Nacke.</p>
+  <p>Aktivera reglaget <strong>Färgkoda efter intensitet</strong> för att tona de målade områdena med intensitetsfärgen. Detta är avstängt som standard.</p>
+  <div class="callout"><p><strong>Tips.</strong> För att sudda börjar du dra på ett område som redan är målat. Då tar draget bort områden i stället för att lägga till dem.</p></div>
+  <h3>Aura och anfallsmedicin</h3>
+  <ul>
+    <li><strong>Aura</strong>: slå på om händelsen föregicks av en aura (synstörningar, stickningar, talsvårigheter osv.).</li>
+    <li><strong>Anfallsmedicin</strong>: slå på om du tog akut medicin (t.ex. en triptan, NSAID eller paracetamol) under anfallet.</li>
+  </ul>
   <h3>Möjliga utlösare</h3>
-  <p>Registrera möjliga utlösare som kan ha bidragit till attacken. De är grupperade i sju kategorier:</p>
+  <p>Öppna <strong>Möjliga utlösare</strong> för att ange vad som kan ha bidragit till anfallet. De är grupperade i sju kategorier:</p>
   <table class="grid">
     <thead><tr><th>Kategori</th><th>Utlösare</th></tr></thead>
     <tbody>
       <tr><td><strong>Stress och humör</strong></td><td>Stress, Stressavlastning, Ångest</td></tr>
       <tr><td><strong>Sömn</strong></td><td>För lite sömn, För mycket sömn, Oregelbunden sömn</td></tr>
-      <tr><td><strong>Mat och dryck</strong></td><td>Överhoppad måltid, Lång fasta, Uttorkning, Alkohol, Koffein, Koffeinabstinens, Choklad, Lagrad ost, Livsmedelstillsatser, Processat kött</td></tr>
-      <tr><td><strong>Hormonella</strong></td><td>Menstruation, Ägglossning, Hormonella preventivmedel</td></tr>
-      <tr><td><strong>Miljö</strong></td><td>Väderomslag, Extrem temperatur, Luftfuktighet</td></tr>
-      <tr><td><strong>Sinnesintryck</strong></td><td>Starkt ljus, Stark lukt, Högt ljud, Skärmflimmer</td></tr>
-      <tr><td><strong>Fysiska</strong></td><td>Intensiv träning, Nackspänning, Resande, Överanvändning av läkemedel</td></tr>
+      <tr><td><strong>Mat och dryck</strong></td><td>Hoppade över måltid, Lång fasta, Uttorkning, Alkohol, Koffein, Koffeinavstående, Choklad, Lagrad ost, Livsmedelstillsatser, Charkuterier</td></tr>
+      <tr><td><strong>Hormonell</strong></td><td>Menstruation, Ägglossning, Hormonella preventivmedel</td></tr>
+      <tr><td><strong>Miljö</strong></td><td>Väder-/lufttrycksförändring, Extrem temperatur, Hög luftfuktighet</td></tr>
+      <tr><td><strong>Sensorisk</strong></td><td>Starkt/flimrande ljus, Stark lukt, Högt ljud, Skärmflimmer</td></tr>
+      <tr><td><strong>Fysisk</strong></td><td>Intensiv träning, Nacke-/skulderanspänning, Resor, Överanvändning av läkemedel</td></tr>
     </tbody>
   </table>
-  <h3>Aura och anfallsmedicin</h3>
-  <ul>
-    <li><strong>Aura</strong> — kryssa i om händelsen föregicks av en aura (synstörningar, stickningar, talsvårigheter osv.).</li>
-    <li><strong>Anfallsmedicin</strong> — kryssa i om du tog akut medicin (t.ex. en triptan, NSAID eller paracetamol) under attacken.</li>
-  </ul>
   <h3>Anteckningar</h3>
-  <p>Fritextfältet för anteckningar fångar allt som de strukturerade fälten inte täcker — sammanhang, observationer, vad som hjälpte eller andra detaljer du vill komma ihåg. Tryck på <strong>Spara</strong> när du är klar. Händelsen visas i kalendern omedelbart.</p>
+  <p>Fritextfältet för anteckningar fångar allt som de strukturerade fälten inte täcker: sammanhang, iakttagelser, vad som hjälpte eller andra detaljer du vill komma ihåg. Tryck på <strong>Spara</strong> när du är klar. Händelsen visas i kalendern omedelbart.</p>
 
-  <h2 id="editing">Redigera och radera händelser</h2>
+  <h2 id="editing">Redigera och ta bort händelser</h2>
   <h3>Redigera en händelse</h3>
   <ul>
     <li>Navigera till datumet i kalendern.</li>
     <li>Tryck på händelsekortet du vill ändra.</li>
-    <li>Händelseformuläret öppnas i redigeringsläge — alla fält är redigerbara.</li>
+    <li>Händelseformuläret öppnas i redigeringsläge och alla fält är redigerbara.</li>
     <li>Gör dina ändringar och tryck på <strong>Uppdatera</strong> för att spara.</li>
   </ul>
-  <h3>Radera en händelse</h3>
+  <h3>Ta bort en händelse</h3>
   <ul>
     <li>Öppna händelsen i redigeringsläge (tryck på dess kort i kalendern).</li>
-    <li>Bläddra längst ned och tryck på <strong>Radera post</strong>.</li>
-    <li>En bekräftelsedialog visas. Tryck på <strong>Radera</strong> för att ta bort händelsen permanent.</li>
+    <li>Bläddra längst ned och tryck på <strong>Ta bort post</strong>.</li>
+    <li>En bekräftelsedialog visas. Tryck på <strong>Ta bort</strong> för att ta bort händelsen permanent.</li>
   </ul>
-  <div class="callout"><p><strong>Permanent åtgärd.</strong> Radering kan inte ångras. Händelsen tas omedelbart bort ur den krypterade databasen på din enhet.</p></div>
+  <div class="callout"><p><strong>Permanent åtgärd.</strong> Borttagningen kan inte ångras. Händelsen tas omedelbart bort ur den krypterade databasen på din enhet.</p></div>
 
   <h2 id="analysis">Analys</h2>
-  <p>Analysskärmen har tre flikar högst upp: <strong>Statistik</strong>, <strong>Korrelationer</strong> och <strong>Hälsa</strong>. Statistik är tillgänglig för alla användare. Korrelationer och Hälsa kräver Heda Premium.</p>
+  <p>Analysskärmen har två flikar högst upp: <strong>Statistik</strong> och <strong>Observationer</strong>. Statistik är tillgänglig för alla användare. Observationer kräver Heda Premium.</p>
 
   <h3 id="statistics">Statistik</h3>
   <p>Fliken Statistik ger dig en överblick över hur ofta och hur svår din huvudvärk är under en vald period.</p>
-  <p><strong>Val av period.</strong> Välj mellan fem perioder: 7 dagar, 30 dagar, 90 dagar, 1 år eller Hela tiden.</p>
-  <p><strong>Sammanfattningskort.</strong> Huvudkortet visar följande mått för den valda perioden. Trendpilar (↑ / ↓) jämför siffrorna med föregående motsvarande period:</p>
-  <ul>
-    <li><strong>Totalt antal händelser</strong> — antalet huvudvärks- och migränhändelser under perioden.</li>
-    <li><strong>Genomsnittlig intensitet</strong> — medelvärdet av intensiteten (1–5) för alla händelser under perioden.</li>
-    <li><strong>Händelser med aura</strong> — hur många attacker som åtföljdes av aura.</li>
-    <li><strong>Händelser med anfallsmedicin</strong> — hur många attacker som krävde akut medicin.</li>
-  </ul>
+  <p><strong>Val av period.</strong> Välj mellan fem perioder: 7 dagar, 30 dagar, 90 dagar, 1 år och All tid. All tid börjar från månaden för din tidigaste händelse.</p>
+  <p><strong>Din statistik.</strong> Ett sammanfattningskort visar följande siffror för den valda perioden. Trendpilar (↑ / ↓) jämför varje siffra med föregående motsvarande period:</p>
+  <div class="metric-grid">
+    <div class="metric"><b>Anfall</b><span>Antalet huvudvärks- och migränhändelser under perioden.</span></div>
+    <div class="metric"><b>Genomsnittlig intensitet</b><span>Medelvärdet av intensiteten (1–5) för alla händelser under perioden.</span></div>
+    <div class="metric"><b>Aura</b><span>Hur många händelser som åtföljdes av aura.</span></div>
+    <div class="metric"><b>Medicin</b><span>Hur många händelser som krävde anfallsmedicin.</span></div>
+  </div>
   <p><strong>Diagram.</strong></p>
   <ul>
-    <li><strong>Trenddiagram</strong> — antal händelser per tidsintervall (dagligen för 7/30/90 dagar, veckovis för 1 år, månadsvis för Hela tiden).</li>
-    <li><strong>Veckodagsvärmekarta</strong> — visar vilka veckodagar din huvudvärk oftast inträffar.</li>
+    <li><strong>Händelser över tid</strong>: antal händelser per tidsintervall (dagligen för 7/30/90 dagar, veckovis för 1 år, månadsvis för All tid).</li>
+    <li><strong>Veckodag</strong>: visar vilka veckodagar din huvudvärk oftast inträffar.</li>
   </ul>
-  <p><strong>Typfördelning och utlösare.</strong> Ett staplat stapeldiagram visar fördelningen mellan händelsetyper (Huvudvärk / Svår huvudvärk / Migrän / Svår migrän) med antal och procent. Under det listar ett liggande stapeldiagram dina vanligaste utlösare för perioden.</p>
+  <p><strong>Händelsetyper och utlösare.</strong> En staplad stapel visar fördelningen mellan händelsetyper (Huvudvärk / Svår huvudvärk / Migrän / Svår migrän) med antal och procent. Under den listar ett stapeldiagram dina vanligaste utlösare för den valda perioden. Raden <strong>Koppla hälsodata</strong> längst ned tar dig till fliken Observationer.</p>
 
-  <h3 id="correlations">Korrelationer</h3>
-  <p>Fliken Korrelationer analyserar dina hälsodata — inlästa från Health Connect, inmatade för hand eller importerade från en fil — och letar efter nio evidensbaserade mönster som ofta föregår huvudvärks- och migränattacker. Den tittar tillbaka på de senaste 90 dagarna.</p>
-  <div class="callout"><p><strong>Premiumfunktion.</strong> Fliken Korrelationer kräver Heda Premium. Den använder samma sömn-, puls-, HRV-, steg- och träningsdata som visas på fliken <a href="#health-tab">Hälsa</a>, oavsett hur de hamnat där.</p></div>
-  <p><strong>Din baslinje.</strong> Ett baslinjekort högst upp visar dina medianvärden över 14 dagar för varje hälsomått. Ett ”—” visas för mått utan tillräckligt med data.</p>
+  <h3 id="correlations">Observationer</h3>
+  <div class="callout"><p><strong>Premiumfunktion.</strong> Fliken Observationer kräver Heda Premium. Den använder de sömn-, puls-, HRV-, steg- och träningsdata som Heda har läst från Health Connect eller som du har matat in för hand eller importerat från en fil.</p></div>
+  <p>Observationer ställer dina mätningar bredvid dina registrerade anfall under de senaste 90 dagarna. För var och en av nio bedömningar räknar den hur ofta en gräns uppfylldes före ett anfall, och hur ofta samma värde förekom under dina övriga dagar.</p>
+  <table class="grid">
+    <thead><tr><th>Observation</th><th>Gränsen uppfylls när</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Sömnlängd</strong></td><td>Du sov mindre än 7 timmar natten före (kan ändras).</td></tr>
+      <tr><td><strong>Insomningstid</strong></td><td>Tiden då du somnade varierade med mer än 120 minuter under veckan före (kan ändras). Kräver minst 5 giltiga nätter av 7.</td></tr>
+      <tr><td><strong>Antal steg</strong></td><td>Du tog färre än 3 000 steg dagen före (kan ändras).</td></tr>
+      <tr><td><strong>HRV-mätning</strong></td><td>Nattens HRV låg under 80 % av din jämförelsenivå (kan ändras).</td></tr>
+      <tr><td><strong>Pulsmätning</strong></td><td>Nattpulsen låg tydligt över din jämförelsenivå: ungefär 8 slag/min eller 10 % högre, beroende på vilket som är minst.</td></tr>
+      <tr><td><strong>Registrerad träningslängd</strong></td><td>Träningen dagen före var mer än dubbelt så lång som din jämförelsenivå, och längre än 60 minuter.</td></tr>
+      <tr><td><strong>Enhetens uppskattning av djupsömn</strong></td><td>Djupsömnen var under 65 % av din jämförelsenivå.</td></tr>
+      <tr><td><strong>Enhetens uppskattning av REM-sömn</strong></td><td>REM-sömnen var under 65 % av din jämförelsenivå.</td></tr>
+      <tr><td><strong>Enhetens uppskattning av vakentid</strong></td><td>Vakentiden under natten var mer än dubbelt så lång som din jämförelsenivå, längre än 45 minuter och minst 12 % av din sömn.</td></tr>
+    </tbody>
+  </table>
+  <p><strong>Din jämförelsenivå.</strong> Jämförelsenivån är medianen av dina egna tidigare mätningar från de föregående 28 dagarna. Den visas först när minst 10 av de dagarna har en giltig mätning. Varje anfall, från dess start till en dag efter dess slut, utelämnas, så ett anfall räknas aldrig som ditt ”vanliga”. Du kan börja om jämförelsen under <strong>Inställningar → Hälsodata → Nollställ jämförelsenivån</strong>, till exempel efter en ändrad medicinering.</p>
+  <p><strong>Översikten.</strong> Observationerna sorteras i tre grupper:</p>
   <ul>
-    <li><strong>Sömn</strong> — median för total nattsömn</li>
-    <li><strong>HRV</strong> — median för hjärtfrekvensvariabilitet (ms)</li>
-    <li><strong>Vilopuls</strong> — median för vilopuls (slag/min)</li>
-    <li><strong>Steg</strong> — median för dagligt antal steg</li>
-    <li><strong>Träning</strong> — median för dagliga aktivitetsminuter</li>
-    <li><strong>Djupsömn</strong> — median för djupsömn per natt</li>
-    <li><strong>REM-sömn</strong> — median för REM-sömn per natt</li>
-    <li><strong>Vaken tid under sömnen</strong> — median för vaken tid under sömnperioden</li>
+    <li><strong>Syntes före anfall</strong>: gränsen uppfylldes före minst ett bedömt anfall. Två staplar jämför andelen <em>före anfallet</em> med andelen <em>andra dagar</em>.</li>
+    <li><strong>Syntes inte före anfall</strong>: gränsen kunde bedömas men uppfylldes aldrig.</li>
+    <li><strong>Väntar på mätningar</strong>: bedömningar som visas när tillräckligt många giltiga mätningar har samlats.</li>
   </ul>
-  <p><strong>Upptäckta mönster.</strong> Heda kontrollerar nio evidensbaserade mönster vid varje huvudvärksattack. Varje fynd visar det uppmätta värdet och tröskeln som överskreds — till exempel: <em>”Du sov 5 tim 30 min före den här attacken (tröskel: 7 tim)”</em>.</p>
-  <ul>
-    <li><strong>Kort sömn</strong> — total sömn natten före var mindre än 7 timmar (kan ändras under Inställningar → Avancerat).</li>
-    <li><strong>Oregelbunden sömn</strong> — sovtiderna varierade med mer än 120 minuter (standardavvikelse) under de föregående 7 dagarna.</li>
-    <li><strong>Lågt antal steg</strong> — färre än 3 000 steg dagen före attacken (kan ändras).</li>
-    <li><strong>HRV-fall</strong> — HRV sjönk under 30 ms eller under 80 % av din personliga 14-dagarsbaslinje.</li>
-    <li><strong>Förhöjd vilopuls</strong> — vilopulsen låg över din 14-dagarsmedian dagen före attacken.</li>
-    <li><strong>Träningstopp</strong> — aktivitetsminuterna var ovanligt höga jämfört med din 14-dagarsmedian dagen före attacken.</li>
-    <li><strong>Låg djupsömn</strong> — djupsömnen låg klart under din 14-dagarsmedian natten före.</li>
-    <li><strong>Låg REM-sömn</strong> — REM-sömnen låg klart under din 14-dagarsmedian natten före.</li>
-    <li><strong>Fragmenterad sömn</strong> — vaken tid under sömnperioden var ovanligt hög i förhållande till total sömn och baslinje.</li>
-  </ul>
-  <p><strong>Rekommendationer.</strong> Utifrån de upptäckta mönstren tar Heda fram personliga rekommendationer rangordnade efter prioritet (Hög / Medel / Låg). Exempel är att förbättra sömnlängd eller sömnregelbundenhet, öka den dagliga aktiviteten eller hantera stress och återhämtning.</p>
-  <div class="callout"><p><strong>Inte medicinsk rådgivning.</strong> Upptäckta mönster är korrelationer, inte diagnoser. Rådgör alltid med sjukvårdspersonal om medicinska frågor kring din huvudvärk.</p></div>
+  <p><strong>En observation.</strong> Tryck på en observation för att se varje bedömt anfall, det nyaste först, med den uppmätta perioden, källan, jämförelsedata och gränsen. Anfall som inte kunde bedömas listas med orsaken, till exempel en saknad mätning eller för lite jämförelsedata. <strong>Mätningar och källor</strong> öppnar alla detaljer, även alternativa källor som inte användes.</p>
+  <p><strong>Träning du har registrerat.</strong> Om du har registrerat träningspass räknar ett eget kort de migränanfall som började under ett pass eller inom 0–2, 2–12 och 12–24 timmar efter ett, och grupperar dina pass efter längd, efter din egen ansträngningsbedömning och efter vecka under de senaste 12 veckorna.</p>
+  <p><strong>Aviseringar.</strong> Du kan slå på <strong>Observationer att granska</strong> i Inställningar för att få en avisering när det finns observationer att titta på. Ett tryck på den öppnar fliken Observationer.</p>
+  <div class="callout"><p><strong>Inte medicinsk rådgivning.</strong> Siffrorna är beskrivande antal som bygger på dina egna registreringar och mätningar. De kan inte fastställa en orsak, och gränserna är appens tröskelvärden, inte kliniska eller personliga riskgränser. Rådgör alltid med sjukvårdspersonal om medicinska frågor kring din huvudvärk.</p></div>
 
-  <h3 id="health-tab">Hälsa</h3>
-  <div class="callout"><p><strong>Premiumfunktion.</strong> Fliken Hälsa kräver Heda Premium. Tills Premium är aktivt visar fliken i stället skärmen <strong>Lås upp Health Connect</strong> — Heda begär inga Health Connect-behörigheter och läser ingen hälsodata dessförinnan.</p></div>
-  <p>På fliken Hälsa finns dina data för sömn, hjärtfrekvensvariabilitet (HRV), vilopuls, steg och träning — samma fem mått som Korrelationer analyserar. Data kan komma dit på tre sätt:</p>
+  <h2 id="health-tab">Hälsa</h2>
+  <div class="callout"><p><strong>Premiumfunktion.</strong> Sektionen Hälsa kräver Heda Premium. Tills Premium är aktivt visas i stället skärmen <strong>Lås upp Health Connect</strong>. Heda begär inga Health Connect-behörigheter och läser ingen hälsodata dessförinnan.</p></div>
+  <p>Sektionen Hälsa visar dina nätter och dagliga mätningar: sömn, nattpuls, hjärtfrekvensvariabilitet (HRV), steg och träning. Uppifrån och ned innehåller den:</p>
   <ul>
-    <li><strong>Health Connect</strong> — läses automatiskt från en ansluten wearable eller en annan app som skriver till Health Connect. Varje synk hämtar de senaste 30 dagarna, och dagar du redan synkat stannar kvar på enheten, så din historik växer. Tryck på <strong>Uppdatera</strong> för att synka direkt. Se <a href="#health-connect">Health Connect</a> för installation.</li>
-    <li><strong>Manuella värden</strong> — tryck på <strong>Lägg till värde för en dag</strong> under <em>Manuella värden</em> för att mata in vilopuls, HRV, sömnlängd, steg eller träning för hand för valfri dag. En källetikett (till exempel ”Polar Flow → Nightly Recharge”) håller reda på var siffrorna kommer ifrån. Ett värde utanför det vanliga intervallet flaggas med en varning men kan ändå sparas, och varje manuellt värde kan redigeras eller raderas senare.</li>
-    <li><strong>Importera från en fil</strong> — tryck på <strong>Importera från en fil</strong> för att läsa in en CSV-fil som exporterats från en annan enhet eller app. Du väljer filen, matchar dess kolumner mot datum- och värdefälten och granskar en förhandsvisning — inlästa och överhoppade rader, nya dagar, dagar som redan har ett värde samt hela datumintervallet — innan något sparas. Om en dag redan har ett värde väljer du en gång om ditt eget ska behållas eller ersättas med det importerade.</li>
+    <li><strong>Senaste natten</strong>: den senaste nattens värden och en rad som berättar om allt ligger inom det vanliga intervallet eller vilken signal som avviker från din referensnivå. En jämförelse visas när 10 nätter från de senaste 28 dygnen har samlats.</li>
+    <li><strong>Morgon- och kvällsregistrering</strong>: se nedan.</li>
+    <li><strong>Trend</strong>: en kurva över den valda signalen för dina senaste nätter, med ditt referensintervall, ett 7-dagarsmedelvärde och de dagar som markerats av ett anfall. Tryck på kurvan för att läsa av en enskild natt.</li>
+    <li><strong>Visa alla signaler</strong>: en tabell över varje signal med dess avvikelse och senaste intervall. Den visar också <strong>lufttrycket</strong> och dess förändring på 6 timmar, mätt med telefonens egen barometer om telefonen har en.</li>
+    <li><strong>Nätter</strong>: en lista över dina nätter. Tryck på en natt för att öppna dess detaljer: sömnfönster, sömnstadier, puls, HRV, övriga mått, rådata och den referensnivå som användes.</li>
+    <li><strong>Lägg till eller importera värden</strong>: <strong>Manuell inmatning</strong> och <strong>CSV-import</strong>.</li>
   </ul>
-  <p>Värden du matar in eller importerar märks med etiketten <strong>Manuellt</strong>, lagras exakt som Health Connect-data — krypterat, endast på din enhet — och används av Korrelationer tillsammans med det som lästs från Health Connect. Att återkalla åtkomsten till Health Connect påverkar dem inte.</p>
-  <p>Resten av fliken visar din senast synkade natt med sitt sömnfönster, ett 30-dagarsgenomsnitt för sömn, en trend för sömnlängd och en lista med <strong>Dagliga hälsouppgifter</strong> för enskilda dagar.</p>
+  <h3 id="check-in">Daglig incheckning</h3>
+  <p>Incheckningen tar ungefär 30 sekunder. Kortet <strong>Morgonregistrering</strong> visas mellan 06:00 och 11:00 och frågar hur du mådde när du vaknade och om du har förebud (prodromer), till exempel gäspningar, nackstelhet, matsug eller ljuskänslighet. Kortet <strong>Kvällsregistrering</strong> visas mellan 18:00 och 23:00 och frågar om stress, humör, överhoppad måltid, alkohol, koffein, sjukdom, resor och förebud. Tryck på <strong>Fyll i</strong> för att svara eller på <strong>Hoppa över</strong> för att stänga kortet. Varje fråga kan lämnas obesvarad.</p>
+  <p>Under <strong>Inställningar → Hälsodata</strong> kan du stänga av incheckningskorten, ange födelseår och kön, slå på <strong>Cykeluppföljning</strong> (lägger till en fråga om menstruation i morgonens incheckning) och nollställa referensnivån.</p>
+  <h3 id="manual-values">Manuell inmatning och CSV-import</h3>
+  <p>Om du inte har någon ansluten enhet, eller vill rätta en dag, kan du lägga till värden själv:</p>
+  <ul>
+    <li><strong>Manuell inmatning</strong>: tryck på <strong>Lägg till värde för en dag</strong> för att mata in vilopuls, HRV, sömnlängd, steg eller träning för hand för valfritt datum. En källetikett (till exempel ”Polar Flow → Nightly Recharge”) håller reda på var siffrorna kommer ifrån. Ett värde utanför det vanliga intervallet flaggas med en varning men kan ändå sparas, och varje manuellt värde kan redigeras eller tas bort senare.</li>
+    <li><strong>CSV-import</strong>: läs in en CSV-fil som exporterats från en annan enhet eller app. Du väljer filen, matchar dess kolumner mot datum- och värdefälten och granskar en förhandsvisning (inlästa och överhoppade rader, nya dagar, dagar som redan har ett värde samt hela datumintervallet) innan något sparas. Om en dag redan har ett värde väljer du en gång om ditt eget ska behållas eller ersättas med det importerade.</li>
+  </ul>
+  <p>Värden du matar in eller importerar märks som manuellt inmatade, lagras exakt som Health Connect-data (krypterat, endast på din enhet) och går före ett uppmätt värde för samma dag. De påverkas inte av att du återkallar åtkomsten till Health Connect eller rensar Health Connect-data.</p>
+  <h3 id="baseline">Referensnivå</h3>
+  <p>Avvikelser mäts mot en referensnivå som byggs upp av dina tidigare nätter. Nollställ den under <strong>Inställningar → Hälsodata → Nollställ jämförelsenivån</strong> när förebyggande medicinering börjar, slutar eller dosen ändras, när du byter klocka eller efter en lång sjukdom eller resa. Nollställ inte på grund av en enskild dålig natt: avvikelserna beräknas på nytt först när 10 nya nätter har samlats. En nollställning tar inte bort några mätningar.</p>
 
-  <h2 id="reports">Rapporter</h2>
-  <p>På fliken Rapporter kan du se strukturerade sammanfattningar av dina data och exportera dem för att dela med vårdpersonal.</p>
-  <h3>Månadsrapport</h3>
-  <p>Månadsrapporten visar en kalendervy för varje vald månad, där varje dag är färgkodad efter status:</p>
-  <ul>
-    <li><strong>Inga händelser</strong> — ingen attack registrerad</li>
-    <li><strong>Huvudvärk</strong> — minst en huvudvärkshändelse</li>
-    <li><strong>Migrän</strong> — minst en migränhändelse</li>
-  </ul>
-  <p>Ett cirkeldiagram visar andelen dagar i varje kategori. Välj en eller flera månader med månadschipsen. Tryck på <strong>Välj alla</strong> eller <strong>Rensa</strong> för att snabbt markera eller avmarkera alla månader.</p>
-  <h3>Dagsrapport</h3>
-  <p>Dagsrapporten fokuserar på enskilda händelser inom en vald period. Välj mellan 7 dagar, 30 dagar, 90 dagar eller Hela tiden. En sammanfattningsrad högst upp visar totalt antal händelser, genomsnittlig intensitet och datumintervallet. Under den listas varje händelse med typ, tid och intensitet.</p>
-  <h3>Exportera data</h3>
-  <ul>
-    <li><strong>Exportera som CSV</strong> — sparar en kommaseparerad fil med alla händelser i den aktuella perioden. Kolumner: Datum, Tid, Typ, Intensitet, Aura, Anfallsmedicin, Utlösare, Anteckningar. Androids systemfilväljare låter dig välja var filen sparas.</li>
-    <li><strong>Exportera som PDF</strong> — skapar ett formaterat PDF-dokument med sammanfattning och händelsetabell, lämpligt att skriva ut eller skicka till en läkare. <strong>Kräver Premium</strong>; utan det öppnar knappen köpdialogen.</li>
-    <li><strong>Exportera hälsodata som CSV</strong> — exportera valfritt dina hälsodata tillsammans med huvudvärkshändelserna. Filen har fyra kolumner — datum, sömn i timmar, HRV i millisekunder och steg — och omfattar de dagar som synkats från Health Connect.</li>
-  </ul>
-  <div class="callout"><p><strong>Filplats.</strong> Heda använder Androids Storage Access Framework, så du väljer var den exporterade filen sparas. Inga filer laddas upp till någon server.</p></div>
+  <h2 id="exercise">Träning</h2>
+  <div class="callout"><p><strong>Premiumfunktion.</strong> Sektionen Träning kräver Heda Premium. Träningspass du redan har registrerat finns kvar även om Premium inte är aktivt.</p></div>
+  <h3>Ta tid på ett träningspass</h3>
+  <p>Tryck på <strong>Starta träning</strong> för att starta timern. Använd <strong>Pausa</strong> och <strong>Fortsätt</strong> vid pauser och <strong>Avsluta</strong> när du är klar. Heda visar både <strong>träningstiden</strong> (utan pauser) och den <strong>totala tiden</strong>. Bara ett träningspass kan vara igång åt gången.</p>
+  <h3>Registrera ett tidigare träningspass</h3>
+  <p>Tryck på <strong>Registrera en tidigare träning</strong> för att lägga in ett pass i efterhand: dag, start- och sluttid, en valfri upplevd ansträngning (Lätt, Måttlig eller Hård) och en anteckning. Om passet fortsatte över midnatt markerar du att det slutar nästa dag. Under <strong>Redigera pauser</strong> kan du dela upp passet i perioder. Träningstiden är summan av perioderna.</p>
+  <h3>Idag och de senaste 7 dagarna</h3>
+  <p>Sidan visar dagens träningstid och steg, ett dagsdiagram och dina träningspass från de senaste 7 dagarna. Tryck på ett pass för att se dess aktiva och totala tid, ansträngning, anteckningar, puls (genomsnitt, högsta och lägsta) och steg, och för att redigera eller ta bort det.</p>
+  <h3>Dagsdiagram</h3>
+  <p>Dagsdiagrammet ritar din puls och dina steg från Health Connect och skuggar varje träningspass och paus. Nyp för att zooma, tryck på diagrammet för att läsa av ett värde och öppna det i helskärm för att bläddra mellan dagar. Med <strong>Diagramlager</strong> väljer du vad som ritas: steg per timme eller en löpande stegsumma, dagar markerade av ett anfall, saknade data, toppen, din vilopuls, genomsnittet, pulsens återhämtning efter varje period och ett sammanfattningschip på varje pass.</p>
+  <h3>Överlappande träningspass</h3>
+  <p>Om ett träningspass du registrerat i Heda överlappar ett som en annan app har skrivit till Health Connect frågar Heda vilket av dem som ska räknas. Tryck på <strong>Räkna den här</strong> på det du väljer, eller på <strong>Bestäm senare</strong>. Båda posterna finns kvar på din enhet. Den andra utelämnas bara ur analysen.</p>
 
   <h2 id="settings">Inställningar</h2>
-  <p>Öppna Inställningar från navigeringsfältet längst ned. Ändringar träder i kraft omedelbart. Avsnitten nedan listas i samma ordning som de visas i appen.</p>
+  <p>Öppna Inställningar från navigeringsfältet längst ned. Ändringar träder i kraft omedelbart. Grupperna nedan listas i samma ordning som de visas i appen.</p>
 
   <h3>Premiumstatus</h3>
-  <p>Så länge Premium inte är aktivt ligger ett <strong>Premiumstatus</strong>-kort högst upp i Inställningar. <strong>Köp premium</strong> öppnar köpdialogen; <strong>Uppdatera status</strong> kontrollerar ett befintligt köp på nytt, vilket är vad du behöver efter en ominstallation eller ett telefonbyte. Om en kontroll misslyckades förklarar kortet varför — ingen kontakt med Google Play eller verifieringsservern, en betalning som fortfarande väntar, ett köp gjort med ett annat Google-konto och så vidare. När Premium är aktivt försvinner kortet.</p>
-  <p>Premium är ett <strong>engångsköp, inte en prenumeration</strong>. Det låser upp flikarna Korrelationer och Hälsa på analysskärmen (inklusive manuell inmatning och filimport av hälsodata), automatisk Health Connect-synk, dagliga hälsorekommendationer samt PDF-export på rapportskärmen.</p>
+  <p>Så länge Premium inte är aktivt ligger kortet <strong>Premiumstatus</strong> högst upp i Inställningar. <strong>Köp Premium</strong> öppnar köpdialogen. <strong>Uppdatera status</strong> kontrollerar ett befintligt köp på nytt, vilket är vad du behöver efter en ominstallation eller ett telefonbyte. Om en kontroll misslyckades förklarar kortet varför: ingen kontakt med Google Play eller verifieringsservern, en betalning som fortfarande väntar, ett köp gjort med ett annat Google-konto och så vidare. När Premium är aktivt försvinner kortet. Under <a href="#premium">Premium</a> ser du vad det låser upp.</p>
 
-  <h3>Synk och aviseringar</h3>
-  <p><strong>Automatisk Health Connect-synk.</strong> När den är aktiverad hämtar Heda dina senaste hälsodata från Health Connect en gång per dygn i bakgrunden, även när appen är stängd. Den är <strong>avstängd som standard</strong> och <strong>kräver Premium</strong> — om du trycker på den utan Premium öppnas köpdialogen. Den kräver också att Health Connect-behörigheter har beviljats.</p>
-  <p><strong>Dagliga hälsorekommendationer.</strong> När de är aktiverade skickar Heda en daglig avisering om en högprioriterad korrelation upptäcks. Om du trycker på aviseringen öppnas analysskärmen på fliken Korrelationer. Detta är <strong>avstängt som standard</strong>, <strong>kräver Premium</strong> och kräver enhetens aviseringsbehörighet.</p>
+  <h3>Mina data</h3>
+  <p><strong>Säkerhetskopiering och återställning</strong> är gratis och kräver inget Premium. <strong>Skapa säkerhetskopia</strong> skriver en enda krypterad fil som du kan lagra var som helst. Du väljer lösenordet som låser den. Det måste vara minst 10 tecken med en versal, en gemen och en siffra, och endast tecken utan diakriter (å, ä och ö går inte att använda). <strong>Om du tappar bort lösenordet går filen inte att öppna. Det finns ingen återställning.</strong></p>
+  <p><strong>Återställ från säkerhetskopia</strong> slår samman filen med det som redan finns i telefonen i stället för att rensa bort det. Om vissa poster finns på båda sidor med olika innehåll frågar Heda en gång om det som finns i telefonen ska behållas eller ersättas med säkerhetskopian, och rapporterar sedan hur många poster, hälsodagar och träningspass som lades till, ersattes och hoppades över. Appinställningar som tema och språk ingår inte i en säkerhetskopia. Ställ in dem på nytt på den nya enheten.</p>
+  <p><strong>Export och rapporter</strong> öppnar rapporterna och exporten till CSV och PDF. Se <a href="#reports">Export och rapporter</a>.</p>
+  <p><strong>Integritet och data</strong> öppnar skärmen där du hanterar ditt konto, granskar vad som lagras och tar bort dina data. Se <a href="#privacy">Integritet och data</a>.</p>
 
-  <h3>Avancerat</h3>
-  <p>Expandera avsnittet Avancerat för att finjustera de tröskelvärden som korrelationsmotorn använder. Standardvärdena följer etablerade kliniska riktlinjer för migränförebyggande:</p>
+  <h3>Säkerhet</h3>
+  <p><strong>Biometrisk lås</strong> kräver fingeravtryck, ansiktslås eller enhetens PIN för att öppna Heda. Appen låses igen när den har legat i bakgrunden i mer än 30 sekunder. Reglaget kräver att ett skärmlås är inställt i enhetens egna inställningar.</p>
+  <p><strong>Tillåt skärmbilder</strong> är avstängt som standard, så Hedas skärmar kan inte fotograferas eller spelas in och förhandsvisningen döljs i vyn med senaste appar. Slå på det om du behöver ta skärmbilder. Tänk på att de kan visa dina hälsodata.</p>
+
+  <h3>Mätning och enheter</h3>
+  <p><strong>Hälsodata</strong> (Premium) öppnar inställningarna för incheckning, profil och referensnivå som beskrivs under <a href="#health-tab">Hälsa</a>.</p>
+  <p><strong>Health Connect</strong> (Premium) öppnar sidan där du ansluter Health Connect, uppdaterar data och rensar dem. Se <a href="#health-connect">Health Connect</a>.</p>
+  <p><strong>Automatisk Health Connect-synkronisering</strong> (Premium) hämtar dina senaste hälsodata i bakgrunden vid de lokala tider du väljer, även när appen är stängd. Den är på som standard. Om du stänger av den förblir den avstängd. Tiderna visas som chips under reglaget, som standard 10:00, 14:00, 18:00 och 22:00. Tryck på ett chip för att ändra tiden, tryck på dess X för att ta bort den, eller tryck på <strong>Lägg till tid</strong> för att lägga till en (högst 6 tider). Om du tar bort den sista tiden stängs synkroniseringen av. Android kan flytta en körning några minuter. Synkroniseringen kräver också Health Connect-behörigheter.</p>
+
+  <h3>App</h3>
+  <p><strong>Tema.</strong> Välj hur appen ser ut:</p>
+  <ul>
+    <li><strong>Ljust</strong>: varmt pappersfärgat ljust läge.</li>
+    <li><strong>Mörkt</strong>: djupt skogsmörkt läge.</li>
+    <li><strong>System</strong>: följer automatiskt enhetens inställning för mörkt/ljust läge.</li>
+  </ul>
+  <p><strong>Språk.</strong> Välj <strong>System</strong> för att följa enhetens språk, eller ett av 12 språk: English, Suomi, Svenska, Norsk (bokmål), Dansk, Deutsch, Nederlands, Français, Español, Italiano, Português och Polski.</p>
+  <p><strong>Observationer att granska</strong> (Premium) skickar en valfri avisering när det finns bedömbara observationer att titta på. Den är avstängd som standard och kräver enhetens aviseringsbehörighet.</p>
+  <p>Med <strong>Synliga sektioner</strong> kan du dölja Hälsa, Träning, Statistik och Observationer i navigeringen. Att dölja en sektion ändrar bara vad som visas. Ingenting tas bort, och bakgrundssynkronisering och aviseringar fortsätter som vanligt.</p>
+
+  <h3>Support</h3>
+  <p><strong>Hjälp och support</strong> innehåller:</p>
+  <ul>
+    <li><strong>Användarhandbok</strong>: öppnar den här handboken på nätet.</li>
+    <li><strong>Rapportera ett fel</strong>: öppnar felrapportformuläret.</li>
+    <li><strong>Felrapportering</strong>: delar valfritt anonyma kraschrapporter (GlitchTip) så att fel kan åtgärdas. <strong>Ingen hälsodata inkluderas någonsin</strong>, och ingen användningsstatistik samlas in. Du kan ändra detta när som helst.</li>
+    <li><strong>Upphovsrätt</strong>: anger vem som ligger bakom appen, dess 3D-modell och dess typografi.</li>
+  </ul>
+  <p><strong>Avancerat</strong> innehåller de justerbara gränser som <a href="#correlations">Observationer</a> använder. De är appens observationsgränser, inte hälsoråd:</p>
   <table class="grid">
     <thead><tr><th>Inställning</th><th>Standard</th><th>Beskrivning</th></tr></thead>
     <tbody>
-      <tr><td><strong>Minsta sömn</strong></td><td>7 tim 0 min</td><td>Sömn under denna längd flaggas som möjlig utlösare.</td></tr>
-      <tr><td><strong>Största sömnvariation</strong></td><td>60 min</td><td>Standardavvikelse för sovtider över detta utlöser mönstret oregelbunden sömn.</td></tr>
-      <tr><td><strong>Minsta antal steg</strong></td><td>3 000</td><td>Ett stegantal under detta flaggas som låg aktivitet.</td></tr>
-      <tr><td><strong>Minsta HRV</strong></td><td>30 ms</td><td>HRV under denna absoluta tröskel flaggas.</td></tr>
-      <tr><td><strong>HRV-baslinjeandel</strong></td><td>0,80</td><td>HRV under denna andel av din 14-dagarsbaslinje flaggas också.</td></tr>
+      <tr><td><strong>Sömnlängd</strong></td><td>7 h 0 min</td><td>Sömn under denna längd uppfyller gränsen för Sömnlängd. Intervall 3–10 h.</td></tr>
+      <tr><td><strong>Insomningstid</strong></td><td>120 min</td><td>En variation i insomningstiden över detta uppfyller gränsen för Insomningstid. Intervall 30–240 min.</td></tr>
+      <tr><td><strong>Antal steg</strong></td><td>3 000</td><td>Ett stegantal under detta uppfyller gränsen för Antal steg. Intervall 500–10 000.</td></tr>
+      <tr><td><strong>HRV-mätning</strong></td><td>30 ms</td><td>Ett fast referensvärde som visas bredvid mätningarna. Det avgör inte om HRV-gränsen uppfylls. Intervall 10–60 ms.</td></tr>
+      <tr><td><strong>HRV-jämförelseandel</strong></td><td>0,80</td><td>HRV under denna andel av din jämförelsenivå uppfyller HRV-gränsen. Intervall 0,50–1,00.</td></tr>
     </tbody>
   </table>
-  <p>Tryck på <strong>Återställ standardvärden</strong> för att återställa alla tröskelvärden till sina ursprungliga värden.</p>
+  <p>Tryck på <strong>Återställ till standard</strong> för att återställa alla gränser till sina ursprungliga värden.</p>
 
-  <h3>Säkerhet</h3>
-  <p>Avsnittet Säkerhet innehåller reglaget <strong>Biometrisk lås</strong> — kräv fingeravtryck, ansiktslås eller PIN för att öppna Heda. Reglaget är otillgängligt tills du ställt in ett skärmlås i enhetens egna inställningar.</p>
+  <h3>Version och juridisk information</h3>
+  <p>Längst ned på skärmen visas den installerade appversionen och en länk till <strong>Juridisk information (Impressum)</strong> med leverantörsuppgifter för EXSports Oy.</p>
 
-  <h3>Säkerhetskopiering</h3>
-  <p>Avsnittet Säkerhetskopiering har en enda rad, <strong>Säkerhetskopiering och återställning</strong>, och den är gratis — inget Premium krävs. <strong>Skapa säkerhetskopia</strong> skriver en enda krypterad fil som du kan lagra var som helst; du väljer lösenordet som låser den, och det måste vara minst 10 tecken med en versal, en gemen och en siffra, och endast tecken utan diakriter (å, ä och ö går inte att använda). <strong>Om du tappar bort lösenordet går filen inte att öppna — det finns ingen återställning.</strong></p>
-  <p><strong>Återställ från säkerhetskopia</strong> slår samman filen med det som redan finns i telefonen i stället för att rensa bort det. Om vissa poster finns på båda sidor med olika innehåll frågar Heda en gång om det som finns i telefonen ska behållas eller ersättas med säkerhetskopian, och rapporterar sedan hur många poster och hälsodagar som lades till, ersattes och hoppades över. Appinställningar som tema och språk ingår inte i en säkerhetskopia — ställ in dem på nytt på den nya enheten.</p>
-
-  <h3>Utseende</h3>
-  <p><strong>Tema.</strong> Välj hur appen ser ut:</p>
+  <h2 id="reports">Export och rapporter</h2>
+  <p>Öppna <strong>Inställningar → Export och rapporter</strong> för att se strukturerade sammanfattningar av dina data och exportera dem för att dela med vårdpersonal.</p>
+  <h3>Månadsrapport</h3>
+  <p>Månadsrapporten visar en kalendervy för varje vald månad, där varje dag är färgkodad efter status:</p>
   <ul>
-    <li><strong>Ljust</strong> — varmt pappersfärgat ljust läge.</li>
-    <li><strong>Mörkt</strong> — djupt skogsmörkt läge (standard).</li>
-    <li><strong>System</strong> — följer automatiskt enhetens inställning för mörkt/ljust läge.</li>
+    <li><strong>Inga händelser</strong>: inget anfall registrerat</li>
+    <li><strong>Huvudvärk</strong>: minst en huvudvärkshändelse</li>
+    <li><strong>Migrän</strong>: minst en migränhändelse</li>
   </ul>
-  <p><strong>Språk.</strong> Välj bland 30+ språk grupperade efter region (Norden, germanska, romanska, slaviska, baltiska och övriga). Det valda språket gäller all text i appen. Välj <strong>System</strong> för att följa enhetens språkinställning.</p>
-
-  <h3>Diagnostik</h3>
-  <p><strong>Felrapportering</strong> delar valfritt anonyma kraschrapporter (GlitchTip) så att fel kan åtgärdas. <strong>Ingen hälsodata inkluderas någonsin</strong>, och ingen användningsstatistik samlas in. Du kan ändra detta när som helst; appen startar om rapporteraren när du gör det.</p>
-
-  <h3>Hjälp och juridik</h3>
+  <p>Ett cirkeldiagram visar andelen dagar i varje kategori. Välj en eller flera månader med månadschipsen. Tryck på <strong>Välj alla</strong> eller <strong>Rensa</strong> för att snabbt markera eller avmarkera alla månader.</p>
+  <h3>Daglig rapport</h3>
+  <p>Den dagliga rapporten fokuserar på enskilda händelser inom en vald period. Välj mellan 7 dagar, 30 dagar, 90 dagar eller All tid. En sammanfattningsrad högst upp visar totalt antal händelser, genomsnittlig intensitet och datumintervallet. Under den listas varje händelse med typ, tid och intensitet.</p>
+  <h3>Exportera data</h3>
   <ul>
-    <li><strong>Användarhandbok</strong> — öppnar den här handboken på nätet.</li>
-    <li><strong>Ansvarsfriskrivning</strong> — den medicinska och ansvarsrelaterade friskrivningen.</li>
-    <li><strong>Impressum</strong> — leverantörsuppgifter för EXSports Oy.</li>
-    <li><strong>Integritet och data</strong> — öppnar skärmen Integritet och data, där du hanterar ditt konto, granskar vad som lagras, utövar dina GDPR-rättigheter och raderar dina data. Se <a href="#privacy">Integritet och data</a>.</li>
-    <li><strong>Rapportera ett fel</strong> — öppnar felrapportformuläret.</li>
+    <li><strong>Exportera som PDF</strong>: skapar ett formaterat PDF-dokument med sammanfattning och händelsetabell, lämpligt att skriva ut eller skicka till en läkare. <strong>Kräver Premium</strong>. Utan det öppnar knappen köpdialogen.</li>
+    <li><strong>Exportera som CSV</strong>: sparar en kommaseparerad fil med alla händelser i den aktuella perioden. Kolumner: Datum, Tid, Typ, Intensitet, Aura, Anfallsmedicin, Utlösare, Anteckningar.</li>
+    <li><strong>Exportera HC-data som CSV</strong>: sparar de dagliga värden som synkroniserats från Health Connect för samma period. Filen har fyra kolumner: datum, sömn i timmar, HRV i millisekunder och steg.</li>
   </ul>
-
-  <h3>Om</h3>
-  <p>Längst ned på skärmen visas den installerade appversionen samt ett hopfällbart block med <strong>Upphovsrätt</strong> som anger vem som ligger bakom appen, dess 3D-modell och dess typografi.</p>
+  <div class="callout"><p><strong>Filplats.</strong> I Androids systemfilväljare väljer du var den exporterade filen sparas. Inga filer laddas upp till någon server.</p></div>
 
   <h2 id="privacy">Integritet och data</h2>
-  <p>Öppna <strong>Inställningar → Integritet och data</strong> för att hantera alla data och kontoinställningar.</p>
+  <p>Öppna <strong>Inställningar → Integritet och data</strong> för att hantera ditt konto och dina data.</p>
   <h3>Ditt konto</h3>
-  <p>Högst upp på skärmen visas det Google-konto som är inloggat. Tryck på <strong>Logga ut</strong> för att logga ut ur appen. Dina data stannar kvar på enheten; du kan logga in igen när som helst.</p>
+  <p>Högst upp på skärmen visas det Google-konto som är inloggat. Tryck på <strong>Logga ut</strong> för att logga ut ur appen. Dina data stannar kvar på enheten och du kan logga in igen när som helst.</p>
   <h3>Vilka data lagras</h3>
-  <p>Alla data lagras lokalt på din enhet i två krypterade databaser:</p>
+  <p>All hälsodata lagras lokalt på din enhet och är krypterad:</p>
   <table class="grid">
     <thead><tr><th>Datatyp</th><th>Innehåll</th><th>Kryptering</th></tr></thead>
     <tbody>
       <tr><td><strong>Huvudvärkshändelser</strong></td><td>Tidsstämplar, smärtområden, intensitet, aura, anfallsmedicin, utlösare, anteckningar</td><td>AES-256 (SQLCipher)</td></tr>
-      <tr><td><strong>Health Connect-cache</strong></td><td>Sömn, sömnfaser, HRV, puls, steg och träning synkade från Health Connect</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Health Connect-data</strong></td><td>Sömn, sömnstadier, HRV, puls, steg och träning som lästs från Health Connect, samt de nattvärden som beräknats utifrån dem</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Manuella hälsoposter</strong></td><td>Vilopuls, HRV, sömnlängd, steg och träning som du matat in för hand eller importerat från en fil</td><td>AES-256 (SQLCipher)</td></tr>
+      <tr><td><strong>Incheckningar och träningspass</strong></td><td>Dina svar i morgon- och kvällsregistreringen, din hälsoprofil, de träningspass du registrerat och lufttrycksvärden från telefonens barometer</td><td>AES-256 (SQLCipher)</td></tr>
       <tr><td><strong>Autentiseringstoken</strong></td><td>Supabase-användar-ID, e-post, tidsstämpel för inloggning, kontokoppling</td><td>AES-256-GCM (Tink)</td></tr>
-      <tr><td><strong>Appinställningar</strong></td><td>Endast tema- och språkinställning — ingen hälsodata</td><td>Okrypterat</td></tr>
+      <tr><td><strong>Appinställningar</strong></td><td>Tema, språk och andra inställningar. Ingen hälsodata.</td><td>Okrypterat</td></tr>
     </tbody>
   </table>
   <p>Krypteringsnycklarna lagras i Android Keystore, hårdvaruskyddade där det är möjligt, och lämnar aldrig enheten.</p>
+  <div class="callout"><p><strong>Om lokala data inte kan öppnas.</strong> Efter en återställning av enheten kan krypteringsnyckeln ha ändrats, och då visar Heda skärmen <strong>Lokal data kan inte öppnas</strong>. <strong>Nollställ lokal data</strong> tar bort de oläsbara data. Ditt konto och dina inställningar behålls, och du kan sedan återställa en säkerhetskopia från Inställningar.</p></div>
   <h3>Dina rättigheter enligt GDPR</h3>
   <p>Heda följer EU:s GDPR artikel 9 (särskilda kategorier av personuppgifter). Dina rättigheter:</p>
   <ul>
-    <li><strong>Rätt till tillgång (art. 15)</strong> — alla dina data syns i Kalender och Statistik.</li>
-    <li><strong>Rätt till rättelse (art. 16)</strong> — redigera valfri händelse genom att trycka på den i kalendern.</li>
-    <li><strong>Rätt till radering (art. 17)</strong> — radera alla data via Riskzonen (se nedan).</li>
-    <li><strong>Rätt till begränsning (art. 18)</strong> — logga ut för att stoppa all behandling.</li>
-    <li><strong>Rätt till dataportabilitet (art. 20)</strong> — skapa en krypterad säkerhetskopia under <strong>Inställningar → Säkerhetskopiering</strong>, eller exportera alla händelser som CSV från rapportskärmen.</li>
-    <li><strong>Rätt att invända (art. 21)</strong> — logga ut; behandlingen upphör omedelbart.</li>
+    <li><strong>Rätt till tillgång (art. 15)</strong>: alla dina data syns i appen.</li>
+    <li><strong>Rätt till rättelse (art. 16)</strong>: redigera valfri händelse genom att trycka på den i kalendern.</li>
+    <li><strong>Rätt till radering (art. 17)</strong>: ta bort alla data via Farlig zon (se nedan).</li>
+    <li><strong>Rätt till begränsning (art. 18)</strong>: logga ut för att stoppa behandlingen, eller ta bort lokala data och behåll kontot.</li>
+    <li><strong>Rätt till dataportabilitet (art. 20)</strong>: skapa en krypterad säkerhetskopia under <strong>Inställningar → Säkerhetskopiering och återställning</strong>, eller exportera dina händelser som CSV från <strong>Export och rapporter</strong>.</li>
+    <li><strong>Rätt att invända (art. 21)</strong>: logga ut, så upphör behandlingen omedelbart.</li>
   </ul>
-  <h3>Riskzon</h3>
+  <h3>Farlig zon</h3>
   <p><strong>De här åtgärderna är permanenta och kan inte ångras.</strong></p>
   <ul>
-    <li><strong>Radera lokala data (behåll kontot)</strong> — raderar permanent alla huvudvärksposter, hälsodata, inställningar och krypteringsnycklar från den här enheten. Kopplingen till ditt Google-konto behålls, så du kan logga in igen på valfri enhet.</li>
-    <li><strong>Radera konto och alla data</strong> — raderar permanent allt ovanstående plus ditt Supabase-konto. Det finns ingen återställning. Bekräftelse i två steg krävs.</li>
+    <li><strong>Ta bort lokala data (behåll konto)</strong>: tar permanent bort alla huvudvärksposter, hälsodata, inställningar och krypteringsnycklar från den här enheten. Kopplingen till ditt Google-konto behålls.</li>
+    <li><strong>Ta bort konto och all data</strong>: tar permanent bort allt ovanstående plus ditt Heda-konto. Det finns ingen återställning. Bekräftelse i två steg krävs. Ditt Premiumköp ligger kvar hos Google Play och kan återställas senare med samma Google-konto.</li>
   </ul>
 
   <h2 id="health-connect">Health Connect</h2>
-  <p>Health Connect är Googles enhetliga plattform för hälsodata på Android. Heda läser fem typer av hälsodata därifrån för att driva flikarna Korrelationer och Hälsa på analysskärmen. Om du inte har någon ansluten enhet eller app kan du i stället mata in samma fem mått för hand eller importera dem från en fil — se <a href="#health-tab">Hälsa</a>.</p>
+  <p>Health Connect är Googles enhetliga plattform för hälsodata på Android. Heda läser fem typer av hälsodata därifrån för vyerna Hälsa, Träning och Observationer. Om du inte har någon ansluten enhet eller app kan du i stället mata in värden för hand eller importera dem från en fil. Se <a href="#manual-values">Manuell inmatning och CSV-import</a>.</p>
   <div class="metric-grid">
-    <div class="metric"><b>Sömnpass</b><span>Nattlig sömnlängd och sömnfaser (REM, djup, lätt och vaken tid) från din wearable eller sömnapp.</span></div>
-    <div class="metric"><b>Hjärtfrekvensvariabilitet (HRV)</b><span>Dagliga RMSSD-mätningar som visar återhämtningsstatus och autonoma nervsystemets balans.</span></div>
-    <div class="metric"><b>Puls</b><span>Kontinuerliga pulsvärden som används för att beräkna dagens genomsnitts- och vilopuls.</span></div>
-    <div class="metric"><b>Steg</b><span>Dagligt antal steg från din telefon eller wearable.</span></div>
-    <div class="metric"><b>Träningspass</b><span>Längden på träningspass, som används för att beräkna daglig aktivitetsnivå.</span></div>
+    <div class="metric"><b>Sömnpass</b><span>Nattlig sömnlängd och sömnstadier (REM, djup, lätt och vaken tid) från din wearable eller sömnapp.</span></div>
+    <div class="metric"><b>Hjärtfrekvensvariabilitet (HRV)</b><span>RMSSD-mätningar som din wearable har registrerat.</span></div>
+    <div class="metric"><b>Puls</b><span>Pulsvärden som används för din nattpuls och för träningsdiagrammet.</span></div>
+    <div class="metric"><b>Antal steg</b><span>Steg från din telefon eller wearable.</span></div>
+    <div class="metric"><b>Träningspass</b><span>Träningspass som andra appar har registrerat.</span></div>
   </div>
-  <div class="callout"><p><strong>Endast läsning.</strong> Heda läser bara data från Health Connect — den skriver aldrig dit. Endast de posttyper som krävs för korrelationsanalysen begärs.</p></div>
+  <div class="callout"><p><strong>Endast läsning.</strong> Heda läser bara data från Health Connect och skriver aldrig dit. Endast de posttyper som listas ovan begärs.</p></div>
   <h3>Ställa in Health Connect</h3>
   <ul>
-    <li>Öppna fliken <strong>Hälsa</strong> på analysskärmen i Heda. Utan Premium visar fliken i stället skärmen <strong>Lås upp Health Connect</strong> — Heda begär inga Health Connect-behörigheter förrän Premium är aktivt.</li>
-    <li>Om appen Health Connect inte är installerad trycker du på <strong>Installera Health Connect</strong> för att hämta den från Google Play. (Android 9 och senare. På Android 14+ är Health Connect inbyggt.)</li>
+    <li>Öppna <strong>Inställningar → Mätning och enheter → Health Connect</strong> i Heda. Detta kräver Premium. Heda begär inga Health Connect-behörigheter förrän Premium är aktivt.</li>
+    <li>Om appen Health Connect inte är installerad trycker du på <strong>Installera Health Connect</strong> för att hämta den från Google Play. På Android 14 och senare är Health Connect inbyggt.</li>
     <li>Tryck på <strong>Anslut Health Connect</strong>.</li>
     <li>På behörighetsskärmen i Health Connect ger du Heda åtkomst till <strong>Sömn</strong>, <strong>Hjärtfrekvensvariabilitet</strong>, <strong>Puls</strong>, <strong>Steg</strong> och <strong>Träning</strong>.</li>
-    <li>Gå tillbaka till Heda. De senaste 30 dagarna hämtas och visas. Du kan fortfarande lägga till eller korrigera enskilda dagar för hand — se <a href="#health-tab">Hälsa</a>.</li>
+    <li>Gå tillbaka till Heda. De senaste 30 dagarna hämtas. Därefter visas dina nätter i sektionen Hälsa.</li>
   </ul>
-  <h3>Bakgrundssynk</h3>
-  <p>Som standard hämtas hälsodata bara när du öppnar fliken Hälsa eller trycker på <strong>Uppdatera</strong>. Aktivera <strong>Automatisk Health Connect-synk</strong> i Inställningar för att hämta data en gång per dygn i bakgrunden.</p>
-  <h3>Återkalla åtkomst</h3>
-  <p>Du kan när som helst återkalla Hedas Health Connect-behörigheter i appen Health Connect (<strong>Hantera appar och enheter → Heda → Behörigheter</strong>) eller från fliken <strong>Hälsa</strong> i Heda. Tidigare cachade data ligger kvar på din enhet tills du raderar dem via <strong>Integritet och data → Radera lokala data</strong>. Värden du matat in för hand eller importerat från en fil påverkas inte av att åtkomsten återkallas.</p>
-  <div class="callout"><p><strong>Data stannar på enheten.</strong> Health Connect-data cachas i den krypterade databasen på enheten och skickas aldrig till någon server.</p></div>
+  <p>Om du bara beviljar en del av behörigheterna, eller återkallar någon senare, fortsätter Heda med de data den kan läsa. Värden som redan har sparats behålls.</p>
+  <h3>Synkronisering</h3>
+  <p>Tryck på <strong>Uppdatera</strong> på Health Connect-sidan för att hämta de senaste 30 dagarna direkt. Dagar du redan har synkroniserat stannar kvar på enheten, så din historik växer. <strong>Automatisk Health Connect-synkronisering</strong> under <strong>Inställningar → Mätning och enheter</strong> hämtar dessutom de senaste dagarna i bakgrunden vid de tider du väljer, som standard 10:00, 14:00, 18:00 och 22:00.</p>
+  <h3>Rensa och återkalla</h3>
+  <p><strong>Rensa lokal data</strong> på Health Connect-sidan tar bort de mätningar som Heda har sparat från Health Connect på den här enheten. Health Connect behåller sina egna kopior, och värden du matat in för hand eller importerat påverkas inte.</p>
+  <p>Du kan när som helst återkalla Hedas Health Connect-behörigheter i appen Health Connect (<strong>Hantera appar och enheter → Heda → Behörigheter</strong>). Data som redan har sparats ligger kvar på din enhet tills du rensar dem.</p>
+  <div class="callout"><p><strong>Data stannar på enheten.</strong> Health Connect-data lagras i den krypterade databasen på enheten och skickas aldrig till någon server.</p></div>
+
+  <h2 id="premium">Premium</h2>
+  <p>Premium är ett <strong>engångsköp, inte en prenumeration</strong>. Själva dagboken är gratis: kalendern, registreringen, statistiken, rapporterna, CSV-exporten och säkerhetskopiorna kräver inget Premium. Premium låser upp:</p>
+  <ul>
+    <li>sektionen <strong>Hälsa</strong>, inklusive Health Connect, manuell inmatning och CSV-import av hälsodata samt incheckningarna</li>
+    <li>fliken <strong>Observationer</strong> och dess aviseringar</li>
+    <li>sektionen <strong>Träning</strong></li>
+    <li>kalenderns dagsöversikt (senaste natten, incheckning och träningspass)</li>
+    <li>automatisk Health Connect-synkronisering</li>
+    <li><strong>PDF-export</strong></li>
+  </ul>
+  <p>Köp Premium från valfri låst skärm eller från kortet Premiumstatus i Inställningar. Köpet hör till det Google Play-konto du köpte det med. Efter en ominstallation eller ett telefonbyte loggar du in med samma Google-konto och trycker på <strong>Uppdatera status</strong> i Inställningar.</p>
 
   <hr>
-  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Den här dokumentationen uppdateras allteftersom appen utvecklas. Senast reviderad augusti 2026.</p>
+  <p class="muted" style="font-size:0.9rem;">© 2026 EXSports Oy. Den här dokumentationen uppdateras allteftersom appen utvecklas. Senast reviderad december 2026.</p>
 
   <div class="doc-cta">
     <h3>Frågor om Heda?</h3>
